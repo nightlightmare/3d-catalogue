@@ -38,7 +38,7 @@ export type Place =
   | { at: 'choice'; branch: Branch; level: 0 | 1 | 2; options: Option[] }
   | { at: 'entry'; entry: Entry }
   | { at: 'vehicle' | 'whole'; vehicle: Vehicle; year: Year }
-  | { at: 'support' }
+  | { at: 'support' | 'next' }
   | { at: 'lost' }
 
 const unique = (options: Option[]): Option[] => [...new Map(options.map((o) => [o.step, o])).values()].sort((a, b) => a.title.localeCompare(b.title))
@@ -47,7 +47,7 @@ const unique = (options: Option[]): Option[] => [...new Map(options.map((o) => [
 export function resolve(path: string[], entries: Entry[], vehicles: Vehicle[], lang: 'ru' | 'en'): Place {
   const [branch, make, model, last, ...rest] = path
   if (!branch) return { at: 'start' }
-  if (branch === 'support' && !make) return { at: 'support' }
+  if ((branch === 'support' || branch === 'next') && !make) return { at: branch }
   if (rest.length && !(branch === 'vehicle' && rest.length === 1 && rest[0] === WHOLE)) return { at: 'lost' }
   const level = Math.min(path.length - 1, 3) as 0 | 1 | 2 | 3
   const type = TYPES.find((t) => t === branch)

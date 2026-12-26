@@ -24,6 +24,9 @@ export function Start({ last }: { last: Entry | undefined }) {
           {t('last')}: <a href={link(...entrySteps(last))}>{`${last.name[lang]}, ${last.version[lang]}`}</a>
         </p>
       )}
+      <p>
+        <a href={link('next')}>{t('next')}</a>
+      </p>
     </section>
   )
 }
@@ -70,6 +73,7 @@ export function Foot() {
       <p>{t('disclaimer')}</p>
       <p>
         <a href={REPO} target="_blank" rel="noreferrer">GitHub</a>
+        <a href={link('next')}>{t('next')}</a>
         <a href={link('support')}>{t('support')}</a>
         <a href={form('bug')} target="_blank" rel="noreferrer">{t('bug')}</a>
       </p>

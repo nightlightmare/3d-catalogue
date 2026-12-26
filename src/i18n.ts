@@ -73,6 +73,17 @@ const words = {
   noCar: ['Нет моей машины', 'My car is not here'],
   wrongData: ['Сообщить об ошибке в данных', 'Report wrong data'],
   bug: ['Сообщить об ошибке', 'Report a bug'],
+  next: ['Что будет дальше', 'What comes next'],
+  nextOrder: [
+    'Очередь на разборку. Порядок не окончательный: на него влияют заявки и голоса.',
+    'The queue to be taken apart. The order is not final: requests and votes change it.',
+  ],
+  suggest: ['Предложить свой', 'Suggest another'],
+  wishes: ['Заявки и голоса', 'Requests and votes'],
+  engines: ['Двигатели', 'Engines'],
+  gearboxes: ['Коробки передач', 'Gearboxes'],
+  bodies: ['Кузова', 'Bodies'],
+  chassisMany: ['Ходовая часть', 'Chassis'],
   support: ['Поддержать проект', 'Support the project'],
   supportWhy: [
     'Каталог бесплатный, без рекламы и регистрации. Если он вам помог, можно сказать спасибо переводом. Это благодарность, а не заказ: на очередь двигателей и машин перевод не влияет.',
@@ -95,11 +106,11 @@ const words = {
 export type Word = keyof typeof words
 
 /** The only texts that depend on the type of an entry. */
-export const TYPE_WORDS: Record<EntryType, Record<'title' | 'other', Word>> = {
-  engine: { title: 'engine', other: 'otherEngine' },
-  gearbox: { title: 'gearbox', other: 'otherGearbox' },
-  body: { title: 'body', other: 'otherBody' },
-  chassis: { title: 'chassis', other: 'otherChassis' },
+export const TYPE_WORDS: Record<EntryType, Record<'title' | 'many' | 'other', Word>> = {
+  engine: { title: 'engine', many: 'engines', other: 'otherEngine' },
+  gearbox: { title: 'gearbox', many: 'gearboxes', other: 'otherGearbox' },
+  body: { title: 'body', many: 'bodies', other: 'otherBody' },
+  chassis: { title: 'chassis', many: 'chassisMany', other: 'otherChassis' },
 }
 
 /** Terms that stand in the data in one language only. */

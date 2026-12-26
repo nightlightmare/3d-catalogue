@@ -5,6 +5,7 @@ import { LangContext, translate } from './i18n.ts'
 import { remember, remembered } from './memory.ts'
 import { above, link, parse, resolve } from './route.ts'
 import { Choose, Foot, Lost, Start, VehiclePage } from './ui/Choose.tsx'
+import { NextPage } from './ui/Next.tsx'
 import { Support } from './ui/Support.tsx'
 import { subjectOf, wholeOf } from './subject.ts'
 import { ModelPage } from './ui/ModelPage.tsx'
@@ -51,6 +52,7 @@ function App() {
           {place.at === 'choice' && <Choose place={place} path={path} />}
           {place.at === 'vehicle' && <VehiclePage place={place} path={path} />}
           {place.at === 'support' && <Support />}
+          {place.at === 'next' && <NextPage />}
           {place.at === 'lost' && <Lost />}
           <Foot />
         </main>

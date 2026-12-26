@@ -1,6 +1,9 @@
 /** The public side: where requests go and how to say thanks (SPEC §8). */
 export const REPO = 'https://github.com/nightlightmare/3d-catalogue'
 
+/** The requests of others, those with the most votes first. */
+export const WISHES = `${REPO}/issues?q=${encodeURIComponent('is:issue is:open sort:reactions-+1-desc label:"engine request","vehicle request"')}`
+
 export interface Wallet {
   /** Name of the network as wallets and exchanges write it; the same in both languages. */
   network: string

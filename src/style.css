@@ -41,6 +41,18 @@ small { display: block; color: var(--quiet); font-size: 13px; }
 .options span, .last { color: var(--quiet); }
 .back { justify-self: start; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; }
 
+/* what comes next */
+.queue { display: grid; gap: 10px; }
+.queue h2 { font-size: 19px; }
+.queue ol { margin: 0; padding: 0; list-style: none; counter-reset: place; display: grid; gap: 10px; }
+.queue li { counter-increment: place; display: grid; grid-template-columns: 34px 1fr; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+.queue li::before { content: counter(place); grid-row: 1 / span 3; font-size: 24px; font-weight: 700; color: var(--accent); }
+.queue li > * { grid-column: 2; }
+.queue b { font-size: 19px; }
+.queue span { color: var(--quiet); }
+.queue-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.queue-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
 /* the last word of the way in, and the page with the wallets */
 .way > footer { display: grid; gap: 8px; padding: 20px 0 32px; border-top: 1px solid var(--line); font-size: 13px; color: var(--quiet); }
 .way > footer p:nth-child(2) { display: flex; flex-wrap: wrap; gap: 4px 20px; }
