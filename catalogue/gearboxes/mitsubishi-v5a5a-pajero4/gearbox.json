@@ -1,0 +1,304 @@
+{
+ "id": "mitsubishi-v5a5a-pajero4",
+ "status": "accepted",
+ "make": "Mitsubishi",
+ "code": "V5A5A",
+ "version": {
+  "ru": "Pajero IV, 2011, с раздаткой Super Select II",
+  "en": "Pajero IV, 2011, with the Super Select II transfer",
+  "bodyCode": "V97W",
+  "year": 2011
+ },
+ "name": {
+  "ru": "АКПП V5A5A",
+  "en": "V5A5A automatic"
+ },
+ "specs": {
+  "layout": "5-speed automatic, 3 planetary sets, with a two-speed transfer",
+  "variant": "V5A5A-7-TBC3",
+  "converter": "3 elements, 1 stage, 2 phases, with lock-up",
+  "converterStallRatio": 1.62,
+  "ratios": {
+   "first": 3.789,
+   "second": 2.057,
+   "third": 1.421,
+   "fourth": 1.0,
+   "fifth": 0.731,
+   "reverse": 3.865
+  },
+  "transfer": "Super Select 4WD II, constant mesh",
+  "transferRatios": {
+   "high": 1.0,
+   "low": 1.9
+  },
+  "clutches": {
+   "multiDisc": 4,
+   "multiDiscBrakes": 2,
+   "bandBrakes": 1
+  },
+  "discs": {
+   "reverseClutch": 2,
+   "overdriveClutch": 5,
+   "underdriveClutch": 4,
+   "directClutch": 5,
+   "secondBrake": 4,
+   "lowReverseBrake": 6
+  },
+  "plates": {
+   "reverseClutch": 2,
+   "overdriveClutch": 5,
+   "underdriveClutch": 4,
+   "directClutch": 5,
+   "secondBrake": 3,
+   "lowReverseBrake": 5
+  },
+  "clearanceMm": {
+   "reverseClutch": [
+    1.5,
+    1.7
+   ],
+   "overdriveClutch": [
+    2.0,
+    2.2
+   ],
+   "underdriveClutch": [
+    1.6,
+    1.8
+   ],
+   "directClutch": [
+    1.0,
+    1.2
+   ],
+   "secondBrake": [
+    1.49,
+    1.95
+   ],
+   "lowReverseBrake": [
+    1.65,
+    2.11
+   ]
+  },
+  "endPlayMm": {
+   "inputShaft": [
+    0.25,
+    0.81
+   ],
+   "directCarrier": [
+    0.25,
+    0.71
+   ],
+   "centerSupport": [
+    0,
+    0.16
+   ],
+   "brakeReactionPlate": [
+    0,
+    0.16
+   ],
+   "overdriveSpringRetainer": [
+    0,
+    0.09
+   ]
+  },
+  "transferEndPlayMm": {
+   "highLowHub": [
+    0,
+    0.08
+   ],
+   "differentialLockHub": [
+    0,
+    0.08
+   ],
+   "hub2wd4wd": [
+    0,
+    0.08
+   ],
+   "rearOutputShaft": [
+    0,
+    0.12
+   ],
+   "rearOutputShaftPreload": [
+    0.12,
+    0.24
+   ],
+   "countershaftGear": [
+    0,
+    0.15
+   ],
+   "countershaftBearing": [
+    0,
+    0.08
+   ],
+   "rearOutputBearing": [
+    0,
+    0.08
+   ],
+   "annulusGear": [
+    0,
+    0.08
+   ],
+   "inputGearBearing": [
+    0,
+    0.06
+   ]
+  },
+  "synchronizerRingClearanceLimitMm": 0.3,
+  "thrustBearingMm": {
+   "no1Race": {
+    "outer": 48.9,
+    "inner": 37,
+    "thickness": [
+     1.4,
+     2.6
+    ]
+   },
+   "no2": {
+    "outer": 59,
+    "inner": 37,
+    "thickness": 2.8
+   },
+   "no3": {
+    "outer": 57,
+    "inner": 38.5,
+    "thickness": 4.12
+   },
+   "no4": {
+    "outer": 57,
+    "inner": 38.5,
+    "thickness": 4.12
+   },
+   "no5": {
+    "outer": 54.4,
+    "inner": 38.5,
+    "thickness": 3.31
+   },
+   "no6": {
+    "outer": 57,
+    "inner": 38.5,
+    "thickness": 4.12
+   },
+   "no7": {
+    "outer": 70,
+    "inner": 48.8,
+    "thickness": 4.0
+   },
+   "no8Race": {
+    "outer": 73,
+    "inner": 60,
+    "thickness": [
+     1.6,
+     2.2
+    ]
+   },
+   "no9": {
+    "outer": 71.45,
+    "inner": 57,
+    "thickness": 2.81
+   },
+   "no10": {
+    "outer": 72,
+    "inner": 48.25,
+    "thickness": 4.6
+   },
+   "no11": {
+    "outer": 53,
+    "inner": 34.7,
+    "thickness": 4.01
+   },
+   "no12": {
+    "outer": 57,
+    "inner": 38.5,
+    "thickness": 4.12
+   },
+   "no13": {
+    "outer": 58,
+    "inner": 37.5,
+    "thickness": 4.8
+   }
+  },
+  "valveSpringMm": {
+   "orificeCheckBall": {
+    "wire": 0.5,
+    "outer": 4.5,
+    "free": 15.4,
+    "coils": 15
+   },
+   "damperClutchControlValve": {
+    "wire": 0.7,
+    "outer": 5.9,
+    "free": 28.1,
+    "coils": 19
+   },
+   "dampingValve": {
+    "wire": 1.0,
+    "outer": 7.7,
+    "free": 35.8,
+    "coils": 17
+   },
+   "converterPressureControlValve": {
+    "wire": 1.6,
+    "outer": 11.2,
+    "free": 29.4,
+    "coils": 9.5
+   },
+   "failSafeValveA": {
+    "wire": 0.7,
+    "outer": 8.9,
+    "free": 21.9,
+    "coils": 9.5
+   },
+   "pressureControlValve": {
+    "wire": 0.7,
+    "outer": 7.6,
+    "free": 37.7,
+    "coils": 25
+   },
+   "lineRelief": {
+    "wire": 1.0,
+    "outer": 7.0,
+    "free": 17.3,
+    "coils": 10
+   },
+   "regulatorValve": {
+    "wire": 1.8,
+    "outer": 13.3,
+    "free": 44.6,
+    "coils": 12.5
+   }
+  },
+  "checkBallMm": 6.4,
+  "linePressureMPa": [
+   1.01,
+   1.05
+  ],
+  "stallSpeedRpm": [
+   2200,
+   2700
+  ],
+  "oil": "ATF SP III",
+  "transferOil": "GL-4 75W-85W",
+  "source": "pajero-2011-23b"
+ },
+ "sources": {
+  "pajero-2011-23a": {
+   "ru": "Руководство Pajero IV 2011, гл. 23A",
+   "en": "Pajero IV 2011 workshop manual, ch. 23A"
+  },
+  "pajero-2011-23b": {
+   "ru": "Руководство Pajero IV 2011, гл. 23B",
+   "en": "Pajero IV 2011 workshop manual, ch. 23B"
+  },
+  "pajero-2011-32": {
+   "ru": "Руководство Pajero IV 2011, гл. 32",
+   "en": "Pajero IV 2011 workshop manual, ch. 32"
+  },
+  "pajero-2011-54a": {
+   "ru": "Руководство Pajero IV 2011, гл. 54A",
+   "en": "Pajero IV 2011 workshop manual, ch. 54A"
+  },
+  "mmc-parts": {
+   "ru": "Каталог запчастей Mitsubishi, V97W",
+   "en": "Mitsubishi parts catalogue, V97W"
+  }
+ }
+}

@@ -1,0 +1,366 @@
+[
+ {
+  "id": "badges",
+  "name": {
+   "ru": "Эмблемы и надписи",
+   "en": "Badges"
+  }
+ },
+ {
+  "id": "wipers",
+  "name": {
+   "ru": "Стеклоочистители и омыватели",
+   "en": "Wipers and washers"
+  }
+ },
+ {
+  "id": "washer-tank",
+  "name": {
+   "ru": "Бачок омывателя",
+   "en": "Washer tank"
+  }
+ },
+ {
+  "id": "mud-guards",
+  "name": {
+   "ru": "Брызговики",
+   "en": "Mud guards"
+  }
+ },
+ {
+  "id": "mouldings",
+  "name": {
+   "ru": "Молдинги и накладки",
+   "en": "Mouldings and garnishes"
+  }
+ },
+ {
+  "id": "overfenders",
+  "name": {
+   "ru": "Расширители арок",
+   "en": "Wheel arch flares"
+  }
+ },
+ {
+  "id": "side-steps",
+  "name": {
+   "ru": "Подножки",
+   "en": "Side steps"
+  }
+ },
+ {
+  "id": "rear-deflector",
+  "name": {
+   "ru": "Спойлер",
+   "en": "Rear deflector"
+  }
+ },
+ {
+  "id": "grille",
+  "name": {
+   "ru": "Решётка радиатора",
+   "en": "Radiator grille"
+  }
+ },
+ {
+  "id": "under-covers",
+  "name": {
+   "ru": "Защита снизу",
+   "en": "Under covers"
+  }
+ },
+ {
+  "id": "front-bumper",
+  "name": {
+   "ru": "Передний бампер",
+   "en": "Front bumper"
+  }
+ },
+ {
+  "id": "rear-bumper",
+  "name": {
+   "ru": "Задний бампер",
+   "en": "Rear bumper"
+  }
+ },
+ {
+  "id": "lamp-washers",
+  "name": {
+   "ru": "Омыватели фар",
+   "en": "Headlamp washers"
+  }
+ },
+ {
+  "id": "front-lamps",
+  "name": {
+   "ru": "Передняя светотехника",
+   "en": "Front lamps"
+  }
+ },
+ {
+  "id": "rear-lamps",
+  "name": {
+   "ru": "Задняя светотехника",
+   "en": "Rear lamps"
+  }
+ },
+ {
+  "id": "horns",
+  "name": {
+   "ru": "Звуковой сигнал",
+   "en": "Horns"
+  }
+ },
+ {
+  "id": "parking-sensors",
+  "name": {
+   "ru": "Датчики парковки",
+   "en": "Parking sensors"
+  }
+ },
+ {
+  "id": "mirrors",
+  "name": {
+   "ru": "Наружные зеркала",
+   "en": "Outside mirrors"
+  }
+ },
+ {
+  "id": "front-door",
+  "name": {
+   "ru": "Передние двери",
+   "en": "Front doors"
+  }
+ },
+ {
+  "id": "rear-door",
+  "name": {
+   "ru": "Задние двери",
+   "en": "Rear doors"
+  }
+ },
+ {
+  "id": "hood",
+  "name": {
+   "ru": "Капот",
+   "en": "Bonnet"
+  }
+ },
+ {
+  "id": "wings",
+  "name": {
+   "ru": "Передние крылья",
+   "en": "Front wings"
+  }
+ },
+ {
+  "id": "fuel-lid",
+  "name": {
+   "ru": "Лючок бака",
+   "en": "Fuel filler lid"
+  }
+ },
+ {
+  "id": "tow-hook",
+  "name": {
+   "ru": "Буксирные проушины",
+   "en": "Towing hooks"
+  }
+ },
+ {
+  "id": "tailgate",
+  "name": {
+   "ru": "Каркас и механизмы двери багажника",
+   "en": "Tailgate body and mechanisms"
+  }
+ },
+ {
+  "id": "tailgate-trim",
+  "name": {
+   "ru": "Обшивка двери багажника",
+   "en": "Tailgate trim"
+  }
+ },
+ {
+  "id": "plate-carrier",
+  "name": {
+   "ru": "Рама номерного знака",
+   "en": "Number plate carrier"
+  }
+ },
+ {
+  "id": "spare-wheel",
+  "name": {
+   "ru": "Запасное колесо",
+   "en": "Spare wheel"
+  }
+ },
+ {
+  "id": "front-seats",
+  "name": {
+   "ru": "Передние сиденья",
+   "en": "Front seats"
+  }
+ },
+ {
+  "id": "second-row",
+  "name": {
+   "ru": "Второй ряд",
+   "en": "Second row"
+  }
+ },
+ {
+  "id": "third-row",
+  "name": {
+   "ru": "Третий ряд",
+   "en": "Third row"
+  }
+ },
+ {
+  "id": "child-seats",
+  "name": {
+   "ru": "Крепления детских кресел",
+   "en": "Child seat anchors"
+  }
+ },
+ {
+  "id": "belts",
+  "name": {
+   "ru": "Ремни безопасности",
+   "en": "Seat belts"
+  }
+ },
+ {
+  "id": "side-trim",
+  "name": {
+   "ru": "Обшивка стоек и бортов",
+   "en": "Pillar and side trim"
+  }
+ },
+ {
+  "id": "luggage-trim",
+  "name": {
+   "ru": "Отделка багажника",
+   "en": "Luggage space trim"
+  }
+ },
+ {
+  "id": "headlining",
+  "name": {
+   "ru": "Потолок",
+   "en": "Headlining"
+  }
+ },
+ {
+  "id": "interior-lamps",
+  "name": {
+   "ru": "Освещение салона",
+   "en": "Cabin lamps"
+  }
+ },
+ {
+  "id": "instruments",
+  "name": {
+   "ru": "Приборы",
+   "en": "Instruments"
+  }
+ },
+ {
+  "id": "dashboard",
+  "name": {
+   "ru": "Панель приборов",
+   "en": "Dashboard"
+  }
+ },
+ {
+  "id": "glove-box",
+  "name": {
+   "ru": "Перчаточный ящик",
+   "en": "Glove box"
+  }
+ },
+ {
+  "id": "air-outlets",
+  "name": {
+   "ru": "Дефлекторы и воздуховоды",
+   "en": "Air outlets and ducts"
+  }
+ },
+ {
+  "id": "audio",
+  "name": {
+   "ru": "Аудиосистема",
+   "en": "Audio system"
+  }
+ },
+ {
+  "id": "console",
+  "name": {
+   "ru": "Консоль",
+   "en": "Console"
+  }
+ },
+ {
+  "id": "sunroof",
+  "name": {
+   "ru": "Люк",
+   "en": "Sunroof"
+  }
+ },
+ {
+  "id": "roof-rails",
+  "name": {
+   "ru": "Рейлинги",
+   "en": "Roof rails"
+  }
+ },
+ {
+  "id": "windscreen",
+  "name": {
+   "ru": "Лобовое стекло",
+   "en": "Windscreen"
+  }
+ },
+ {
+  "id": "quarter-window",
+  "name": {
+   "ru": "Боковые стёкла багажника",
+   "en": "Quarter windows"
+  }
+ },
+ {
+  "id": "shell-front",
+  "name": {
+   "ru": "Передок",
+   "en": "Front end"
+  }
+ },
+ {
+  "id": "shell-roof",
+  "name": {
+   "ru": "Крыша",
+   "en": "Roof"
+  }
+ },
+ {
+  "id": "shell-side",
+  "name": {
+   "ru": "Борта",
+   "en": "Sides"
+  }
+ },
+ {
+  "id": "shell-rear",
+  "name": {
+   "ru": "Задняя часть",
+   "en": "Rear end"
+  }
+ },
+ {
+  "id": "shell-floor",
+  "name": {
+   "ru": "Пол и лонжероны",
+   "en": "Floor and side members"
+  }
+ }
+]

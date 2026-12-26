@@ -1,0 +1,247 @@
+[
+ {
+  "id": "controls",
+  "name": {
+   "ru": "Управление из салона",
+   "en": "Controls in the cabin"
+  }
+ },
+ {
+  "id": "mount",
+  "name": {
+   "ru": "Опора",
+   "en": "Mount"
+  }
+ },
+ {
+  "id": "wiring",
+  "name": {
+   "ru": "Проводка",
+   "en": "Wiring"
+  }
+ },
+ {
+  "id": "sensors",
+  "name": {
+   "ru": "Датчики и выключатели",
+   "en": "Sensors and switches"
+  }
+ },
+ {
+  "id": "oil-cooling",
+  "name": {
+   "ru": "Щуп и охлаждение масла",
+   "en": "Dipstick and oil cooling"
+  }
+ },
+ {
+  "id": "converter",
+  "name": {
+   "ru": "Гидротрансформатор",
+   "en": "Torque converter"
+  }
+ },
+ {
+  "id": "dry-clutch",
+  "name": {
+   "ru": "Сцепление",
+   "en": "Clutch"
+  }
+ },
+ {
+  "id": "housings",
+  "name": {
+   "ru": "Картеры и крышки",
+   "en": "Housings"
+  }
+ },
+ {
+  "id": "pump",
+  "name": {
+   "ru": "Масляный насос",
+   "en": "Oil pump"
+  }
+ },
+ {
+  "id": "pan",
+  "name": {
+   "ru": "Поддон и фильтр",
+   "en": "Pan and filter"
+  }
+ },
+ {
+  "id": "valve-body",
+  "name": {
+   "ru": "Гидроблок",
+   "en": "Valve body"
+  }
+ },
+ {
+  "id": "solenoids",
+  "name": {
+   "ru": "Электроклапаны",
+   "en": "Solenoids"
+  }
+ },
+ {
+  "id": "accumulators",
+  "name": {
+   "ru": "Аккумуляторы",
+   "en": "Accumulators"
+  }
+ },
+ {
+  "id": "selector",
+  "name": {
+   "ru": "Выбор режима",
+   "en": "Mode selection"
+  }
+ },
+ {
+  "id": "parking",
+  "name": {
+   "ru": "Парковочный механизм",
+   "en": "Parking lock"
+  }
+ },
+ {
+  "id": "shafts",
+  "name": {
+   "ru": "Валы",
+   "en": "Shafts"
+  }
+ },
+ {
+  "id": "gears",
+  "name": {
+   "ru": "Шестерни",
+   "en": "Gears"
+  }
+ },
+ {
+  "id": "thrust-bearings",
+  "name": {
+   "ru": "Упорные подшипники",
+   "en": "Thrust bearings"
+  }
+ },
+ {
+  "id": "clutch-reverse",
+  "name": {
+   "ru": "Муфта заднего хода",
+   "en": "Reverse clutch"
+  }
+ },
+ {
+  "id": "clutch-overdrive",
+  "name": {
+   "ru": "Повышающая муфта",
+   "en": "Overdrive clutch"
+  }
+ },
+ {
+  "id": "clutch-underdrive",
+  "name": {
+   "ru": "Понижающая муфта",
+   "en": "Underdrive clutch"
+  }
+ },
+ {
+  "id": "clutch-direct",
+  "name": {
+   "ru": "Прямая муфта",
+   "en": "Direct clutch"
+  }
+ },
+ {
+  "id": "brake-second",
+  "name": {
+   "ru": "Второй тормоз",
+   "en": "Second brake"
+  }
+ },
+ {
+  "id": "brake-low-reverse",
+  "name": {
+   "ru": "Тормоз низшей передачи и заднего хода",
+   "en": "Low/reverse brake"
+  }
+ },
+ {
+  "id": "brake-band",
+  "name": {
+   "ru": "Ленточный тормоз",
+   "en": "Band brake"
+  }
+ },
+ {
+  "id": "planetary-main",
+  "name": {
+   "ru": "Главные планетарные ряды",
+   "en": "Main planetary sets"
+  }
+ },
+ {
+  "id": "planetary-rear",
+  "name": {
+   "ru": "Задний планетарный ряд",
+   "en": "Rear planetary set"
+  }
+ },
+ {
+  "id": "synchronizers",
+  "name": {
+   "ru": "Муфты включения и синхронизаторы",
+   "en": "Engaging sleeves and synchronizers"
+  }
+ },
+ {
+  "id": "shift-rails",
+  "name": {
+   "ru": "Штоки и вилки",
+   "en": "Shift rails and forks"
+  }
+ },
+ {
+  "id": "transfer-cases",
+  "name": {
+   "ru": "Корпус раздатки",
+   "en": "Transfer case"
+  }
+ },
+ {
+  "id": "transfer-actuator",
+  "name": {
+   "ru": "Привод раздатки",
+   "en": "Transfer actuator"
+  }
+ },
+ {
+  "id": "transfer-range",
+  "name": {
+   "ru": "Ряды раздатки",
+   "en": "Transfer ranges"
+  }
+ },
+ {
+  "id": "chain",
+  "name": {
+   "ru": "Цепь и передний выход",
+   "en": "Chain and front output"
+  }
+ },
+ {
+  "id": "centre-differential",
+  "name": {
+   "ru": "Межосевой дифференциал",
+   "en": "Centre differential"
+  }
+ },
+ {
+  "id": "transfer-output",
+  "name": {
+   "ru": "Задний выход раздатки",
+   "en": "Rear output of the transfer"
+  }
+ }
+]

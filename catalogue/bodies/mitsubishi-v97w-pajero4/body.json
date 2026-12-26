@@ -1,0 +1,191 @@
+{
+ "id": "mitsubishi-v97w-pajero4",
+ "status": "accepted",
+ "make": "Mitsubishi",
+ "code": "V97W",
+ "version": {
+  "ru": "Pajero IV, 2011, длинный, пять дверей",
+  "en": "Pajero IV, 2011, long, five doors",
+  "bodyCode": "V97W",
+  "year": 2011
+ },
+ "name": {
+  "ru": "Pajero IV, длинный кузов",
+  "en": "Pajero IV, long body"
+ },
+ "specs": {
+  "type": "SUV, 5 doors, left-hand drive, back door hinged on the right",
+  "seats": 7,
+  "lengthMm": 4900,
+  "widthMm": 1875,
+  "heightMm": 1870,
+  "heightWithRoofRailsMm": 1900,
+  "wheelbaseMm": 2780,
+  "trackMm": {
+   "front": 1570,
+   "rear": 1570
+  },
+  "overhangMm": {
+   "front": 765,
+   "rear": 1355
+  },
+  "groundClearanceMm": 235,
+  "approachDeg": 36.6,
+  "departureDeg": 25,
+  "turningRadiusM": 5.7,
+  "kerbWeightKg": 2160,
+  "kerbWeightFullOptionsKg": 2272,
+  "grossWeightKg": 2910,
+  "source": "pajero-2011-00",
+  "wheel": {
+   "tyre": "265/65R17",
+   "tyreOption": "265/60R18",
+   "rim": "17 x 7 1/2 J",
+   "offsetMm": 46,
+   "pcdMm": 139.7,
+   "source": "pajero-2011-31"
+  },
+  "fits": {
+   "hoodBumperHeightMm": 18.6,
+   "hoodBumperTurnMm": 3,
+   "strikerCentringMm": 1.5,
+   "backDoorHingeShimsMm": [
+    0.5,
+    1.0,
+    2.9
+   ],
+   "outsideHandlePlayMm": 11.4,
+   "insideHandlePlayMm": 10.5,
+   "lockKnobStrokeMm": 15,
+   "backDoorHandlePlayMm": 2.3,
+   "panelGaps": null,
+   "source": "pajero-2011-42"
+  },
+  "glass": {
+   "windscreenSealToEdgeMm": 12,
+   "windscreenBeadMm": 15,
+   "spacerHalfLengthMm": 240,
+   "spacerToEdgeMm": 22.5,
+   "stopperToEdgeMm": 13.2,
+   "thicknessMm": null,
+   "source": "pajero-2011-42"
+  },
+  "wiperPark": {
+   "driverMm": [
+    20,
+    30
+   ],
+   "passengerMm": [
+    25,
+    35
+   ],
+   "source": "pajero-2011-51"
+  },
+  "shellPointsMm": {
+   "openings": {
+    "roofPanelFrontCorners": 1119,
+    "roofPanelRearCorners": 1080,
+    "hoodHingeHoles": 1436,
+    "fenderHoles": 1486,
+    "frontUpperBarHoles": 1580,
+    "strutHoles": 1044,
+    "rearLampUpperHoles": 1612,
+    "rearLampLowerHoles": 1672,
+    "backDoorHingePitch": 453,
+    "frontDoorHingePitch": 395,
+    "rearDoorHingePitch": 437,
+    "grilleHoles": 822
+   },
+   "underbody": {
+    "x": [
+     -1278,
+     -1230,
+     -1158,
+     -431,
+     0,
+     121,
+     305,
+     1030,
+     1520,
+     1810,
+     2285,
+     2874,
+     3005
+    ],
+    "width": [
+     540,
+     850,
+     660,
+     822,
+     1100,
+     1058,
+     1100,
+     1200,
+     1094,
+     1012,
+     960,
+     1076,
+     1076
+    ],
+    "height": [
+     212,
+     217,
+     327,
+     247,
+     100,
+     147,
+     147,
+     187,
+     182,
+     309,
+     317,
+     314,
+     313
+    ]
+   },
+   "source": "pajero-body-manual"
+  }
+ },
+ "sources": {
+  "pajero-2011-00": {
+   "ru": "Руководство Pajero IV 2011, гл. 00",
+   "en": "Pajero IV 2011 workshop manual, ch. 00"
+  },
+  "pajero-2011-13c": {
+   "ru": "Руководство Pajero IV 2011, гл. 13C",
+   "en": "Pajero IV 2011 workshop manual, ch. 13C"
+  },
+  "pajero-2011-31": {
+   "ru": "Руководство Pajero IV 2011, гл. 31",
+   "en": "Pajero IV 2011 workshop manual, ch. 31"
+  },
+  "pajero-2011-42": {
+   "ru": "Руководство Pajero IV 2011, гл. 42",
+   "en": "Pajero IV 2011 workshop manual, ch. 42"
+  },
+  "pajero-2011-51": {
+   "ru": "Руководство Pajero IV 2011, гл. 51",
+   "en": "Pajero IV 2011 workshop manual, ch. 51"
+  },
+  "pajero-2011-52a": {
+   "ru": "Руководство Pajero IV 2011, гл. 52A",
+   "en": "Pajero IV 2011 workshop manual, ch. 52A"
+  },
+  "pajero-2011-54a": {
+   "ru": "Руководство Pajero IV 2011, гл. 54A",
+   "en": "Pajero IV 2011 workshop manual, ch. 54A"
+  },
+  "pajero-body-manual": {
+   "ru": "Руководство по ремонту кузова Pajero IV",
+   "en": "Pajero IV body repair manual"
+  },
+  "owner": {
+   "ru": "Снимок самой машины",
+   "en": "Photo of the car itself"
+  },
+  "mmc-parts": {
+   "ru": "Каталог запчастей Mitsubishi, V97W",
+   "en": "Mitsubishi parts catalogue, V97W"
+  }
+ }
+}

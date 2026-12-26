@@ -1,0 +1,54 @@
+name: Engine request
+description: Ask for an engine that is not in the catalogue yet
+title: "Engine: "
+labels: ["engine request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please look first whether [somebody asked for it already](https://github.com/nightlightmare/3d-catalogue/issues?q=is%3Aissue+label%3A%22engine+request%22): a thumbs-up there counts as a vote.
+        You can write in English or in Russian. Please do not attach manuals, scans or links to them.
+  - type: input
+    id: make
+    attributes:
+      label: Make
+      placeholder: Mitsubishi
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Engine code
+      description: As it stands on the block or in the papers
+      placeholder: 4M41
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car and years
+      placeholder: Pajero IV, 2006 to 2021
+    validations:
+      required: true
+  - type: dropdown
+    id: fuel
+    attributes:
+      label: Fuel
+      options:
+        - Petrol
+        - Diesel
+        - Gas
+        - Hybrid
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: differs
+    attributes:
+      label: What is special about it
+      description: Turbo, variable valve timing, changes between the years, what differs on your engine
+  - type: textarea
+    id: photos
+    attributes:
+      label: Your own photos
+      description: They help to get the shapes right. Please cover the number plate and the VIN, everybody can see this page.

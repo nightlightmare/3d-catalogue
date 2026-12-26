@@ -1,0 +1,23 @@
+name: Bug
+description: The page does not work as it should
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Address of the page
+      placeholder: https://nightlightmare.github.io/3d-catalogue/#/engine/mitsubishi/6g75/pajero4
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Pixel 7, Chrome
+    validations:
+      required: true

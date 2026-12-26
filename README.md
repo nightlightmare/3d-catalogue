@@ -1,0 +1,55 @@
+# 3D catalogue of engines and cars
+
+**Take a car apart in the browser.** Turn the model, slide it into an exploded view, take off layer after layer in the order a mechanic
+would, tap any part and read what it is, how many there are, its part number and its torque.
+
+**Open it:** https://nightlightmare.github.io/3d-catalogue/
+
+![Mitsubishi Pajero IV 2011, exploded](docs/cover.jpg)
+
+- Works on a phone and on a computer. No account, no ads, no tracking.
+- English and Russian.
+- **No invented values.** A number or a torque without a source is not shown: the card says "no data". What comes from another version is marked as not confirmed.
+- The models are our own geometry, drawn after workshop drawings. Where a size was not known it is an estimate, and the card says so.
+
+## What is in it
+
+| Vehicle | Entries |
+|---|---|
+| Mitsubishi Pajero IV 2011, long, V97W | the whole car, engine 6G75 3.8 V6 MIVEC, automatic gearbox V5A5A with the Super Select II transfer, body, chassis |
+
+## Ask for an engine or a car
+
+[Request an engine](https://github.com/nightlightmare/3d-catalogue/issues/new?template=engine-request.yml) ·
+[Request a vehicle](https://github.com/nightlightmare/3d-catalogue/issues/new?template=vehicle-request.yml) ·
+[Report wrong data](https://github.com/nightlightmare/3d-catalogue/issues/new?template=wrong-data.yml) ·
+[Report a bug](https://github.com/nightlightmare/3d-catalogue/issues/new?template=bug.yml)
+
+Put a thumbs-up on a request you want too: the votes help to choose what comes next. Please do not attach manuals, scans or drawings from
+them; your own photos are welcome.
+
+## Before you tighten a bolt
+
+This is an unofficial project, not connected with any manufacturer. Check every torque against the manual for your car. The data comes
+without any warranty.
+
+## Run it yourself
+
+```sh
+pnpm install
+pnpm dev
+```
+
+Node 24 and pnpm. The data of every entry lies in `catalogue/`, its shape in `schema/catalogue.schema.json`; `pnpm check:catalogue` checks it.
+
+## Support
+
+The catalogue is free. If it helped you, there is a [page to say thanks](https://nightlightmare.github.io/3d-catalogue/#/support). It is thanks and
+not an order: it does not change the queue.
+
+## Licences
+
+- Code: [MIT](LICENSE)
+- Models and catalogue data (`catalogue/`): [CC BY-SA 4.0](LICENSE-CATALOGUE.md)
+
+Names and trade marks belong to their owners and are used only to say what a part fits.

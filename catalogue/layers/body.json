@@ -1,0 +1,79 @@
+[
+ {
+  "id": "exterior",
+  "name": {
+   "ru": "Наружная отделка",
+   "en": "Outside trim"
+  }
+ },
+ {
+  "id": "bumpers",
+  "name": {
+   "ru": "Бамперы и фары",
+   "en": "Bumpers and lamps"
+  }
+ },
+ {
+  "id": "doors",
+  "name": {
+   "ru": "Двери",
+   "en": "Doors"
+  }
+ },
+ {
+  "id": "panels",
+  "name": {
+   "ru": "Капот и крылья",
+   "en": "Bonnet and wings"
+  }
+ },
+ {
+  "id": "tailgate",
+  "name": {
+   "ru": "Дверь или крышка багажника",
+   "en": "Tailgate or boot lid"
+  }
+ },
+ {
+  "id": "seats",
+  "name": {
+   "ru": "Сиденья",
+   "en": "Seats"
+  }
+ },
+ {
+  "id": "trim",
+  "name": {
+   "ru": "Обивка салона и ремни",
+   "en": "Cabin trim and belts"
+  }
+ },
+ {
+  "id": "dashboard",
+  "name": {
+   "ru": "Панель приборов и консоль",
+   "en": "Dashboard and console"
+  }
+ },
+ {
+  "id": "roof",
+  "name": {
+   "ru": "Люк и рейлинги",
+   "en": "Sunroof and roof rails"
+  }
+ },
+ {
+  "id": "glass",
+  "name": {
+   "ru": "Вклеенные стёкла",
+   "en": "Bonded glass"
+  }
+ },
+ {
+  "id": "shell",
+  "name": {
+   "ru": "Голый кузов",
+   "en": "Bare shell"
+  }
+ }
+]

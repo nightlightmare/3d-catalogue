@@ -1,0 +1,317 @@
+[
+ {
+  "id": "wheels",
+  "name": {
+   "ru": "Колёса и шины",
+   "en": "Wheels and tyres"
+  }
+ },
+ {
+  "id": "tyre-pressure",
+  "name": {
+   "ru": "Контроль давления в шинах",
+   "en": "Tyre pressure monitoring"
+  }
+ },
+ {
+  "id": "battery",
+  "name": {
+   "ru": "Аккумулятор",
+   "en": "Battery"
+  }
+ },
+ {
+  "id": "relay-boxes",
+  "name": {
+   "ru": "Блоки реле и предохранителей",
+   "en": "Relay and fuse boxes"
+  }
+ },
+ {
+  "id": "heater-unit",
+  "name": {
+   "ru": "Отопитель салона",
+   "en": "Heater unit"
+  }
+ },
+ {
+  "id": "blower",
+  "name": {
+   "ru": "Вентилятор салона",
+   "en": "Blower"
+  }
+ },
+ {
+  "id": "refrigerant",
+  "name": {
+   "ru": "Контур кондиционера",
+   "en": "Refrigerant circuit"
+  }
+ },
+ {
+  "id": "rear-climate",
+  "name": {
+   "ru": "Задний отопитель и кондиционер",
+   "en": "Rear heater and air conditioner"
+  }
+ },
+ {
+  "id": "air-cleaner",
+  "name": {
+   "ru": "Воздушный фильтр",
+   "en": "Air cleaner"
+  }
+ },
+ {
+  "id": "charge-air",
+  "name": {
+   "ru": "Наддув и интеркулер",
+   "en": "Turbo piping and intercooler"
+  }
+ },
+ {
+  "id": "radiator",
+  "name": {
+   "ru": "Радиатор",
+   "en": "Radiator"
+  }
+ },
+ {
+  "id": "cooling-hoses",
+  "name": {
+   "ru": "Шланги охлаждения",
+   "en": "Cooling hoses"
+  }
+ },
+ {
+  "id": "front-pipe",
+  "name": {
+   "ru": "Приёмные трубы и катализатор",
+   "en": "Front pipes and catalyst"
+  }
+ },
+ {
+  "id": "silencer",
+  "name": {
+   "ru": "Глушители",
+   "en": "Silencers"
+  }
+ },
+ {
+  "id": "fuel-tank",
+  "name": {
+   "ru": "Топливный бак",
+   "en": "Fuel tank"
+  }
+ },
+ {
+  "id": "fuel-pump",
+  "name": {
+   "ru": "Топливный насос и датчики",
+   "en": "Fuel pump and gauges"
+  }
+ },
+ {
+  "id": "fuel-lines",
+  "name": {
+   "ru": "Топливные магистрали",
+   "en": "Fuel lines"
+  }
+ },
+ {
+  "id": "evaporation",
+  "name": {
+   "ru": "Улавливание паров топлива",
+   "en": "Fuel vapour recovery"
+  }
+ },
+ {
+  "id": "front-propeller-shaft",
+  "name": {
+   "ru": "Передний карданный вал",
+   "en": "Front propeller shaft"
+  }
+ },
+ {
+  "id": "rear-propeller-shaft",
+  "name": {
+   "ru": "Задний карданный вал",
+   "en": "Rear propeller shaft"
+  }
+ },
+ {
+  "id": "front-brakes",
+  "name": {
+   "ru": "Передние тормоза",
+   "en": "Front brakes"
+  }
+ },
+ {
+  "id": "rear-brakes",
+  "name": {
+   "ru": "Задние тормоза",
+   "en": "Rear brakes"
+  }
+ },
+ {
+  "id": "parking-brake",
+  "name": {
+   "ru": "Стояночный тормоз",
+   "en": "Parking brake"
+  }
+ },
+ {
+  "id": "brake-control",
+  "name": {
+   "ru": "Педаль, усилитель и главный цилиндр",
+   "en": "Pedal, booster and master cylinder"
+  }
+ },
+ {
+  "id": "brake-lines",
+  "name": {
+   "ru": "Тормозные магистрали",
+   "en": "Brake lines"
+  }
+ },
+ {
+  "id": "brake-electronics",
+  "name": {
+   "ru": "ABS и стабилизация",
+   "en": "ABS and stability control"
+  }
+ },
+ {
+  "id": "steering-column",
+  "name": {
+   "ru": "Рулевая колонка и вал",
+   "en": "Steering column and shaft"
+  }
+ },
+ {
+  "id": "steering-gear",
+  "name": {
+   "ru": "Рулевой механизм",
+   "en": "Steering gear"
+  }
+ },
+ {
+  "id": "steering-hydraulics",
+  "name": {
+   "ru": "Гидравлика руля",
+   "en": "Steering hydraulics"
+  }
+ },
+ {
+  "id": "front-hubs",
+  "name": {
+   "ru": "Передние ступицы",
+   "en": "Front hubs"
+  }
+ },
+ {
+  "id": "rear-hubs",
+  "name": {
+   "ru": "Задние ступицы",
+   "en": "Rear hubs"
+  }
+ },
+ {
+  "id": "front-drive-shafts",
+  "name": {
+   "ru": "Передние приводы",
+   "en": "Front drive shafts"
+  }
+ },
+ {
+  "id": "rear-drive-shafts",
+  "name": {
+   "ru": "Задние приводы",
+   "en": "Rear drive shafts"
+  }
+ },
+ {
+  "id": "front-differential",
+  "name": {
+   "ru": "Передний редуктор",
+   "en": "Front differential"
+  }
+ },
+ {
+  "id": "rear-differential",
+  "name": {
+   "ru": "Задний редуктор",
+   "en": "Rear differential"
+  }
+ },
+ {
+  "id": "beam-axle",
+  "name": {
+   "ru": "Неразрезной мост",
+   "en": "Beam axle"
+  }
+ },
+ {
+  "id": "front-arms",
+  "name": {
+   "ru": "Рычаги передней подвески",
+   "en": "Front suspension arms"
+  }
+ },
+ {
+  "id": "front-springs",
+  "name": {
+   "ru": "Передние пружины и амортизаторы",
+   "en": "Front springs and dampers"
+  }
+ },
+ {
+  "id": "front-stabilizer",
+  "name": {
+   "ru": "Передний стабилизатор",
+   "en": "Front stabilizer"
+  }
+ },
+ {
+  "id": "rear-arms",
+  "name": {
+   "ru": "Рычаги задней подвески",
+   "en": "Rear suspension arms"
+  }
+ },
+ {
+  "id": "rear-springs",
+  "name": {
+   "ru": "Задние пружины и амортизаторы",
+   "en": "Rear springs and dampers"
+  }
+ },
+ {
+  "id": "rear-stabilizer",
+  "name": {
+   "ru": "Задний стабилизатор",
+   "en": "Rear stabilizer"
+  }
+ },
+ {
+  "id": "cross-members",
+  "name": {
+   "ru": "Поперечины",
+   "en": "Cross members"
+  }
+ },
+ {
+  "id": "engine-mounts",
+  "name": {
+   "ru": "Опоры двигателя",
+   "en": "Engine mounts"
+  }
+ },
+ {
+  "id": "frame-rails",
+  "name": {
+   "ru": "Рама",
+   "en": "Ladder frame"
+  }
+ }
+]

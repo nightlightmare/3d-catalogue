@@ -1,0 +1,79 @@
+[
+ {
+  "id": "cover",
+  "name": {
+   "ru": "Декоративная крышка",
+   "en": "Engine cover"
+  }
+ },
+ {
+  "id": "intake",
+  "name": {
+   "ru": "Впуск и топливо",
+   "en": "Intake and fuel"
+  }
+ },
+ {
+  "id": "accessories",
+  "name": {
+   "ru": "Навесное, ремни, выпуск",
+   "en": "Accessories, belts, exhaust"
+  }
+ },
+ {
+  "id": "timing",
+  "name": {
+   "ru": "Привод ГРМ",
+   "en": "Timing drive"
+  }
+ },
+ {
+  "id": "rocker-covers",
+  "name": {
+   "ru": "Клапанные крышки",
+   "en": "Rocker covers"
+  }
+ },
+ {
+  "id": "valvetrain",
+  "name": {
+   "ru": "Распредвалы и коромысла",
+   "en": "Camshafts and rockers"
+  }
+ },
+ {
+  "id": "heads",
+  "name": {
+   "ru": "Головки блока",
+   "en": "Cylinder heads"
+  }
+ },
+ {
+  "id": "lubrication",
+  "name": {
+   "ru": "Поддон и маслонасос",
+   "en": "Oil pan and pump"
+  }
+ },
+ {
+  "id": "pistons",
+  "name": {
+   "ru": "Поршни и шатуны",
+   "en": "Pistons and rods"
+  }
+ },
+ {
+  "id": "crankshaft",
+  "name": {
+   "ru": "Коленвал",
+   "en": "Crankshaft"
+  }
+ },
+ {
+  "id": "block",
+  "name": {
+   "ru": "Блок",
+   "en": "Block"
+  }
+ }
+]

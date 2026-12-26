@@ -1,0 +1,100 @@
+[
+ {
+  "id": "wheels",
+  "name": {
+   "ru": "Колёса",
+   "en": "Wheels"
+  }
+ },
+ {
+  "id": "electrics",
+  "name": {
+   "ru": "Аккумулятор и блоки реле",
+   "en": "Battery and relay boxes"
+  }
+ },
+ {
+  "id": "climate",
+  "name": {
+   "ru": "Отопитель и кондиционер",
+   "en": "Heater and air conditioner"
+  }
+ },
+ {
+  "id": "air-intake",
+  "name": {
+   "ru": "Воздушный фильтр и впускные рукава",
+   "en": "Air cleaner and ducts"
+  }
+ },
+ {
+  "id": "cooling",
+  "name": {
+   "ru": "Радиатор и охлаждение",
+   "en": "Radiator and cooling"
+  }
+ },
+ {
+  "id": "exhaust",
+  "name": {
+   "ru": "Выпускная система",
+   "en": "Exhaust system"
+  }
+ },
+ {
+  "id": "fuel",
+  "name": {
+   "ru": "Топливный бак и магистрали",
+   "en": "Fuel tank and lines"
+  }
+ },
+ {
+  "id": "propeller-shafts",
+  "name": {
+   "ru": "Карданные валы",
+   "en": "Propeller shafts"
+  }
+ },
+ {
+  "id": "brakes",
+  "name": {
+   "ru": "Тормоза",
+   "en": "Brakes"
+  }
+ },
+ {
+  "id": "steering",
+  "name": {
+   "ru": "Рулевое управление",
+   "en": "Steering"
+  }
+ },
+ {
+  "id": "axles",
+  "name": {
+   "ru": "Ступицы, приводы и редукторы",
+   "en": "Hubs, drive shafts and differentials"
+  }
+ },
+ {
+  "id": "front-suspension",
+  "name": {
+   "ru": "Передняя подвеска",
+   "en": "Front suspension"
+  }
+ },
+ {
+  "id": "rear-suspension",
+  "name": {
+   "ru": "Задняя подвеска",
+   "en": "Rear suspension"
+  }
+ },
+ {
+  "id": "frame",
+  "name": {
+   "ru": "Поперечины и опоры агрегатов",
+   "en": "Cross members and mounts"
+  }
+ }
+]

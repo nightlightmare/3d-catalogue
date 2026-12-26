@@ -1,0 +1,86 @@
+[
+ {
+  "id": "controls",
+  "name": {
+   "ru": "Рычаги и тросы",
+   "en": "Levers and cables"
+  }
+ },
+ {
+  "id": "outside",
+  "name": {
+   "ru": "Опора, проводка, датчики",
+   "en": "Mount, wiring, sensors"
+  }
+ },
+ {
+  "id": "transfer-switching",
+  "name": {
+   "ru": "Раздатка: привод и крышки",
+   "en": "Transfer: actuator and covers"
+  }
+ },
+ {
+  "id": "transfer-rear",
+  "name": {
+   "ru": "Раздатка: цепь и дифференциал",
+   "en": "Transfer: chain and differential"
+  }
+ },
+ {
+  "id": "transfer-range",
+  "name": {
+   "ru": "Раздатка: понижающая передача",
+   "en": "Transfer: low range"
+  }
+ },
+ {
+  "id": "tail",
+  "name": {
+   "ru": "Задняя крышка и парковка",
+   "en": "Rear cover and parking lock"
+  }
+ },
+ {
+  "id": "converter",
+  "name": {
+   "ru": "Гидротрансформатор и сцепление",
+   "en": "Torque converter and clutch"
+  }
+ },
+ {
+  "id": "hydraulics",
+  "name": {
+   "ru": "Поддон и гидроблок",
+   "en": "Pan and valve body"
+  }
+ },
+ {
+  "id": "input",
+  "name": {
+   "ru": "Насос и входные муфты",
+   "en": "Pump and input clutches"
+  }
+ },
+ {
+  "id": "main-gears",
+  "name": {
+   "ru": "Основные передачи",
+   "en": "Main gears"
+  }
+ },
+ {
+  "id": "rear-gears",
+  "name": {
+   "ru": "Задние передачи",
+   "en": "Rear gears"
+  }
+ },
+ {
+  "id": "case",
+  "name": {
+   "ru": "Картер",
+   "en": "Case"
+  }
+ }
+]

@@ -1,0 +1,39 @@
+name: Wrong data
+description: A name, a part number, a torque, a count or a shape is wrong
+title: "Wrong data: "
+labels: ["wrong data"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: Filled in when you come from the card of a part
+      placeholder: mitsubishi-6g75-pajero4
+    validations:
+      required: true
+  - type: input
+    id: part
+    attributes:
+      label: Part
+      placeholder: Cylinder head bolt
+    validations:
+      required: true
+  - type: input
+    id: shown
+    attributes:
+      label: What the catalogue shows
+    validations:
+      required: true
+  - type: input
+    id: right
+    attributes:
+      label: What is right
+    validations:
+      required: true
+  - type: input
+    id: known-from
+    attributes:
+      label: Where you know it from
+      description: Name of the manual with year and chapter, or "measured on my car". Please no scans and no links to manuals.
+    validations:
+      required: true

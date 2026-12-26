@@ -1,0 +1,86 @@
+{
+ "id": "mitsubishi-6g75-pajero4",
+ "status": "accepted",
+ "make": "Mitsubishi",
+ "code": "6G75",
+ "family": "6G7",
+ "version": {
+  "ru": "Pajero IV, 2011",
+  "en": "Pajero IV, 2011",
+  "bodyCode": "V97W",
+  "year": 2011
+ },
+ "name": {
+  "ru": "6G75 3.8 V6 MIVEC",
+  "en": "6G75 3.8 V6 MIVEC"
+ },
+ "specs": {
+  "layout": "V6, 60°, SOHC, 24 valves",
+  "displacementCc": 3828,
+  "boreMm": 95.0,
+  "strokeMm": 90.0,
+  "compression": 9.8,
+  "mainJournalMm": 64.0,
+  "crankPinMm": 55.0,
+  "pistonPinMm": 22.0,
+  "camJournalMm": 45,
+  "headHeightMm": 120,
+  "valveStemMm": 6.0,
+  "valveLengthMm": {
+   "intake": 109.33,
+   "exhaust": 113.5
+  },
+  "valveSpringFreeMm": {
+   "intake": 56.19,
+   "exhaust": 53.3
+  },
+  "camHeightMm": {
+   "intakeLow": 36.228,
+   "intakeHigh": 37.209,
+   "exhaust": 37.874
+  },
+  "banks": {
+   "right": [
+    1,
+    3,
+    5
+   ],
+   "left": [
+    2,
+    4,
+    6
+   ]
+  },
+  "source": "pajero-2011-11b"
+ },
+ "sources": {
+  "pajero-2011-11a": {
+   "ru": "Руководство Pajero IV 2011, гл. 11A",
+   "en": "Pajero IV 2011 workshop manual, ch. 11A"
+  },
+  "pajero-2011-11b": {
+   "ru": "Руководство Pajero IV 2011, гл. 11B",
+   "en": "Pajero IV 2011 workshop manual, ch. 11B"
+  },
+  "pajero-2011-14": {
+   "ru": "Руководство Pajero IV 2011, гл. 14",
+   "en": "Pajero IV 2011 workshop manual, ch. 14"
+  },
+  "pajero-2011-15": {
+   "ru": "Руководство Pajero IV 2011, гл. 15",
+   "en": "Pajero IV 2011 workshop manual, ch. 15"
+  },
+  "pajero-2011-16": {
+   "ru": "Руководство Pajero IV 2011, гл. 16",
+   "en": "Pajero IV 2011 workshop manual, ch. 16"
+  },
+  "pajero-2011-55": {
+   "ru": "Руководство Pajero IV 2011, гл. 55",
+   "en": "Pajero IV 2011 workshop manual, ch. 55"
+  },
+  "mmc-parts": {
+   "ru": "Каталог запчастей Mitsubishi, V97W",
+   "en": "Mitsubishi parts catalogue, V97W"
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "mitsubishi-v97w-chassis-pajero4",
+ "status": "accepted",
+ "make": "Mitsubishi",
+ "code": "V97W chassis",
+ "version": {
+  "ru": "Pajero IV, 2011, длинный, 3.8, автомат",
+  "en": "Pajero IV, 2011, long, 3.8, automatic",
+  "bodyCode": "V97W",
+  "year": 2011
+ },
+ "name": {
+  "ru": "Pajero IV, ходовая часть и системы",
+  "en": "Pajero IV, chassis and systems"
+ },
+ "specs": {
+  "wheelbaseMm": 2780,
+  "trackMm": {
+   "front": 1570,
+   "rear": 1570
+  },
+  "source": "pajero-2011-00",
+  "wheels": {
+   "rim": "18x7 1/2J",
+   "offsetMm": 46,
+   "boltCircleMm": 139.7,
+   "nuts": 6,
+   "tyre": "265/60R18 110H",
+   "source": "pajero-2011-31"
+  },
+  "finalDrive": {
+   "front": 4.3,
+   "rear": 4.3,
+   "source": "pajero-2011-26"
+  },
+  "discsMm": {
+   "frontEffective": 280,
+   "frontThickness": 28,
+   "rearEffective": 285,
+   "rearThickness": 18,
+   "frontOutside": null,
+   "rearOutside": null,
+   "source": "pajero-2011-35"
+  },
+  "alignment": {
+   "caster": "3°31' ± 1°00'",
+   "camber": "0°00' ± 0°30'",
+   "kingPinInclination": "11°30'",
+   "source": "pajero-2011-33"
+  }
+ },
+ "sources": {
+  "pajero-2011-00": {
+   "ru": "Руководство Pajero IV 2011, гл. 00",
+   "en": "Pajero IV 2011 workshop manual, ch. 00"
+  },
+  "pajero-2011-12": {
+   "ru": "Руководство Pajero IV 2011, гл. 12",
+   "en": "Pajero IV 2011 workshop manual, ch. 12"
+  },
+  "pajero-2011-13a": {
+   "ru": "Руководство Pajero IV 2011, гл. 13A",
+   "en": "Pajero IV 2011 workshop manual, ch. 13A"
+  },
+  "pajero-2011-13c": {
+   "ru": "Руководство Pajero IV 2011, гл. 13C",
+   "en": "Pajero IV 2011 workshop manual, ch. 13C"
+  },
+  "pajero-2011-14": {
+   "ru": "Руководство Pajero IV 2011, гл. 14",
+   "en": "Pajero IV 2011 workshop manual, ch. 14"
+  },
+  "pajero-2011-15": {
+   "ru": "Руководство Pajero IV 2011, гл. 15",
+   "en": "Pajero IV 2011 workshop manual, ch. 15"
+  },
+  "pajero-2011-17": {
+   "ru": "Руководство Pajero IV 2011, гл. 17",
+   "en": "Pajero IV 2011 workshop manual, ch. 17"
+  },
+  "pajero-2011-25": {
+   "ru": "Руководство Pajero IV 2011, гл. 25",
+   "en": "Pajero IV 2011 workshop manual, ch. 25"
+  },
+  "pajero-2011-26": {
+   "ru": "Руководство Pajero IV 2011, гл. 26",
+   "en": "Pajero IV 2011 workshop manual, ch. 26"
+  },
+  "pajero-2011-27": {
+   "ru": "Руководство Pajero IV 2011, гл. 27",
+   "en": "Pajero IV 2011 workshop manual, ch. 27"
+  },
+  "pajero-2011-31": {
+   "ru": "Руководство Pajero IV 2011, гл. 31",
+   "en": "Pajero IV 2011 workshop manual, ch. 31"
+  },
+  "pajero-2011-32": {
+   "ru": "Руководство Pajero IV 2011, гл. 32",
+   "en": "Pajero IV 2011 workshop manual, ch. 32"
+  },
+  "pajero-2011-33": {
+   "ru": "Руководство Pajero IV 2011, гл. 33",
+   "en": "Pajero IV 2011 workshop manual, ch. 33"
+  },
+  "pajero-2011-34": {
+   "ru": "Руководство Pajero IV 2011, гл. 34",
+   "en": "Pajero IV 2011 workshop manual, ch. 34"
+  },
+  "pajero-2011-35": {
+   "ru": "Руководство Pajero IV 2011, гл. 35",
+   "en": "Pajero IV 2011 workshop manual, ch. 35"
+  },
+  "pajero-2011-36": {
+   "ru": "Руководство Pajero IV 2011, гл. 36",
+   "en": "Pajero IV 2011 workshop manual, ch. 36"
+  },
+  "pajero-2011-37": {
+   "ru": "Руководство Pajero IV 2011, гл. 37",
+   "en": "Pajero IV 2011 workshop manual, ch. 37"
+  },
+  "pajero-2011-54a": {
+   "ru": "Руководство Pajero IV 2011, гл. 54A",
+   "en": "Pajero IV 2011 workshop manual, ch. 54A"
+  },
+  "pajero-2011-55": {
+   "ru": "Руководство Pajero IV 2011, гл. 55",
+   "en": "Pajero IV 2011 workshop manual, ch. 55"
+  },
+  "mmc-parts": {
+   "ru": "Каталог запчастей Mitsubishi, V97W",
+   "en": "Mitsubishi parts catalogue, V97W"
+  }
+ }
+}

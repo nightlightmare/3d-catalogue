@@ -1,0 +1,7190 @@
+[
+ {
+  "kind": "engine-cover",
+  "layer": "cover",
+  "unit": "cover",
+  "step": 1,
+  "name": {
+   "ru": "Декоративная крышка двигателя",
+   "en": "Engine cover"
+  },
+  "purpose": {
+   "ru": "Закрывает впускной коллектор и проводку сверху, глушит шум впуска и форсунок.",
+   "en": "Covers the inlet manifold and the wiring from above and dampens the noise of the inlet and the injectors."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1003A090",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "3,0 ± 0,5",
+    "unit": "N·m",
+    "source": "pajero-2011-11a",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11a",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "control-harness",
+  "layer": "intake",
+  "unit": "wiring",
+  "step": 1,
+  "name": {
+   "ru": "Жгут проводов управления двигателем",
+   "en": "Control wiring harness"
+  },
+  "purpose": {
+   "ru": "Соединяет датчики, форсунки и клапаны двигателя с блоком управления.",
+   "en": "Connects the sensors, injectors and valves of the engine to the control unit."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "battery-harness",
+  "layer": "intake",
+  "unit": "wiring",
+  "step": 2,
+  "name": {
+   "ru": "Силовой жгут проводов",
+   "en": "Battery wiring harness"
+  },
+  "purpose": {
+   "ru": "Толстые провода: ток от аккумулятора к стартеру и от генератора обратно на зарядку.",
+   "en": "Heavy cables: current from the battery to the starter and from the alternator back for charging."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vacuum-tank",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 3,
+  "name": {
+   "ru": "Вакуумный бачок",
+   "en": "Vacuum tank"
+  },
+  "purpose": {
+   "ru": "Запас разрежения, чтобы заслонки впуска переключались и при открытом дросселе.",
+   "en": "Keeps a store of vacuum, so that the inlet valves can switch even with the throttle open."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD125817",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vic-solenoid",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 4,
+  "name": {
+   "ru": "Электромагнитный клапан изменяемого впуска",
+   "en": "Variable induction control solenoid valve"
+  },
+  "purpose": {
+   "ru": "По команде блока управления подаёт разрежение на привод заслонок и меняет длину впуска.",
+   "en": "Sends vacuum to the actuator of the inlet valves when the control unit says so, and so changes the length of the inlet."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [
+   {
+    "value": "10 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "conflict",
+    "for": "Болт"
+   },
+   {
+    "value": "9,5 ± 2,5",
+    "unit": "N·m",
+    "source": "pajero-2011-15",
+    "status": "conflict",
+    "for": {
+     "ru": "Болт",
+     "en": "Bolt"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vacuum-hoses",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 5,
+  "name": {
+   "ru": "Вакуумные шланги",
+   "en": "Vacuum hoses"
+  },
+  "purpose": {
+   "ru": "Гибкие шланги разрежения и продувки топливных паров.",
+   "en": "Flexible hoses of the vacuum and of the fuel vapour purge."
+  },
+  "qty": 6,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vacuum-pipes",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 6,
+  "name": {
+   "ru": "Вакуумные трубки",
+   "en": "Vacuum pipes"
+  },
+  "purpose": {
+   "ru": "Стальные трубки разрежения и вентиляции, закреплены на ресивере.",
+   "en": "Steel pipes of the vacuum and ventilation, fixed to the inlet plenum."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "purge-hose",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 7,
+  "name": {
+   "ru": "Шланг продувки адсорбера",
+   "en": "Purge hose"
+  },
+  "purpose": {
+   "ru": "Ведёт пары топлива от камеры к клапану продувки.",
+   "en": "Leads the fuel vapour from the chamber to the purge valve."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "purge-chamber",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 8,
+  "name": {
+   "ru": "Камера системы продувки",
+   "en": "Chamber assembly"
+  },
+  "purpose": {
+   "ru": "Сглаживает толчки от клапана продувки, чтобы их не было слышно.",
+   "en": "Evens out the pulses of the purge valve, so that they are not heard."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "2032A005",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "purge-valve",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 9,
+  "name": {
+   "ru": "Клапан продувки адсорбера",
+   "en": "Purge control solenoid valve"
+  },
+  "purpose": {
+   "ru": "Пускает во впуск пары топлива, собранные адсорбером.",
+   "en": "Lets the fuel vapour collected in the canister into the inlet."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [
+   {
+    "value": "5,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "breather-water-hose",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 10,
+  "name": {
+   "ru": "Шланг сапуна и охлаждающей жидкости",
+   "en": "Breather and water hose"
+  },
+  "purpose": {
+   "ru": "Выводит картерные газы из-под клапанной крышки к впуску; в одной связке с ним идёт шланг охлаждающей жидкости.",
+   "en": "Takes crankcase gases from the rocker cover to the inlet; a coolant hose runs in the same bundle."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1035A799",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pcv-hoses",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 11,
+  "name": {
+   "ru": "Шланги вентиляции картера",
+   "en": "PCV hoses"
+  },
+  "purpose": {
+   "ru": "Ведут газы из двигателя обратно во впуск.",
+   "en": "Lead the crankcase gases back into the inlet."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1035A801",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1035A802",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pcv-valve",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 12,
+  "name": {
+   "ru": "Клапан вентиляции картера",
+   "en": "PCV valve"
+  },
+  "purpose": {
+   "ru": "Дозирует, сколько картерных газов уходит во впуск.",
+   "en": "Meters how much crankcase gas goes into the inlet."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1035A422",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "2,5 ± 0,4",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Клапан"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "egr-cover",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 13,
+  "name": {
+   "ru": "Заглушка на месте клапана рециркуляции",
+   "en": "Inlet manifold cover (no EGR)"
+  },
+  "purpose": {
+   "ru": "Закрывает место на ресивере, где у других версий стоит клапан рециркуляции отработавших газов. У этой машины клапана нет.",
+   "en": "Closes the place on the plenum where other versions have the exhaust gas recirculation valve. This car has none."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MD103510",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2008-09..2009-08"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "mmc-parts",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "egr-cover-gasket",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 14,
+  "name": {
+   "ru": "Прокладка заглушки",
+   "en": "Cover gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет заглушку на ресивере.",
+   "en": "Seals the cover on the plenum."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MR578298",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2008-09..2009-08"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "mmc-parts",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "map-sensor",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 15,
+  "name": {
+   "ru": "Датчик давления во впускном коллекторе",
+   "en": "Manifold absolute pressure sensor"
+  },
+  "purpose": {
+   "ru": "Измеряет давление во впуске. По нему блок управления узнаёт нагрузку двигателя.",
+   "en": "Measures the pressure in the inlet. The control unit learns the load of the engine from it."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1865A139",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "5,5 ± 1,5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "conflict",
+    "for": "Болт"
+   },
+   {
+    "value": "5,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2011-15",
+    "status": "conflict",
+    "for": {
+     "ru": "Болт",
+     "en": "Bolt"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "plenum-stay",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 16,
+  "name": {
+   "ru": "Опора ресивера",
+   "en": "Air intake plenum stay"
+  },
+  "purpose": {
+   "ru": "Держит ресивер снизу, чтобы он не качался вместе с дросселем.",
+   "en": "Holds the plenum from below, so that it does not shake with the throttle body."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "1542A082",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "22 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M8"
+   },
+   {
+    "value": "49 ± 6",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M10"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-outlet-bracket",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 17,
+  "name": {
+   "ru": "Кронштейн выпускного патрубка охлаждения",
+   "en": "Water outlet fitting bracket"
+  },
+  "purpose": {
+   "ru": "Притягивает выпускной патрубок охлаждения к ресиверу, чтобы он не раскачивался.",
+   "en": "Ties the water outlet fitting to the inlet plenum so that it cannot shake."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MN155168",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "purge-hose-bracket",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 18,
+  "name": {
+   "ru": "Кронштейн шланга продувки",
+   "en": "Purge hose bracket"
+  },
+  "purpose": {
+   "ru": "Держит шланг продувки адсорбера у дроссельного узла.",
+   "en": "Holds the hose of the canister purge at the throttle body."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "throttle-water-hose",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 19,
+  "name": {
+   "ru": "Шланг подогрева дроссельного узла",
+   "en": "Throttle body water hose"
+  },
+  "purpose": {
+   "ru": "Подводит охлаждающую жидкость к дроссельному узлу: он прогревается и не обмерзает.",
+   "en": "Brings coolant to the throttle body, which warms it and keeps ice away."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "throttle-body",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 20,
+  "name": {
+   "ru": "Дроссельный узел",
+   "en": "Throttle body"
+  },
+  "purpose": {
+   "ru": "Заслонкой с электроприводом регулирует, сколько воздуха идёт в двигатель.",
+   "en": "Controls how much air goes into the engine with a flap turned by a motor."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "1450A098",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "9,5 ± 2,5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "throttle-gasket",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 21,
+  "name": {
+   "ru": "Прокладка дроссельного узла",
+   "en": "Throttle body gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет дроссель на ресивере.",
+   "en": "Seals the throttle body on the plenum."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "MN158296",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "plenum",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 22,
+  "name": {
+   "ru": "Ресивер (верхний впускной коллектор)",
+   "en": "Air intake plenum"
+  },
+  "purpose": {
+   "ru": "Собирает воздух после дросселя и раздаёт его шести цилиндрам по длинным каналам.",
+   "en": "Collects the air behind the throttle and gives it to the six cylinders through long runners."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1542A081",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "13 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M6 × 20"
+   },
+   {
+    "value": "22 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M8 × 100 и M8 × 160"
+   },
+   {
+    "value": "9,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "plenum-valve-gaskets",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 23,
+  "name": {
+   "ru": "Прокладки блока заслонок",
+   "en": "Air intake plenum valve gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют ресивер и корпус заслонок: одна для длинных каналов, другая для коротких.",
+   "en": "Seal the plenum on the valve body: one for the long runners, the other for the short ones."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR561582",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MR561581",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "plenum-valve",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 24,
+  "name": {
+   "ru": "Блок заслонок изменяемого впуска",
+   "en": "Air intake plenum valve assembly"
+  },
+  "purpose": {
+   "ru": "Заслонки открывают воздуху короткий путь на высоких оборотах и закрывают его на низких.",
+   "en": "Its flaps open a short way for the air at high speed and close it at low speed."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MN135871",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "plenum-gasket",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 25,
+  "name": {
+   "ru": "Прокладка ресивера",
+   "en": "Air intake plenum gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет корпус заслонок на впускном коллекторе.",
+   "en": "Seals the valve body on the inlet manifold."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR561584",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "injector-harness",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 26,
+  "name": {
+   "ru": "Жгуты форсунок",
+   "en": "Injector harness"
+  },
+  "purpose": {
+   "ru": "Провода к форсункам одного ряда цилиндров.",
+   "en": "Wires to the injectors of one bank."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "delivery-pipe-r",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 27,
+  "name": {
+   "ru": "Топливная рампа, правая",
+   "en": "Delivery pipe, right"
+  },
+  "purpose": {
+   "ru": "Подводит топливо под давлением к трём правым форсункам.",
+   "en": "Brings fuel under pressure to the three right injectors."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1465A346",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "12 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "delivery-pipe-l",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 28,
+  "name": {
+   "ru": "Топливная рампа, левая",
+   "en": "Delivery pipe, left"
+  },
+  "purpose": {
+   "ru": "Подводит топливо под давлением к трём левым форсункам.",
+   "en": "Brings fuel under pressure to the three left injectors."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1465A347",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "12 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-tube",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 29,
+  "name": {
+   "ru": "Топливная трубка высокого давления",
+   "en": "Fuel high pressure tube"
+  },
+  "purpose": {
+   "ru": "Соединяет правую и левую топливные рейки.",
+   "en": "Joins the right and left delivery pipes."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1465A348",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "injector",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 30,
+  "name": {
+   "ru": "Топливная форсунка",
+   "en": "Injector"
+  },
+  "purpose": {
+   "ru": "Впрыскивает топливо к впускным клапанам.",
+   "en": "Sprays fuel at the inlet valves."
+  },
+  "qty": 6,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1465A069",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "injector-support",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 31,
+  "name": {
+   "ru": "Фиксатор форсунки",
+   "en": "Injector support"
+  },
+  "purpose": {
+   "ru": "Пружинная скоба, держит форсунку в рейке.",
+   "en": "Spring clip that holds the injector in the delivery pipe."
+  },
+  "qty": 6,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1465A528",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "injector-o-rings",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 32,
+  "name": {
+   "ru": "Уплотнительные кольца форсунок",
+   "en": "Injector O-rings"
+  },
+  "purpose": {
+   "ru": "Уплотняют форсунку: верхнее в рейке, нижнее в коллекторе.",
+   "en": "Seal the injector: the upper one in the delivery pipe, the lower one in the manifold."
+  },
+  "qty": 12,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1465A094",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1465A308",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2008-02..2008-08"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "delivery-pipe-insulator",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 33,
+  "name": {
+   "ru": "Втулки топливной рампы",
+   "en": "Insulator"
+  },
+  "purpose": {
+   "ru": "Втулка между рейкой и коллектором, защищает топливо от тепла.",
+   "en": "Bush between the delivery pipe and the manifold, keeps heat away from the fuel."
+  },
+  "qty": 4,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD095402",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "inlet-manifold",
+  "layer": "intake",
+  "unit": "manifold",
+  "step": 34,
+  "name": {
+   "ru": "Впускной коллектор (нижний)",
+   "en": "Inlet manifold"
+  },
+  "purpose": {
+   "ru": "Распределяет воздух из ресивера по впускным каналам обеих головок.",
+   "en": "Leads the air from the plenum to the inlet ports of both heads."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1540A116",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "6,5 ± 1,0 → 22 ± 1 → 22 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки правого ряда: шаги 1, 3 и 5",
+     "en": "Nuts of the right bank: steps 1, 3 and 5"
+    }
+   },
+   {
+    "value": "22 ± 1 → 22 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки левого ряда: шаги 2 и 4",
+     "en": "Nuts of the left bank: steps 2 and 4"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "inlet-manifold-gasket",
+  "layer": "intake",
+  "unit": "manifold",
+  "step": 35,
+  "name": {
+   "ru": "Прокладки впускного коллектора",
+   "en": "Inlet manifold gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняет впускной коллектор на головке.",
+   "en": "Seals the inlet manifold on the head."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1540A194",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fan",
+  "layer": "accessories",
+  "unit": "fan",
+  "step": 1,
+  "name": {
+   "ru": "Вентилятор охлаждения",
+   "en": "Cooling fan"
+  },
+  "purpose": {
+   "ru": "Тянет воздух через радиатор, когда машина стоит или едет медленно.",
+   "en": "Draws air through the radiator when the car stands still or moves slowly."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD356866",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fan-clutch",
+  "layer": "accessories",
+  "unit": "fan",
+  "step": 2,
+  "name": {
+   "ru": "Вискомуфта вентилятора",
+   "en": "Fan clutch"
+  },
+  "purpose": {
+   "ru": "Соединяет вентилятор со шкивом через вязкую жидкость: пока воздух за радиатором холодный, вентилятор почти не крутится.",
+   "en": "Couples the fan to its pulley through a viscous fluid: while the air behind the radiator is cold the fan hardly turns."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MN176301",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fan-pulley",
+  "layer": "accessories",
+  "unit": "fan",
+  "step": 3,
+  "name": {
+   "ru": "Шкив вентилятора",
+   "en": "Cooling fan pulley"
+  },
+  "purpose": {
+   "ru": "Передаёт вращение от ремня на вискомуфту; ремень идёт по нему гладкой стороной.",
+   "en": "Passes the drive of the belt to the fan clutch; the smooth back of the belt runs on it."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD356869",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fan-bracket",
+  "layer": "accessories",
+  "unit": "fan",
+  "step": 4,
+  "name": {
+   "ru": "Кронштейн вентилятора",
+   "en": "Cooling fan bracket"
+  },
+  "purpose": {
+   "ru": "Несёт подшипник, на котором вращаются шкив, муфта и вентилятор.",
+   "en": "Carries the bearing on which the pulley, the clutch and the fan turn."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD364879",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "41 ± 8",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "drive-belt",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 5,
+  "name": {
+   "ru": "Ремень навесного оборудования",
+   "en": "Drive belt"
+  },
+  "purpose": {
+   "ru": "Один ремень крутит от коленвала генератор, насос гидроусилителя, компрессор кондиционера и вентилятор.",
+   "en": "One belt drives the alternator, the steering pump, the air conditioning compressor and the fan from the crankshaft."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "4451A095",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-14",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "belt-idler",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 6,
+  "name": {
+   "ru": "Обводные ролики ремня",
+   "en": "Idler pulleys"
+  },
+  "purpose": {
+   "ru": "Направляют ремень, чтобы он лучше обхватывал шкивы и не задевал соседние детали.",
+   "en": "Guide the belt so that it wraps the pulleys well and stays clear of its neighbours."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD368210",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD368209",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "44 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "belt-tensioner",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 7,
+  "name": {
+   "ru": "Автоматический натяжитель ремня",
+   "en": "Auto tensioner"
+  },
+  "purpose": {
+   "ru": "Пружиной держит ремень натянутым, пока он вытягивается и изнашивается.",
+   "en": "Keeps the belt tight with a spring while it stretches and wears."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1345A078",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "24 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M8"
+   },
+   {
+    "value": "44 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M10"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "accessory-mount",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 8,
+  "name": {
+   "ru": "Кронштейн навесного оборудования",
+   "en": "Accessory mount"
+  },
+  "purpose": {
+   "ru": "Общая литая опора спереди двигателя: на ней стоят ролики, натяжитель, генератор и вентилятор.",
+   "en": "The common casting at the front of the engine that carries the idlers, the tensioner, the alternator and the fan."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD370478",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "44 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M10 × 1,25"
+   },
+   {
+    "value": "41 ± 8",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M10 × 1,5"
+   },
+   {
+    "value": "74 ± 9",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M12"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "accessory-mount-stay",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 9,
+  "name": {
+   "ru": "Подкос кронштейна навесного оборудования",
+   "en": "Accessory mount stay"
+  },
+  "purpose": {
+   "ru": "Усиливает кронштейн навесного там, где его тянет верхний ролик.",
+   "en": "Stiffens the accessory mount where the upper idler pulls on it."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD369162",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "24 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M8"
+   },
+   {
+    "value": "49 ± 9",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M10"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-indicator",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 10,
+  "name": {
+   "ru": "Указатель меток зажигания",
+   "en": "Timing indicator bracket"
+  },
+  "purpose": {
+   "ru": "Шкала над шкивом коленвала: по ней видно положение поршня первого цилиндра и угол зажигания.",
+   "en": "Scale over the crankshaft pulley: it shows the position of the first piston and the ignition timing."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD358545",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-pulley",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 11,
+  "name": {
+   "ru": "Шкив коленвала с демпфером",
+   "en": "Crankshaft pulley"
+  },
+  "purpose": {
+   "ru": "Отдаёт ремню вращение коленвала; резиновое кольцо внутри гасит крутильные колебания вала.",
+   "en": "Gives the belt the turning of the crankshaft; the rubber ring inside damps the twisting of the shaft."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD377380",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-pulley-washer",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 12,
+  "name": {
+   "ru": "Шайба болта шкива коленвала",
+   "en": "Crankshaft pulley washer"
+  },
+  "purpose": {
+   "ru": "Распределяет усилие большого болта по ступице шкива.",
+   "en": "Spreads the force of the large bolt over the hub of the pulley."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MR994412",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-pulley-bolt",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 13,
+  "name": {
+   "ru": "Болт шкива коленвала",
+   "en": "Crankshaft bolt"
+  },
+  "purpose": {
+   "ru": "Стягивает на носке коленвала шкив и звёздочку ремня ГРМ.",
+   "en": "Clamps the pulley and the timing belt sprocket on the nose of the crankshaft."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1100A141",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2007-01..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "185",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "alternator",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 14,
+  "name": {
+   "ru": "Генератор",
+   "en": "Alternator"
+  },
+  "purpose": {
+   "ru": "Питает бортовую сеть и заряжает аккумулятор, пока двигатель работает.",
+   "en": "Feeds the electrical system and charges the battery while the engine runs."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "1800A117",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "23 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M8"
+   },
+   {
+    "value": "49 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M10"
+   },
+   {
+    "value": "12 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-16",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайка провода",
+     "en": "Nut of the terminal"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ps-pump",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 15,
+  "name": {
+   "ru": "Насос гидроусилителя руля",
+   "en": "Power steering oil pump"
+  },
+  "purpose": {
+   "ru": "Создаёт давление жидкости, которое помогает поворачивать руль.",
+   "en": "Makes the fluid pressure that helps to turn the steering wheel."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "4450A157",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "mmc-parts",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ac-compressor",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 16,
+  "name": {
+   "ru": "Компрессор кондиционера",
+   "en": "A/C compressor"
+  },
+  "purpose": {
+   "ru": "Сжимает хладагент кондиционера; включается электромагнитной муфтой в шкиве.",
+   "en": "Compresses the refrigerant of the air conditioning; an electromagnetic clutch in the pulley switches it on."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "7813A292",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2009-11..2010-08"
+   }
+  ],
+  "torque": [
+   {
+    "value": "20 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-55",
+    "status": "confirmed",
+    "for": "Болт"
+   },
+   {
+    "value": "18 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт муфты",
+     "en": "Bolt of the clutch"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ac-bracket",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 17,
+  "name": {
+   "ru": "Кронштейн компрессора кондиционера",
+   "en": "A/C compressor bracket"
+  },
+  "purpose": {
+   "ru": "Крепит компрессор кондиционера к левой стороне блока.",
+   "en": "Fixes the air conditioning compressor to the left side of the block."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MR398429",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "41 ± 8",
+    "unit": "N·m",
+    "source": "pajero-2011-55",
+    "status": "confirmed",
+    "for": "Болт"
+   },
+   {
+    "value": "34,5 ± 13,5",
+    "unit": "N·m",
+    "source": "pajero-2011-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Длинный болт",
+     "en": "Long bolt"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "starter",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 18,
+  "name": {
+   "ru": "Стартер",
+   "en": "Starter motor"
+  },
+  "purpose": {
+   "ru": "Вводит шестерню в зубчатый венец и раскручивает двигатель при пуске.",
+   "en": "Pushes its pinion into the ring gear and spins the engine to start it."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1810A176",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2009-11..2010-03"
+   }
+  ],
+  "torque": [
+   {
+    "value": "30 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-16",
+    "status": "confirmed",
+    "for": "Болт"
+   },
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-16",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайка провода",
+     "en": "Nut of the terminal"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-16",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ignition-coil",
+  "layer": "accessories",
+  "unit": "ignition",
+  "step": 19,
+  "name": {
+   "ru": "Катушка зажигания",
+   "en": "Ignition coil"
+  },
+  "purpose": {
+   "ru": "Делает из напряжения бортовой сети высокое напряжение для искры. Своя катушка на каждую свечу.",
+   "en": "Turns the voltage of the car into the high voltage of the spark. Every plug has its own coil."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1832A026",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "10 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "spark-plug",
+  "layer": "accessories",
+  "unit": "ignition",
+  "step": 20,
+  "name": {
+   "ru": "Свеча зажигания",
+   "en": "Spark plug"
+  },
+  "purpose": {
+   "ru": "Поджигает смесь в цилиндре искрой.",
+   "en": "Lights the mixture in the cylinder with a spark."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MN119942",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2008-09..2009-08"
+   }
+  ],
+  "torque": [
+   {
+    "value": "25 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Свеча"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "coolant-sensor",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 21,
+  "name": {
+   "ru": "Датчик температуры охлаждающей жидкости",
+   "en": "Engine coolant temperature sensor"
+  },
+  "purpose": {
+   "ru": "Сообщает блоку управления температуру двигателя: от неё зависят топливо, зажигание и вентиляторы.",
+   "en": "Tells the control unit how warm the engine is: fuel, ignition and fans depend on it."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1308A012",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "30 ± 9",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Датчик"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-outlet-fitting",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 22,
+  "name": {
+   "ru": "Выпускной патрубок охлаждения",
+   "en": "Water outlet fitting"
+  },
+  "purpose": {
+   "ru": "Собирает горячую жидкость от обеих головок и отдаёт её в верхний шланг радиатора.",
+   "en": "Collects the hot coolant of both heads and sends it to the upper radiator hose."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1305A128",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "12 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-outlet-gasket",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 23,
+  "name": {
+   "ru": "Прокладка выпускного патрубка",
+   "en": "Water outlet fitting gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык выпускного патрубка с корпусом термостата.",
+   "en": "Seals the joint between the water outlet fitting and the thermostat case."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MN128500",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-inlet-fitting",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 24,
+  "name": {
+   "ru": "Впускной патрубок охлаждения",
+   "en": "Water inlet fitting"
+  },
+  "purpose": {
+   "ru": "Принимает охлаждённую жидкость из нижнего шланга радиатора и закрывает термостат.",
+   "en": "Takes the cooled water from the lower radiator hose and closes in the thermostat."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD367779",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "12 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thermostat",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 25,
+  "name": {
+   "ru": "Термостат",
+   "en": "Thermostat"
+  },
+  "purpose": {
+   "ru": "Не пускает жидкость в радиатор, пока двигатель не прогреется, потом открывается и держит температуру.",
+   "en": "Keeps the coolant away from the radiator until the engine is warm, then opens and holds the temperature."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1305A191",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2008-08..2008-08"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thermostat-case",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 26,
+  "name": {
+   "ru": "Корпус термостата",
+   "en": "Thermostat case"
+  },
+  "purpose": {
+   "ru": "Держит термостат; здесь встречаются холодная жидкость из радиатора и горячая из двигателя.",
+   "en": "Holds the thermostat; cold coolant from the radiator meets the hot coolant of the engine here."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1305A418",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD367657",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "9,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thermostat-case-gasket",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 27,
+  "name": {
+   "ru": "Прокладка корпуса термостата",
+   "en": "Thermostat case gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык корпуса термостата с патрубком перепуска.",
+   "en": "Seals the joint between the thermostat case and the by-pass fitting."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD363884",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "bypass-fitting",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 28,
+  "name": {
+   "ru": "Патрубок перепуска водяного насоса",
+   "en": "Water pump by-pass fitting"
+  },
+  "purpose": {
+   "ru": "Ведёт жидкость от термостата в водяной насос; через него же идёт малый круг при прогреве.",
+   "en": "Leads the coolant from the thermostat to the water pump; the small circuit also runs through it while the engine warms up."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD367658",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "12 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к водяному насосу",
+     "en": "Bolt to the water pump"
+    }
+   },
+   {
+    "value": "9,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к корпусу термостата",
+     "en": "Bolt to the thermostat case"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "bypass-fitting-gasket",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 29,
+  "name": {
+   "ru": "Прокладка патрубка перепуска",
+   "en": "By-pass fitting gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык патрубка перепуска с водяным насосом.",
+   "en": "Seals the joint between the by-pass fitting and the water pump."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD359097",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-outlet-pipe",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 30,
+  "name": {
+   "ru": "Выпускная труба охлаждения",
+   "en": "Water outlet pipe"
+  },
+  "purpose": {
+   "ru": "Несёт горячую жидкость от задней стороны головок вперёд, к выпускному патрубку.",
+   "en": "Carries the hot coolant from the rear of the heads forward to the outlet fitting."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1310A508",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-outlet-pipe-o-rings",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 31,
+  "name": {
+   "ru": "Уплотнительные кольца выпускной трубы",
+   "en": "Water outlet pipe O-rings"
+  },
+  "purpose": {
+   "ru": "Уплотняют оба конца выпускной трубы и дают ей немного сдвигаться при нагреве.",
+   "en": "Seal both ends of the outlet pipe and let it move a little as it warms up."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD030764",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-pipe",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 32,
+  "name": {
+   "ru": "Подводящая труба водяного насоса",
+   "en": "Water pump inlet pipe"
+  },
+  "purpose": {
+   "ru": "Возвращает жидкость от отопителя через развал блока к водяному насосу.",
+   "en": "Returns the coolant of the heater through the V of the block to the water pump."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1310A390",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-pipe-o-ring",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 33,
+  "name": {
+   "ru": "Уплотнительное кольцо подводящей трубы",
+   "en": "Water pipe O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет конец трубы в водяном насосе.",
+   "en": "Seals the end of the pipe in the water pump."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD030763",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-hoses",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 34,
+  "name": {
+   "ru": "Шланги охлаждения двигателя",
+   "en": "Water hoses"
+  },
+  "purpose": {
+   "ru": "Короткие шланги между патрубками охлаждения и к дроссельному узлу.",
+   "en": "Short hoses between the coolant fittings and to the throttle body."
+  },
+  "qty": 3,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD308943",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD308942",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1310A453",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1310A431",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-passage",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 35,
+  "name": {
+   "ru": "Перепускной канал между головками",
+   "en": "Water passage"
+  },
+  "purpose": {
+   "ru": "Соединяет каналы охлаждения двух головок сзади и ведёт жидкость в выпускную трубу.",
+   "en": "Joins the coolant passages of the two heads at the rear and leads the coolant to the outlet pipe."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1305A154",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "19 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "conflict",
+    "for": "Болт"
+   },
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-14",
+    "status": "conflict",
+    "for": {
+     "ru": "Болты фланца левого ряда",
+     "en": "Bolts of the flange at the left bank"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-passage-gasket",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 36,
+  "name": {
+   "ru": "Прокладки перепускного канала",
+   "en": "Water passage gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют стыки перепускного канала с головками.",
+   "en": "Seal the joints between the water passage and the heads."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1305A176",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-heat-shield-r",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 37,
+  "name": {
+   "ru": "Теплозащита выпускного коллектора, правая",
+   "en": "Heat protector, right"
+  },
+  "purpose": {
+   "ru": "Закрывает правый коллектор: не даёт ему греть проводку, генератор и стартер.",
+   "en": "Covers the right manifold and keeps its heat away from the wiring, the alternator and the starter."
+  },
+  "qty": 1,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "1555A276",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2008-09..2009-08"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-heat-shield-l",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 38,
+  "name": {
+   "ru": "Теплозащита выпускного коллектора, левая",
+   "en": "Heat protector, left"
+  },
+  "purpose": {
+   "ru": "Закрывает левый коллектор: не даёт ему греть щуп, рулевое управление и шланги.",
+   "en": "Covers the left manifold and keeps its heat away from the dipstick, the steering and the hoses."
+  },
+  "qty": 1,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "1555A275",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-manifold-r",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 39,
+  "name": {
+   "ru": "Выпускной коллектор, правый",
+   "en": "Exhaust manifold, right"
+  },
+  "purpose": {
+   "ru": "Собирает отработавшие газы цилиндров 1, 3 и 5 в одну трубу.",
+   "en": "Collects the exhaust gases of cylinders 1, 3 and 5 into one pipe."
+  },
+  "qty": 1,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "1555A341",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2008-09..2009-08"
+   }
+  ],
+  "torque": [
+   {
+    "value": "44 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-manifold-l",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 40,
+  "name": {
+   "ru": "Выпускной коллектор, левый",
+   "en": "Exhaust manifold, left"
+  },
+  "purpose": {
+   "ru": "Собирает отработавшие газы цилиндров 2, 4 и 6 в одну трубу.",
+   "en": "Collects the exhaust gases of cylinders 2, 4 and 6 into one pipe."
+  },
+  "qty": 1,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "1555A339",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "44 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-gasket",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 41,
+  "name": {
+   "ru": "Прокладки выпускных коллекторов",
+   "en": "Exhaust manifold gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют горячий стык коллекторов с головками.",
+   "en": "Seal the hot joint between the manifolds and the heads."
+  },
+  "qty": 2,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "MR281721",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-hanger",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 42,
+  "name": {
+   "ru": "Подъёмная проушина",
+   "en": "Engine hanger"
+  },
+  "purpose": {
+   "ru": "За неё двигатель цепляют, когда вынимают его из машины.",
+   "en": "The engine is hooked here when it is lifted out of the car."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1003A079",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "36 ± 6",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "dipstick",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 43,
+  "name": {
+   "ru": "Масляный щуп",
+   "en": "Oil level gauge"
+  },
+  "purpose": {
+   "ru": "Показывает уровень масла в поддоне.",
+   "en": "Shows the level of the oil in the pan."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD370103",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "dipstick-guide",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 44,
+  "name": {
+   "ru": "Направляющая масляного щупа",
+   "en": "Oil level gauge guide"
+  },
+  "purpose": {
+   "ru": "Ведёт щуп от верха двигателя в масляный поддон.",
+   "en": "Leads the dipstick from the top of the engine into the oil pan."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "MD368008",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "dipstick-o-rings",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 45,
+  "name": {
+   "ru": "Уплотнительные кольца щупа и направляющей",
+   "en": "Oil level gauge O-rings"
+  },
+  "purpose": {
+   "ru": "Не выпускают масло у рукоятки щупа и там, где направляющая входит в поддон.",
+   "en": "Keep the oil in at the handle of the dipstick and where the guide enters the oil pan."
+  },
+  "qty": 2,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "MD075834",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD317089",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "GAUGE SIDE",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-upper-r",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 1,
+  "name": {
+   "ru": "Верхняя крышка ГРМ, правая",
+   "en": "Timing belt front upper cover, right"
+  },
+  "purpose": {
+   "ru": "Закрывает ремень и правую звёздочку от грязи и посторонних предметов.",
+   "en": "Keeps dirt and loose things off the belt and the right sprocket."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MR994683",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-upper-l",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 2,
+  "name": {
+   "ru": "Верхняя крышка ГРМ, левая",
+   "en": "Timing belt front upper cover, left"
+  },
+  "purpose": {
+   "ru": "Закрывает ремень и левую звёздочку от грязи и посторонних предметов.",
+   "en": "Keeps dirt and loose things off the belt and the left sprocket."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1062A068",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-lower",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 3,
+  "name": {
+   "ru": "Нижняя крышка ГРМ",
+   "en": "Timing belt front lower cover"
+  },
+  "purpose": {
+   "ru": "Закрывает ремень внизу, у коленвала и роликов.",
+   "en": "Covers the belt at the bottom, by the crankshaft and the pulleys."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD366568",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-belt",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 4,
+  "name": {
+   "ru": "Ремень ГРМ",
+   "en": "Timing belt"
+  },
+  "purpose": {
+   "ru": "Вращает распредвалы от коленвала. Зубья не дают клапанам и поршням разойтись по времени.",
+   "en": "Turns the camshafts from the crankshaft. Its teeth keep the valves in time with the pistons."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD358549",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-tensioner",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 5,
+  "name": {
+   "ru": "Гидронатяжитель ремня ГРМ",
+   "en": "Auto-tensioner"
+  },
+  "purpose": {
+   "ru": "Масляный натяжитель: шток давит на рычаг и держит ремень натянутым.",
+   "en": "Oil-filled tensioner: its rod presses on the arm and keeps the belt tight."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD362861",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "23 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "tensioner-pulley",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 6,
+  "name": {
+   "ru": "Натяжной ролик",
+   "en": "Tensioner pulley"
+  },
+  "purpose": {
+   "ru": "Прижимает ремень снаружи. Сидит на эксцентрике, которым выставляют натяжение.",
+   "en": "Presses the belt from outside. It sits on an eccentric that sets the tension."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD140071",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "48 ± 6",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "tensioner-arm",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 7,
+  "name": {
+   "ru": "Рычаг натяжителя",
+   "en": "Tensioner arm"
+  },
+  "purpose": {
+   "ru": "Передаёт усилие натяжителя на ролик.",
+   "en": "Passes the force of the tensioner to the pulley."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD151401",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "44 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "tensioner-shaft",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 8,
+  "name": {
+   "ru": "Ось рычага натяжителя",
+   "en": "Tensioner arm shaft"
+  },
+  "purpose": {
+   "ru": "Ось, на которой качается рычаг натяжителя.",
+   "en": "The axis on which the tensioner arm swings."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD145168",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-idler",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 9,
+  "name": {
+   "ru": "Обводной ролик ремня ГРМ",
+   "en": "Idler pulley"
+  },
+  "purpose": {
+   "ru": "Направляет ремень между коленвалом и левой звёздочкой.",
+   "en": "Guides the belt between the crankshaft and the left sprocket."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD319022",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "44 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-idler-spacer",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 10,
+  "name": {
+   "ru": "Проставка обводного ролика",
+   "en": "Idler pulley spacer"
+  },
+  "purpose": {
+   "ru": "Держит обводной ролик в плоскости ремня.",
+   "en": "Keeps the idler pulley in line with the belt."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-sensor",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 11,
+  "name": {
+   "ru": "Датчик положения коленвала",
+   "en": "Crank angle sensor"
+  },
+  "purpose": {
+   "ru": "Определяет положение и обороты коленвала. По нему управляются зажигание и впрыск.",
+   "en": "Reads the position and speed of the crankshaft. Ignition and injection follow it."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MR985145",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "9,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт датчика"
+   },
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт жгута"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-sprocket",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 12,
+  "name": {
+   "ru": "Шестерня коленвала",
+   "en": "Crankshaft sprocket"
+  },
+  "purpose": {
+   "ru": "Передаёт вращение коленвала на ремень ГРМ.",
+   "en": "Passes the rotation of the crankshaft to the timing belt."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD184894",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-sensing-blade",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 13,
+  "name": {
+   "ru": "Задающий диск датчика коленвала",
+   "en": "Crankshaft sensing blade"
+  },
+  "purpose": {
+   "ru": "Диск, по которому датчик видит положение коленвала.",
+   "en": "Disc by which the sensor sees the position of the crankshaft."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1840A004",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-spacer",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 14,
+  "name": {
+   "ru": "Проставка шестерни коленвала",
+   "en": "Crankshaft spacer"
+  },
+  "purpose": {
+   "ru": "Ставит диск датчика и звёздочку на нужное место на валу.",
+   "en": "Sets the sensing blade and the sprocket at their place on the shaft."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD309036",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sprocket",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 15,
+  "name": {
+   "ru": "Шестерня распредвала",
+   "en": "Camshaft sprocket"
+  },
+  "purpose": {
+   "ru": "Вращает распредвал. Зубьев вдвое больше, чем у коленвала, поэтому распредвал крутится вдвое медленнее.",
+   "en": "Turns the camshaft. It has twice the teeth of the crankshaft sprocket, so the camshaft turns at half the speed."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD313741",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sprocket-bolt",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 16,
+  "name": {
+   "ru": "Болт шестерни распредвала",
+   "en": "Camshaft sprocket bolt"
+  },
+  "purpose": {
+   "ru": "Крепит звёздочку к распредвалу.",
+   "en": "Fixes the sprocket to the camshaft."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MF140285",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "88 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-rear-l",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 17,
+  "name": {
+   "ru": "Задняя крышка ГРМ, левая",
+   "en": "Timing belt rear cover, left"
+  },
+  "purpose": {
+   "ru": "Задняя стенка кожуха ремня у левой головки.",
+   "en": "Rear wall of the belt cover at the left head."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1062A070",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M6"
+   },
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M8"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-rear-r",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 18,
+  "name": {
+   "ru": "Задняя крышка ГРМ, правая",
+   "en": "Timing belt rear cover, right"
+  },
+  "purpose": {
+   "ru": "Задняя часть кожуха ремня у правой головки.",
+   "en": "Rear part of the belt cover at the right head."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD334630",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ps-bracket",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 19,
+  "name": {
+   "ru": "Кронштейн насоса гидроусилителя",
+   "en": "Power steering pump bracket"
+  },
+  "purpose": {
+   "ru": "Держит насос гидроусилителя и обводной ролик ремня.",
+   "en": "Holds the power steering pump and the idler pulley of the belt."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "4450A175",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "41 ± 8",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-pump",
+  "layer": "timing",
+  "unit": "water-pump",
+  "step": 20,
+  "name": {
+   "ru": "Водяной насос",
+   "en": "Water pump"
+  },
+  "purpose": {
+   "ru": "Гонит охлаждающую жидкость через блок и головки. Вращается ремнём ГРМ.",
+   "en": "Drives the coolant through the block and the heads. The timing belt turns it."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD979171",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "24 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-pump-gasket",
+  "layer": "timing",
+  "unit": "water-pump",
+  "step": 21,
+  "name": {
+   "ru": "Прокладка водяного насоса",
+   "en": "Water pump gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык помпы с блоком.",
+   "en": "Seals the joint of the water pump and the block."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD356876",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filler-cap",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 1,
+  "name": {
+   "ru": "Крышка маслозаливной горловины",
+   "en": "Oil filler cap"
+  },
+  "purpose": {
+   "ru": "Закрывает горловину, через которую заливают масло.",
+   "en": "Closes the opening where the engine oil is poured in."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MD372181",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-cover-r",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 2,
+  "name": {
+   "ru": "Клапанная крышка, правая",
+   "en": "Rocker cover, right"
+  },
+  "purpose": {
+   "ru": "Закрывает клапанный механизм правой головки и не выпускает масло наружу.",
+   "en": "Closes the valve gear of the right head and keeps the oil in."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1035A975",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "3,5 ± 0,5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-cover-l",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 3,
+  "name": {
+   "ru": "Клапанная крышка, левая",
+   "en": "Rocker cover, left"
+  },
+  "purpose": {
+   "ru": "Закрывает клапанный механизм левой головки. В ней горловина для заливки масла.",
+   "en": "Closes the valve gear of the left head. The oil filler is in it."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1035A977",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "3,5 ± 0,5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-cover-gasket",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 4,
+  "name": {
+   "ru": "Прокладки клапанных крышек",
+   "en": "Rocker cover gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык клапанной крышки и головки.",
+   "en": "Seals the joint of the rocker cover and the head."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MN137773",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "plug-well-seal",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 5,
+  "name": {
+   "ru": "Уплотнение свечного колодца",
+   "en": "Spark plug well oil seal"
+  },
+  "purpose": {
+   "ru": "Не пускает масло из-под клапанной крышки в колодец свечи.",
+   "en": "Keeps the oil under the rocker cover out of the spark plug well."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MD198128",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sensor",
+  "layer": "valvetrain",
+  "unit": "cam-sensor",
+  "step": 1,
+  "name": {
+   "ru": "Датчик положения распредвала",
+   "en": "Camshaft position sensor"
+  },
+  "purpose": {
+   "ru": "Сообщает блоку управления, в каком положении распредвал.",
+   "en": "Tells the control unit the position of the camshaft."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MR985041",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sensor-o-ring",
+  "layer": "valvetrain",
+  "unit": "cam-sensor",
+  "step": 2,
+  "name": {
+   "ru": "Уплотнительное кольцо датчика распредвала",
+   "en": "Camshaft position sensor O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет датчик распредвала в его корпусе.",
+   "en": "Seals the camshaft sensor in its support."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sensor-support",
+  "layer": "valvetrain",
+  "unit": "cam-sensor",
+  "step": 3,
+  "name": {
+   "ru": "Корпус датчика распредвала",
+   "en": "Camshaft position sensor support"
+  },
+  "purpose": {
+   "ru": "Держит датчик над задним концом распредвала и закрывает его.",
+   "en": "Holds the sensor over the rear end of the camshaft and closes it."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1005A793",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sensing-cylinder",
+  "layer": "valvetrain",
+  "unit": "cam-sensor",
+  "step": 4,
+  "name": {
+   "ru": "Задающий ротор распредвала",
+   "en": "Camshaft position sensing cylinder"
+  },
+  "purpose": {
+   "ru": "Вращается вместе с распредвалом. По его окнам датчик определяет положение вала.",
+   "en": "Turns with the camshaft. The sensor reads the position of the shaft by its windows."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1015A395",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "22 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "mivec-oil-pipe",
+  "layer": "valvetrain",
+  "unit": "mivec",
+  "step": 5,
+  "name": {
+   "ru": "Маслопровод MIVEC",
+   "en": "Oil pipe"
+  },
+  "purpose": {
+   "ru": "Соединяет масляные каналы корпуса клапана MIVEC и второй головки.",
+   "en": "Joins the oil passages of the MIVEC valve housing and of the other head."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1028A088",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "mivec-eye-bolt",
+  "layer": "valvetrain",
+  "unit": "mivec",
+  "step": 6,
+  "name": {
+   "ru": "Пустотелые болты маслопровода",
+   "en": "Eye bolts"
+  },
+  "purpose": {
+   "ru": "Полые болты: крепят концы масляной трубки и пропускают через себя масло.",
+   "en": "Hollow bolts: they fix the ends of the oil pipe and let the oil through."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MF650113",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "30 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "mivec-valve",
+  "layer": "valvetrain",
+  "unit": "mivec",
+  "step": 7,
+  "name": {
+   "ru": "Клапан управления MIVEC",
+   "en": "Oil feeder control valve"
+  },
+  "purpose": {
+   "ru": "Подаёт масло к поршням коромысел по команде блока управления и так включает высокий подъём впускных клапанов.",
+   "en": "Lets oil to the pistons of the rocker arms when the control unit says so, and so switches on the high lift of the inlet valves."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1028A046",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "mivec-valve-o-ring",
+  "layer": "valvetrain",
+  "unit": "mivec",
+  "step": 8,
+  "name": {
+   "ru": "Уплотнительное кольцо клапана MIVEC",
+   "en": "Oil feeder control valve O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет клапан MIVEC в корпусе.",
+   "en": "Seals the MIVEC valve in its housing."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1748A002",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "mivec-plugs",
+  "layer": "valvetrain",
+  "unit": "mivec",
+  "step": 9,
+  "name": {
+   "ru": "Конические пробки корпуса клапана",
+   "en": "Taper plugs"
+  },
+  "purpose": {
+   "ru": "Закрывают отверстия масляных каналов в корпусе клапана.",
+   "en": "Close the openings of the oil passages in the valve housing."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MD145018",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "3/8"
+   },
+   {
+    "value": "MS661140",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "1/8; TAPER,1/8"
+   }
+  ],
+  "torque": [
+   {
+    "value": "10 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Пробка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "mivec-filter",
+  "layer": "valvetrain",
+  "unit": "mivec",
+  "step": 10,
+  "name": {
+   "ru": "Фильтр клапана MIVEC",
+   "en": "Oil feeder control valve filter"
+  },
+  "purpose": {
+   "ru": "Не пускает частицы из масла в клапан MIVEC.",
+   "en": "Keeps particles in the oil out of the MIVEC valve."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MN128937",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "mivec-housing",
+  "layer": "valvetrain",
+  "unit": "mivec",
+  "step": 11,
+  "name": {
+   "ru": "Корпус клапана MIVEC",
+   "en": "Oil feeder control valve housing"
+  },
+  "purpose": {
+   "ru": "Корпус клапана MIVEC на заднем торце правой головки, в нём масляные каналы.",
+   "en": "Housing of the MIVEC valve on the rear face of the right head, with the oil passages in it."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1028A065",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "24 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "mivec-housing-gasket",
+  "layer": "valvetrain",
+  "unit": "mivec",
+  "step": 12,
+  "name": {
+   "ru": "Прокладка корпуса клапана MIVEC",
+   "en": "Oil feeder control valve housing gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет корпус клапана MIVEC на головке.",
+   "en": "Seals the housing of the MIVEC valve on the head."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1028A011",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-seal-case-cam",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 13,
+  "name": {
+   "ru": "Корпус сальника распредвала",
+   "en": "Oil seal case"
+  },
+  "purpose": {
+   "ru": "Закрывает передний торец левой головки и держит сальник распредвала.",
+   "en": "Closes the front of the left head and holds the camshaft oil seal."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1028A028",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "24 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-seal-case-cam-gasket",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 14,
+  "name": {
+   "ru": "Прокладка корпуса сальника распредвала",
+   "en": "Oil seal case gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык корпуса сальника с головкой.",
+   "en": "Seals the joint between the oil seal case and the head."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1028A011",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-oil-seal",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 15,
+  "name": {
+   "ru": "Сальник распредвала",
+   "en": "Camshaft oil seal"
+  },
+  "purpose": {
+   "ru": "Не даёт маслу вытекать вдоль распредвала наружу, к ремню ГРМ.",
+   "en": "Keeps oil from leaking along the camshaft to the timing belt."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD372536",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-shaft-intake",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 16,
+  "name": {
+   "ru": "Ось впускных коромысел",
+   "en": "Rocker arm shaft, intake"
+  },
+  "purpose": {
+   "ru": "На ней качаются впускные коромысла и Т‑рычаги MIVEC. Внутри оси масло идёт к поршням, которые включают высокий подъём клапанов.",
+   "en": "The inlet rockers and the MIVEC T-levers swing on it. Oil inside the shaft feeds the pistons that switch the valves to high lift."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1025A213",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "assembly",
+    "listed": true,
+    "dates": "2007-06..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "31 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-shaft-exhaust",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 17,
+  "name": {
+   "ru": "Ось выпускных коромысел",
+   "en": "Rocker arm shaft, exhaust"
+  },
+  "purpose": {
+   "ru": "На ней качаются выпускные коромысла и закреплены рычаги с поршнем. Подводит масло к гидрокомпенсаторам.",
+   "en": "The exhaust rockers swing on it and the piston arms sit on it. Brings oil to the lash adjusters."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1030A001",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "13 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-shaft-cap",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 18,
+  "name": {
+   "ru": "Прижимы осей коромысел",
+   "en": "Rocker shaft caps"
+  },
+  "purpose": {
+   "ru": "Прижимают оси коромысел к головке. Болт проходит через прижим и ось.",
+   "en": "Clamp the rocker shafts to the head. The bolt goes through the cap and the shaft."
+  },
+  "qty": 24,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MN128940",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "intake",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MN176577",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "exhaust",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-intake",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 19,
+  "name": {
+   "ru": "Коромысло впускного клапана",
+   "en": "Rocker arm, intake"
+  },
+  "purpose": {
+   "ru": "Передаёт движение от малого кулачка к впускному клапану. В цилиндре сверху стоит поршень MIVEC: когда давление масла его выдвигает, коромысло слушается Т‑рычага и клапан открывается сильнее и дольше.",
+   "en": "Passes the motion of the low speed cam to the inlet valve. The MIVEC piston sits in the cylinder on top: once oil pressure moves it, the rocker follows the T-lever and the valve opens further and longer."
+  },
+  "qty": 12,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1025A213",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "assembly",
+    "listed": true,
+    "dates": "2007-06..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "t-lever",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 19,
+  "name": {
+   "ru": "Т‑рычаг MIVEC (высокий подъём)",
+   "en": "T-lever"
+  },
+  "purpose": {
+   "ru": "Катится роликом по большому кулачку. Пока MIVEC выключен, качается вхолостую; когда включён, нажимает на поршни обоих впускных коромысел и открывает клапаны сильнее.",
+   "en": "Runs with its roller on the high speed cam. Swings idle while MIVEC is off; when it is on, presses the pistons of both inlet rockers and opens the valves further."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1025A213",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "assembly",
+    "listed": true,
+    "dates": "2007-06..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "adjusting-screw",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 20,
+  "name": {
+   "ru": "Регулировочный винт с контргайкой",
+   "en": "Adjusting screw and nut"
+  },
+  "purpose": {
+   "ru": "Им выставляют зазор впускного клапана, контргайка держит положение.",
+   "en": "Sets the clearance of the inlet valve; the nut locks it."
+  },
+  "qty": 12,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MN137544",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "screw",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1025A001",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "nut",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "9,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Контргайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-exhaust",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 21,
+  "name": {
+   "ru": "Коромысло выпускного клапана (C и D)",
+   "en": "Rocker arm C, D"
+  },
+  "purpose": {
+   "ru": "Передаёт движение от выпускного кулачка к клапану. Катится по кулачку роликом, поэтому трение мало.",
+   "en": "Passes the motion of the exhaust cam to the valve. Runs on the cam with a roller, so friction is low."
+  },
+  "qty": 12,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MN176027",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "P",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MN176029",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "Q",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston-arm",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 22,
+  "name": {
+   "ru": "Рычаг с поршнем (прижим Т‑рычага)",
+   "en": "Piston arm assembly"
+  },
+  "purpose": {
+   "ru": "Неподвижно сидит на выпускной оси и поршнем прижимает Т‑рычаг к большому кулачку, чтобы тот не стучал, пока MIVEC выключен.",
+   "en": "Sits still on the exhaust shaft; its piston holds the T-lever on the high speed cam, so that it does not rattle while MIVEC is off."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MN176264",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "lash-adjuster",
+  "layer": "valvetrain",
+  "unit": "rockers",
+  "step": 23,
+  "name": {
+   "ru": "Гидрокомпенсатор (выпуск)",
+   "en": "Lash adjuster"
+  },
+  "purpose": {
+   "ru": "Сам выбирает зазор выпускного клапана давлением масла, регулировать его не нужно.",
+   "en": "Takes up the clearance of the exhaust valve with oil pressure; needs no adjustment."
+  },
+  "qty": 12,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MD377560",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "camshaft-r",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 24,
+  "name": {
+   "ru": "Распредвал, правый",
+   "en": "Camshaft, right"
+  },
+  "purpose": {
+   "ru": "Открывает клапаны цилиндров 1, 3 и 5. На каждый цилиндр пять кулачков, как и у левого.",
+   "en": "Opens the valves of cylinders 1, 3 and 5. Five cams to a cylinder, as on the left one."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1015A765",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "camshaft-l",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 25,
+  "name": {
+   "ru": "Распредвал, левый",
+   "en": "Camshaft, left"
+  },
+  "purpose": {
+   "ru": "Открывает клапаны цилиндров 2, 4 и 6. На каждый цилиндр пять кулачков: два малых впускных, два выпускных и один большой впускной посередине. Длиннее правого.",
+   "en": "Opens the valves of cylinders 2, 4 and 6. Five cams to a cylinder: two low speed inlet, two exhaust and one high speed inlet in the middle. Longer than the right one."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1015A767",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "head-bolt",
+  "layer": "heads",
+  "unit": "head",
+  "step": 1,
+  "name": {
+   "ru": "Болт головки блока с шайбой",
+   "en": "Cylinder head bolt and washer"
+  },
+  "purpose": {
+   "ru": "Стягивают головку, прокладку и блок. Затягивают в три приёма: затянуть, полностью отпустить, затянуть снова.",
+   "en": "Clamp the head, the gasket and the block together. Tightened in three steps: tighten, loosen fully, tighten again."
+  },
+  "qty": 16,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "MD065959",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "bolt",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD020733",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "washer"
+   }
+  ],
+  "torque": [
+   {
+    "value": "108 ± 5 → 0 → 108 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт, в три приёма"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "head-r",
+  "layer": "heads",
+  "unit": "head",
+  "step": 2,
+  "name": {
+   "ru": "Головка блока, правая",
+   "en": "Cylinder head, right"
+  },
+  "purpose": {
+   "ru": "Закрывает сверху цилиндры 1, 3 и 5. В ней камеры сгорания, впускные и выпускные каналы, клапаны и распредвал.",
+   "en": "Closes cylinders 1, 3 and 5 from above. Holds the combustion chambers, the ports, the valves and the camshaft."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1005B018",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "head-l",
+  "layer": "heads",
+  "unit": "head",
+  "step": 3,
+  "name": {
+   "ru": "Головка блока, левая",
+   "en": "Cylinder head, left"
+  },
+  "purpose": {
+   "ru": "Закрывает сверху цилиндры 2, 4 и 6. В ней камеры сгорания, впускные и выпускные каналы, клапаны и распредвал.",
+   "en": "Closes cylinders 2, 4 and 6 from above. Holds the combustion chambers, the ports, the valves and the camshaft."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1005B019",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "head-gasket",
+  "layer": "heads",
+  "unit": "head",
+  "step": 4,
+  "name": {
+   "ru": "Прокладка головки блока",
+   "en": "Cylinder head gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык головки и блока: держит газы в цилиндрах и не смешивает масло с охлаждающей жидкостью.",
+   "en": "Seals the joint of head and block: keeps the gases in the cylinders and oil apart from coolant."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1005B046",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "right"
+   },
+   {
+    "value": "1005B047",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "left"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "retainer-lock",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 5,
+  "name": {
+   "ru": "Сухари клапана",
+   "en": "Retainer locks"
+  },
+  "purpose": {
+   "ru": "Две половинки входят в канавку стержня и держат тарелку пружины на клапане.",
+   "en": "Two halves fit the groove of the stem and hold the spring retainer on the valve."
+  },
+  "qty": 48,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "MD151369",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-retainer",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 6,
+  "name": {
+   "ru": "Тарелка клапанной пружины",
+   "en": "Valve spring retainer"
+  },
+  "purpose": {
+   "ru": "Через неё пружина тянет клапан в закрытое положение.",
+   "en": "Through it the spring pulls the valve shut."
+  },
+  "qty": 24,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "MD159209",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-spring-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 7,
+  "name": {
+   "ru": "Пружина впускного клапана",
+   "en": "Valve spring, intake"
+  },
+  "purpose": {
+   "ru": "Закрывает впускной клапан и прижимает коромысло к кулачку.",
+   "en": "Closes the inlet valve and keeps the rocker on the cam."
+  },
+  "qty": 12,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "1010A056",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-spring-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 8,
+  "name": {
+   "ru": "Пружина выпускного клапана",
+   "en": "Valve spring, exhaust"
+  },
+  "purpose": {
+   "ru": "Закрывает выпускной клапан и прижимает коромысло к кулачку.",
+   "en": "Closes the exhaust valve and keeps the rocker on the cam."
+  },
+  "qty": 12,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "MN143505",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 9,
+  "name": {
+   "ru": "Впускной клапан",
+   "en": "Inlet valve"
+  },
+  "purpose": {
+   "ru": "Впускает в цилиндр топливовоздушную смесь. На цилиндр их два, они больше выпускных.",
+   "en": "Lets the mixture into the cylinder. Two to a cylinder, larger than the exhaust ones."
+  },
+  "qty": 12,
+  "direction": "valve-down",
+  "partNumber": [
+   {
+    "value": "MN163799",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 10,
+  "name": {
+   "ru": "Выпускной клапан",
+   "en": "Exhaust valve"
+  },
+  "purpose": {
+   "ru": "Выпускает из цилиндра отработавшие газы. На цилиндр их два.",
+   "en": "Lets the burnt gases out of the cylinder. Two to a cylinder."
+  },
+  "qty": 12,
+  "direction": "valve-down",
+  "partNumber": [
+   {
+    "value": "MN163286",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "stem-seal-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 11,
+  "name": {
+   "ru": "Маслосъёмный колпачок, впуск",
+   "en": "Valve stem seal, intake"
+  },
+  "purpose": {
+   "ru": "Не пускает масло по стержню впускного клапана в цилиндр. Серый, с выпускным путать нельзя.",
+   "en": "Keeps oil from running down the inlet valve stem into the cylinder. Grey, not interchangeable with the exhaust one."
+  },
+  "qty": 12,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "MD184303",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "stem-seal-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 12,
+  "name": {
+   "ru": "Маслосъёмный колпачок, выпуск",
+   "en": "Valve stem seal, exhaust"
+  },
+  "purpose": {
+   "ru": "Не пускает масло по стержню выпускного клапана в канал. Серо‑зелёный, с впускным путать нельзя.",
+   "en": "Keeps oil from running down the exhaust valve stem into the port. Grey-green, not interchangeable with the inlet one."
+  },
+  "qty": 12,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "MD307342",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "spring-seat",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 13,
+  "name": {
+   "ru": "Опорная шайба пружины",
+   "en": "Valve spring seat"
+  },
+  "purpose": {
+   "ru": "Стальная шайба под пружиной: защищает алюминий головки от износа.",
+   "en": "Steel washer under the spring: protects the aluminium of the head."
+  },
+  "qty": 24,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "MD151527",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-guide-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 14,
+  "name": {
+   "ru": "Направляющая впускного клапана",
+   "en": "Inlet valve guide"
+  },
+  "purpose": {
+   "ru": "Направляет стержень впускного клапана. Запрессована, выступает над головкой на 13,7–14,3 мм.",
+   "en": "Guides the stem of the inlet valve. Pressed in, stands 13.7-14.3 mm above the head."
+  },
+  "qty": 12,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "MD318940",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "O/SIZE 0.25",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD364870",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "oversize",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD364871",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "oversize",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-guide-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 15,
+  "name": {
+   "ru": "Направляющая выпускного клапана",
+   "en": "Exhaust valve guide"
+  },
+  "purpose": {
+   "ru": "Направляет стержень выпускного клапана и отводит от него тепло. Длиннее впускной: 50,5 против 45,5 мм.",
+   "en": "Guides the stem of the exhaust valve and takes heat from it. Longer than the inlet one: 50.5 against 45.5 mm."
+  },
+  "qty": 12,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "1011A255",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "O/SIZE 0.25",
+    "listed": true,
+    "dates": "2007-09..2007-09"
+   },
+   {
+    "value": "1011A254",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "O/SIZE 0.05",
+    "listed": true,
+    "dates": "2007-09..2007-09"
+   },
+   {
+    "value": "1011A256",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "O/SIZE 0.50",
+    "listed": true,
+    "dates": "2007-09..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-seat-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 16,
+  "name": {
+   "ru": "Седло впускного клапана",
+   "en": "Inlet valve seat"
+  },
+  "purpose": {
+   "ru": "Твёрдое кольцо, к которому прижимается закрытый впускной клапан. Ширина контакта 0,9–1,3 мм.",
+   "en": "Hard ring that the closed inlet valve rests on. Contact width 0.9-1.3 mm."
+  },
+  "qty": 12,
+  "direction": "valve-down",
+  "partNumber": [
+   {
+    "value": "MR994100",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "O/SIZE 0.30",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   },
+   {
+    "value": "MR994101",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "oversize"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-seat-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 17,
+  "name": {
+   "ru": "Седло выпускного клапана",
+   "en": "Exhaust valve seat"
+  },
+  "purpose": {
+   "ru": "Твёрдое кольцо, к которому прижимается закрытый выпускной клапан; через него клапан отдаёт тепло. Ширина контакта 0,9–1,3 мм.",
+   "en": "Hard ring that the closed exhaust valve rests on; the valve gives its heat away through it. Contact width 0.9-1.3 mm."
+  },
+  "qty": 12,
+  "direction": "valve-down",
+  "partNumber": [
+   {
+    "value": "MR994102",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "O/SIZE 0.30",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   },
+   {
+    "value": "MR994103",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "oversize"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pressure-switch",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 1,
+  "name": {
+   "ru": "Датчик давления масла",
+   "en": "Engine oil pressure switch"
+  },
+  "purpose": {
+   "ru": "Включает лампу на приборах, когда давление масла падает.",
+   "en": "Turns on the warning lamp when the oil pressure drops."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "MN163743",
+    "source": "mmc-parts",
+    "status": "confirmed"
+   }
+  ],
+  "torque": [
+   {
+    "value": "10 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Датчик"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cooler-bypass-valve",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 2,
+  "name": {
+   "ru": "Перепускной клапан масляного радиатора",
+   "en": "Oil cooler by-pass valve"
+  },
+  "purpose": {
+   "ru": "Направляет холодное масло в обход радиатора. Когда масло прогреется, пускает его через радиатор.",
+   "en": "Lets cold oil go past the cooler and sends it through the cooler once it is warm."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "MD356695",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "54 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Клапан"
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filter",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 3,
+  "name": {
+   "ru": "Масляный фильтр",
+   "en": "Oil filter"
+  },
+  "purpose": {
+   "ru": "Задерживает грязь и металлическую пыль из масла.",
+   "en": "Catches dirt and metal dust in the oil."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MD352626",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Фильтр: 3/4 оборота после касания кольца"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filter-bracket",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 4,
+  "name": {
+   "ru": "Кронштейн масляного фильтра",
+   "en": "Oil filter bracket"
+  },
+  "purpose": {
+   "ru": "Держит фильтр и соединяет его с каналами маслонасоса.",
+   "en": "Holds the filter and joins it to the passages of the oil pump."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD368977",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "23 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filter-bracket-gasket",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 5,
+  "name": {
+   "ru": "Прокладка кронштейна фильтра",
+   "en": "Oil filter bracket gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык кронштейна фильтра с корпусом насоса.",
+   "en": "Seals the joint of the filter bracket and the pump case."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD363755",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "drain-plug",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 6,
+  "name": {
+   "ru": "Сливная пробка с прокладкой",
+   "en": "Drain plug and gasket"
+  },
+  "purpose": {
+   "ru": "Через неё сливают масло. Прокладка не даёт ей подтекать.",
+   "en": "The oil is drained through it. The gasket keeps it from leaking."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MD368072",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "plug",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MF660035",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "gasket",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "39 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Пробка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pan-cover",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 7,
+  "name": {
+   "ru": "Щиток поддона",
+   "en": "Oil pan cover"
+  },
+  "purpose": {
+   "ru": "Закрывает угол поддона со стороны коробки передач.",
+   "en": "Covers the corner of the pan on the gearbox side."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": null,
+  "torque": [
+   {
+    "value": "10,5 ± 0,5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pan",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 8,
+  "name": {
+   "ru": "Масляный поддон",
+   "en": "Oil pan"
+  },
+  "purpose": {
+   "ru": "Собирает и хранит масло двигателя.",
+   "en": "Collects and holds the oil of the engine."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MD374966",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "8,5 ± 3,5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   },
+   {
+    "value": "36 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11a",
+    "status": "confirmed",
+    "for": "Болты со стороны коробки"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pan-baffle",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 9,
+  "name": {
+   "ru": "Успокоитель масла в поддоне",
+   "en": "Baffle plate (oil pan)"
+  },
+  "purpose": {
+   "ru": "Не даёт маслу отхлынуть от маслоприёмника на поворотах и при торможении.",
+   "en": "Keeps the oil from running off the screen in turns and under braking."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MD367950",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "10 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-strainer",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 10,
+  "name": {
+   "ru": "Маслоприёмник",
+   "en": "Oil screen"
+  },
+  "purpose": {
+   "ru": "Забирает масло со дна поддона и задерживает крупный мусор.",
+   "en": "Takes the oil from the bottom of the pan and stops coarse dirt."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MN119033",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "19 ± 3",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   },
+   {
+    "value": "10 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт опоры"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-strainer-gasket",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 11,
+  "name": {
+   "ru": "Прокладка маслоприёмника",
+   "en": "Oil screen gasket"
+  },
+  "purpose": {
+   "ru": "Не даёт насосу подсасывать воздух у маслоприёмника.",
+   "en": "Keeps the pump from drawing in air at the oil screen."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MD183239",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "relief-valve",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 12,
+  "name": {
+   "ru": "Редукционный клапан: пробка, пружина, плунжер",
+   "en": "Relief plug, spring and plunger"
+  },
+  "purpose": {
+   "ru": "Сбрасывает лишнее давление масла, когда насос даёт больше, чем нужно.",
+   "en": "Lets off the excess oil pressure when the pump gives more than is needed."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MD021563",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "plunger",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD174687",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "spring",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "44 ± 5",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Пробка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-seal-front",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 13,
+  "name": {
+   "ru": "Передний сальник коленвала",
+   "en": "Crankshaft front oil seal"
+  },
+  "purpose": {
+   "ru": "Не выпускает масло там, где коленвал выходит к ремню.",
+   "en": "Keeps the oil in where the crankshaft comes out to the belt."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD372249",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-case",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 14,
+  "name": {
+   "ru": "Корпус масляного насоса",
+   "en": "Oil pump case"
+  },
+  "purpose": {
+   "ru": "Корпус маслонасоса. Он же закрывает блок спереди, под ремнём.",
+   "en": "Case of the oil pump. It also closes the front of the block behind the belt."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "1211A021",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "14 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-gasket",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 15,
+  "name": {
+   "ru": "Прокладка корпуса насоса",
+   "en": "Oil pump case gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык корпуса насоса с блоком.",
+   "en": "Seals the joint of the pump case and the block."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD189778",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-cover",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 16,
+  "name": {
+   "ru": "Крышка масляного насоса",
+   "en": "Oil pump cover"
+  },
+  "purpose": {
+   "ru": "Закрывает роторы насоса сзади.",
+   "en": "Closes the rotors of the pump at the rear."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD358524",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "10 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-rotor-outer",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 17,
+  "name": {
+   "ru": "Наружный ротор масляного насоса",
+   "en": "Oil pump outer rotor"
+  },
+  "purpose": {
+   "ru": "Крутится вместе с внутренним ротором. Масло сжимается в зазорах между ними.",
+   "en": "Turns with the inner rotor. The oil is squeezed in the gaps between them."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD180739",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-rotor-inner",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 18,
+  "name": {
+   "ru": "Внутренний ротор масляного насоса",
+   "en": "Oil pump inner rotor"
+  },
+  "purpose": {
+   "ru": "Его вращает коленвал. Вместе с наружным ротором качает масло.",
+   "en": "The crankshaft turns it. With the outer rotor it pumps the oil."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MD183447",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod-cap",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 1,
+  "name": {
+   "ru": "Крышка шатуна",
+   "en": "Connecting rod cap"
+  },
+  "purpose": {
+   "ru": "Нижняя половина большой головки шатуна. Вместе с шатуном охватывает шейку коленвала.",
+   "en": "Lower half of the big end. Together with the rod it goes round the crank pin."
+  },
+  "qty": 6,
+  "direction": "bank-down",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod-bolt",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 2,
+  "name": {
+   "ru": "Болт и гайка шатуна",
+   "en": "Connecting rod bolt and nut"
+  },
+  "purpose": {
+   "ru": "Стягивает крышку с шатуном.",
+   "en": "Holds the cap to the rod."
+  },
+  "qty": 12,
+  "direction": "bank-down",
+  "partNumber": [
+   {
+    "value": "1115A220",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "bolt",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD355954",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "nut",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "27 → +90°",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod-bearing",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 3,
+  "name": {
+   "ru": "Вкладыш шатунный (половины)",
+   "en": "Connecting rod bearing halves"
+  },
+  "purpose": {
+   "ru": "Скользящая опора шатуна на шейке коленвала, работает на масляной плёнке.",
+   "en": "Plain bearing of the rod on the crank pin, it runs on a film of oil."
+  },
+  "qty": 12,
+  "direction": "bank-down",
+  "partNumber": [
+   {
+    "value": "MD311931",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 4; BLACK",
+    "listed": true,
+    "dates": "2006-08..2007-05"
+   },
+   {
+    "value": "MD311932",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 5; BROWN",
+    "listed": true,
+    "dates": "2006-08..2007-05"
+   },
+   {
+    "value": "MD311928",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 1; PINK",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD311929",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 2; RED",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "MD311930",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 3; GREEN",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 4,
+  "name": {
+   "ru": "Шатун",
+   "en": "Connecting rod"
+  },
+  "purpose": {
+   "ru": "Передаёт силу от поршня на коленвал.",
+   "en": "Carries the force of the piston to the crankshaft."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1115A361",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2007-06..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 5,
+  "name": {
+   "ru": "Поршень",
+   "en": "Piston"
+  },
+  "purpose": {
+   "ru": "Принимает давление горящей смеси и толкает шатун.",
+   "en": "Takes the pressure of the burning mixture and pushes the rod."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1110B460",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD A",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1110B461",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD B",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1110B462",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD C",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston-ring-1",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 6,
+  "name": {
+   "ru": "Верхнее компрессионное кольцо",
+   "en": "Piston ring No. 1"
+  },
+  "purpose": {
+   "ru": "Верхнее кольцо, держит газы в цилиндре.",
+   "en": "Top ring, keeps the gas in the cylinder."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1110A497",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set; STD",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston-ring-2",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 7,
+  "name": {
+   "ru": "Второе компрессионное кольцо",
+   "en": "Piston ring No. 2"
+  },
+  "purpose": {
+   "ru": "Помогает держать газы и снимает лишнее масло со стенки.",
+   "en": "Helps to hold the gas and scrapes oil off the wall."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1110A497",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set; STD",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-ring",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 8,
+  "name": {
+   "ru": "Маслосъёмное кольцо",
+   "en": "Oil ring"
+  },
+  "purpose": {
+   "ru": "Снимает масло со стенки цилиндра и отводит его обратно в картер.",
+   "en": "Scrapes oil off the cylinder wall and sends it back to the crankcase."
+  },
+  "qty": 6,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "1110A497",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set; STD",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston-pin",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 9,
+  "name": {
+   "ru": "Поршневой палец",
+   "en": "Piston pin"
+  },
+  "purpose": {
+   "ru": "Ось, на которой качается шатун в поршне.",
+   "en": "The axis on which the rod swings in the piston."
+  },
+  "qty": 6,
+  "direction": "pin",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "snap-ring",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 10,
+  "name": {
+   "ru": "Стопорное кольцо пальца",
+   "en": "Snap ring"
+  },
+  "purpose": {
+   "ru": "Не даёт поршневому пальцу выйти и задеть стенку цилиндра.",
+   "en": "Keeps the piston pin from moving out and touching the cylinder wall."
+  },
+  "qty": 12,
+  "direction": "pin",
+  "partNumber": [
+   {
+    "value": "MF522213",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-10..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "drive-plate-bolt",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 1,
+  "name": {
+   "ru": "Болты ведущего диска",
+   "en": "Drive plate bolts"
+  },
+  "purpose": {
+   "ru": "Крепит ведущий диск к коленвалу.",
+   "en": "Fixes the drive plate to the crankshaft."
+  },
+  "qty": 8,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MD113400",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "74 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "adapter-plate",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 2,
+  "name": {
+   "ru": "Прижимная пластина ведущего диска",
+   "en": "Adapter plate"
+  },
+  "purpose": {
+   "ru": "Шайба под болты, распределяет их усилие по диску.",
+   "en": "Washer under the bolts, spreads their force over the plate."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MD719871",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "drive-plate",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 3,
+  "name": {
+   "ru": "Ведущий диск АКПП",
+   "en": "Drive plate"
+  },
+  "purpose": {
+   "ru": "Передаёт вращение гидротрансформатору коробки. За зубчатый венец двигатель крутит стартер.",
+   "en": "Turns the torque converter of the gearbox. The starter turns the engine by its ring gear."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MR983392",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-adaptor",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 4,
+  "name": {
+   "ru": "Проставка коленвала",
+   "en": "Crankshaft adaptor"
+  },
+  "purpose": {
+   "ru": "Проставка между коленвалом и ведущим диском.",
+   "en": "Spacer between the crankshaft and the drive plate."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MR222860",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-plate",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 5,
+  "name": {
+   "ru": "Задняя пластина блока",
+   "en": "Rear plate"
+  },
+  "purpose": {
+   "ru": "Тонкий лист между блоком и коробкой, закрывает её от грязи.",
+   "en": "Thin sheet between the block and the gearbox, keeps dirt out."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MD337494",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-seal-case",
+  "layer": "crankshaft",
+  "unit": "rear-seal",
+  "step": 6,
+  "name": {
+   "ru": "Корпус заднего сальника коленвала",
+   "en": "Oil seal case"
+  },
+  "purpose": {
+   "ru": "Держит задний сальник коленвала и закрывает блок сзади.",
+   "en": "Holds the rear oil seal of the crankshaft and closes the block at the rear."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1052B585",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-seal-rear",
+  "layer": "crankshaft",
+  "unit": "rear-seal",
+  "step": 7,
+  "name": {
+   "ru": "Задний сальник коленвала",
+   "en": "Crankshaft rear oil seal"
+  },
+  "purpose": {
+   "ru": "Не выпускает масло там, где коленвал выходит к коробке.",
+   "en": "Keeps the oil in where the crankshaft leaves towards the gearbox."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1052B178",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-baffle",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 8,
+  "name": {
+   "ru": "Успокоитель масла под коленвалом",
+   "en": "Baffle plate (block)"
+  },
+  "purpose": {
+   "ru": "Отделяет вращающийся коленвал от масла в поддоне, чтобы оно не вспенивалось.",
+   "en": "Keeps the turning crankshaft apart from the oil in the pan, so that it does not foam."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR994439",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "10 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-cap-bolt",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 9,
+  "name": {
+   "ru": "Болт крышек коренных подшипников",
+   "en": "Bearing cap bolt"
+  },
+  "purpose": {
+   "ru": "Притягивает крышки подшипников коленвала к блоку.",
+   "en": "Pulls the bearing caps of the crankshaft to the block."
+  },
+  "qty": 16,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MD173367",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "74 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-cap",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 10,
+  "name": {
+   "ru": "Рама крышек коренных подшипников",
+   "en": "Bearing cap"
+  },
+  "purpose": {
+   "ru": "Четыре крышки коренных подшипников, соединённые в одну раму. Держит коленвал снизу и делает блок жёстче.",
+   "en": "Four main bearing caps joined into one frame. Holds the crankshaft from below and stiffens the block."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-bearing-lower",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 11,
+  "name": {
+   "ru": "Коренной вкладыш, нижний",
+   "en": "Crankshaft bearing, lower"
+  },
+  "purpose": {
+   "ru": "Нижняя половина подшипника коленвала, принимает основную нагрузку.",
+   "en": "Lower half of a crankshaft bearing, takes most of the load."
+  },
+  "qty": 4,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1052A354",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 0; BLUE",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A355",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 1; PINK",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A356",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 2; RED",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A357",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 3; GREEN",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A358",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 4; BLACK",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A359",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 5; BROWN",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crankshaft",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 12,
+  "name": {
+   "ru": "Коленчатый вал",
+   "en": "Crankshaft"
+  },
+  "purpose": {
+   "ru": "Превращает ход поршней во вращение.",
+   "en": "Turns the travel of the pistons into rotation."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MN158813",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2006-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thrust-bearing",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 13,
+  "name": {
+   "ru": "Упорные полукольца",
+   "en": "Thrust bearing"
+  },
+  "purpose": {
+   "ru": "Держит коленвал от сдвига вперёд и назад.",
+   "en": "Keeps the crankshaft from moving forward and back."
+  },
+  "qty": null,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1052A389",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-bearing-upper",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 14,
+  "name": {
+   "ru": "Коренной вкладыш, верхний",
+   "en": "Crankshaft bearing, upper"
+  },
+  "purpose": {
+   "ru": "Верхняя половина подшипника коленвала. Через канавку масло идёт в вал.",
+   "en": "Upper half of a crankshaft bearing. Oil gets into the shaft through its groove."
+  },
+  "qty": 4,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1052A354",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 0; BLUE",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A355",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 1; PINK",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A356",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 2; RED",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A357",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 3; GREEN",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A358",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 4; BLACK",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   },
+   {
+    "value": "1052A359",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "STD 5; BROWN",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "knock-sensor",
+  "layer": "block",
+  "unit": "block",
+  "step": 1,
+  "name": {
+   "ru": "Датчик детонации",
+   "en": "Detonation sensor"
+  },
+  "purpose": {
+   "ru": "Слышит детонацию. По его сигналу блок управления меняет момент зажигания.",
+   "en": "Hears knocking. By its signal the control unit changes the ignition timing."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1865A014",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "20 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "conflict",
+    "for": "Болт"
+   },
+   {
+    "value": "28 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-16",
+    "status": "conflict",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "knock-sensor-bracket",
+  "layer": "block",
+  "unit": "block",
+  "step": 2,
+  "name": {
+   "ru": "Кронштейн датчика детонации",
+   "en": "Detonation sensor bracket"
+  },
+  "purpose": {
+   "ru": "Держит датчик детонации между рядами цилиндров и передаёт ему колебания блока.",
+   "en": "Holds the knock sensor between the banks and passes the vibration of the block to it."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1865A106",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "28 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-bracket-r",
+  "layer": "block",
+  "unit": "block",
+  "step": 3,
+  "name": {
+   "ru": "Кронштейн опоры двигателя, правый",
+   "en": "Engine support bracket, right"
+  },
+  "purpose": {
+   "ru": "Правая точка, через которую двигатель стоит на подушке рамы.",
+   "en": "The right point by which the engine stands on its mount."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "MD367196",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "41 ± 8",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M10"
+   },
+   {
+    "value": "75 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M12"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-bracket-l",
+  "layer": "block",
+  "unit": "block",
+  "step": 4,
+  "name": {
+   "ru": "Кронштейн опоры двигателя, левый",
+   "en": "Engine support bracket, left"
+  },
+  "purpose": {
+   "ru": "Левая точка, через которую двигатель стоит на подушке рамы.",
+   "en": "The left point by which the engine stands on its mount."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "MD367195",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "41 ± 8",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M10"
+   },
+   {
+    "value": "75 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2011-11b",
+    "status": "confirmed",
+    "for": "Болт M12"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cylinder-block",
+  "layer": "block",
+  "unit": "block",
+  "step": 5,
+  "name": {
+   "ru": "Блок цилиндров",
+   "en": "Cylinder block"
+  },
+  "purpose": {
+   "ru": "Основа двигателя: в нём цилиндры, коленвал и каналы для масла и охлаждающей жидкости.",
+   "en": "The base of the engine: it holds the cylinders, the crankshaft and the passages for oil and coolant."
+  },
+  "qty": 1,
+  "direction": "none",
+  "partNumber": [
+   {
+    "value": "1050A286",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-08..2007-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2011-11b",
+   "status": "confirmed"
+  }
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {"id": "outside", "name": {"ru": "Наружная отделка и бамперы", "en": "Outside trim and bumpers"}, "takes": {"body": ["exterior", "bumpers"]}},
+ {"id": "doors", "name": {"ru": "Двери, капот и крылья", "en": "Doors, bonnet and wings"}, "takes": {"body": ["doors", "panels", "tailgate"]}},
+ {"id": "wheels", "name": {"ru": "Колёса", "en": "Wheels"}, "takes": {"chassis": ["wheels"]}},
+ {"id": "cabin", "name": {"ru": "Салон", "en": "Cabin"}, "takes": {"body": ["seats", "trim", "dashboard"], "gearbox": ["controls"]}},
+ {"id": "shell", "name": {"ru": "Кузов", "en": "Body shell"}, "takes": {"body": ["roof", "glass", "shell"]}},
+ {"id": "engine-bay", "name": {"ru": "Системы под капотом", "en": "Systems under the bonnet"}, "takes": {"chassis": ["electrics", "climate", "air-intake", "cooling"]}},
+ {"id": "exhaust-fuel", "name": {"ru": "Выпуск и топливо", "en": "Exhaust and fuel"}, "takes": {"chassis": ["exhaust", "fuel"]}},
+ {"id": "brakes-steering", "name": {"ru": "Тормоза и руль", "en": "Brakes and steering"}, "takes": {"chassis": ["brakes", "steering"]}},
+ {"id": "running-gear", "name": {"ru": "Карданы, мосты и подвеска", "en": "Shafts, axles and suspension"}, "takes": {"chassis": ["propeller-shafts", "axles", "front-suspension", "rear-suspension", "frame"]}},
+ {"id": "engine-outside", "name": {"ru": "Двигатель: навесное", "en": "Engine: outside"}, "takes": {"engine": ["cover", "intake", "accessories", "timing", "rocker-covers"]}},
+ {"id": "gearbox-outside", "name": {"ru": "Коробка и раздатка: снаружи", "en": "Gearbox and transfer: outside"}, "takes": {"gearbox": ["outside", "transfer-switching", "transfer-rear", "transfer-range", "tail"]}},
+ {"id": "gearbox-inside", "name": {"ru": "Коробка: внутри", "en": "Gearbox: inside"}, "takes": {"gearbox": ["converter", "hydraulics", "input", "main-gears", "rear-gears", "case"]}},
+ {"id": "engine-inside", "name": {"ru": "Двигатель: внутри", "en": "Engine: inside"}, "takes": {"engine": ["valvetrain", "heads", "lubrication", "pistons", "crankshaft"]}},
+ {"id": "engine-block", "name": {"ru": "Блок цилиндров", "en": "Cylinder block"}, "takes": {"engine": ["block"]}}
+]

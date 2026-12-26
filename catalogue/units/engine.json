@@ -1,0 +1,219 @@
+[
+ {
+  "id": "cover",
+  "name": {
+   "ru": "Крышка",
+   "en": "Cover"
+  }
+ },
+ {
+  "id": "wiring",
+  "name": {
+   "ru": "Проводка",
+   "en": "Wiring"
+  }
+ },
+ {
+  "id": "emission",
+  "name": {
+   "ru": "Вакуум и вентиляция",
+   "en": "Vacuum and ventilation"
+  }
+ },
+ {
+  "id": "plenum",
+  "name": {
+   "ru": "Ресивер впуска",
+   "en": "Plenum"
+  }
+ },
+ {
+  "id": "fuel",
+  "name": {
+   "ru": "Топливная рампа",
+   "en": "Fuel rail"
+  }
+ },
+ {
+  "id": "manifold",
+  "name": {
+   "ru": "Впускной коллектор",
+   "en": "Inlet manifold"
+  }
+ },
+ {
+  "id": "fan",
+  "name": {
+   "ru": "Вентилятор",
+   "en": "Fan"
+  }
+ },
+ {
+  "id": "belt",
+  "name": {
+   "ru": "Ремень и ролики",
+   "en": "Belt and pulleys"
+  }
+ },
+ {
+  "id": "units",
+  "name": {
+   "ru": "Навесные агрегаты",
+   "en": "Accessories"
+  }
+ },
+ {
+  "id": "ignition",
+  "name": {
+   "ru": "Зажигание",
+   "en": "Ignition"
+  }
+ },
+ {
+  "id": "cooling",
+  "name": {
+   "ru": "Охлаждение",
+   "en": "Cooling"
+  }
+ },
+ {
+  "id": "exhaust",
+  "name": {
+   "ru": "Выпуск",
+   "en": "Exhaust"
+  }
+ },
+ {
+  "id": "covers",
+  "name": {
+   "ru": "Крышки ГРМ",
+   "en": "Timing covers"
+  }
+ },
+ {
+  "id": "sprockets",
+  "name": {
+   "ru": "Шестерни и датчик",
+   "en": "Sprockets and sensor"
+  }
+ },
+ {
+  "id": "water-pump",
+  "name": {
+   "ru": "Водяной насос",
+   "en": "Water pump"
+  }
+ },
+ {
+  "id": "rocker-covers",
+  "name": {
+   "ru": "Клапанные крышки",
+   "en": "Rocker covers"
+  }
+ },
+ {
+  "id": "cam-sensor",
+  "name": {
+   "ru": "Датчик распредвала",
+   "en": "Camshaft sensor"
+  }
+ },
+ {
+  "id": "mivec",
+  "name": {
+   "ru": "Управление MIVEC",
+   "en": "MIVEC control"
+  }
+ },
+ {
+  "id": "camshafts",
+  "name": {
+   "ru": "Распредвалы",
+   "en": "Camshafts"
+  }
+ },
+ {
+  "id": "rockers",
+  "name": {
+   "ru": "Коромысла",
+   "en": "Rocker arms"
+  }
+ },
+ {
+  "id": "head",
+  "name": {
+   "ru": "Головка блока",
+   "en": "Cylinder head"
+  }
+ },
+ {
+  "id": "valves",
+  "name": {
+   "ru": "Клапаны",
+   "en": "Valves"
+  }
+ },
+ {
+  "id": "filter",
+  "name": {
+   "ru": "Масляный фильтр",
+   "en": "Oil filter"
+  }
+ },
+ {
+  "id": "pan",
+  "name": {
+   "ru": "Поддон",
+   "en": "Oil pan"
+  }
+ },
+ {
+  "id": "pump",
+  "name": {
+   "ru": "Масляный насос",
+   "en": "Oil pump"
+  }
+ },
+ {
+  "id": "rods",
+  "name": {
+   "ru": "Шатуны",
+   "en": "Connecting rods"
+  }
+ },
+ {
+  "id": "pistons",
+  "name": {
+   "ru": "Поршни",
+   "en": "Pistons"
+  }
+ },
+ {
+  "id": "drive-plate",
+  "name": {
+   "ru": "Ведущий диск",
+   "en": "Drive plate"
+  }
+ },
+ {
+  "id": "rear-seal",
+  "name": {
+   "ru": "Задний сальник",
+   "en": "Rear oil seal"
+  }
+ },
+ {
+  "id": "crank",
+  "name": {
+   "ru": "Коленвал",
+   "en": "Crankshaft"
+  }
+ },
+ {
+  "id": "block",
+  "name": {
+   "ru": "Блок цилиндров",
+   "en": "Cylinder block"
+  }
+ }
+]
