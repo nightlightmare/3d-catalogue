@@ -22,7 +22,7 @@ export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, 
   const nothing = <span className="none">{t('noData')}</span>
   const year = entry.version.year ?? entry.version[lang]
   const conflict = part.torque.some((x) => x.status === 'conflict')
-  const from = [...new Set([...part.torque.map((x) => x.source), ...(part.partNumber ?? []).map((x) => x.source), part.shape.source])]
+  const from = [...new Set([...part.torque.map((x) => x.source), ...(part.partNumber ?? []).map((x) => x.source), ...(part.shape.basis === 'none' ? [] : [part.shape.source])])]
   const dates = (d: string): string => {
     const [a, b] = d.replaceAll('-', '‑').split('..')
     return b ? `${a} – ${b}` : `${a} –`
@@ -87,7 +87,7 @@ export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, 
         <dt>{t('shape')}</dt>
         <dd>{t(SHAPES[part.shape.basis])}</dd>
         <dt>{t('source')}</dt>
-        <dd>{from.map((s) => <div key={s}>{entry.sources[s]?.[lang]}</div>)}</dd>
+        <dd>{from.length ? from.map((s) => <div key={s}>{entry.sources[s]?.[lang]}</div>) : nothing}</dd>
       </dl>
       <p className="own">
         <a href={form('wrong-data', { part: part.name.en, entry: entry.id })} target="_blank" rel="noreferrer">{t('wrongData')}</a>
