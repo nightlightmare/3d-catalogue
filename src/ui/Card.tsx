@@ -3,6 +3,9 @@ import { term, TYPE_WORDS, unitText, useText } from '../i18n.ts'
 import { form } from '../project.ts'
 import { entrySteps, link } from '../route.ts'
 
+/** What the card says of the shape, by what it was made from. */
+const SHAPES = { drawing: 'shapeNote', 'drawing+sizes': 'shapeSizes', photo: 'shapePhoto', none: 'shapeGuess' } as const
+
 /** One card for all copies of a part: always the same fields in the same order (SPEC §5). */
 export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, onClose }: {
   part: Part
@@ -82,7 +85,7 @@ export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, 
           {conflict && <small className="warn">{t('conflict')}</small>}
         </dd>
         <dt>{t('shape')}</dt>
-        <dd>{t(part.shape.basis === 'drawing+sizes' ? 'shapeSizes' : 'shapeNote')}</dd>
+        <dd>{t(SHAPES[part.shape.basis])}</dd>
         <dt>{t('source')}</dt>
         <dd>{from.map((s) => <div key={s}>{entry.sources[s]?.[lang]}</div>)}</dd>
       </dl>

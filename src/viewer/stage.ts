@@ -3,6 +3,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+import { MATERIALS, MOTION, VIEWS, type View } from '../contract.ts'
 import { Batches, BATCHED, type Drawn } from './batches.ts'
 import { backwards, explode, Glide, type Piece, type Place } from './motion.ts'
 
@@ -19,35 +20,7 @@ export interface Source {
   place: (kind: string, step?: number) => Place | null
 }
 
-/** Look of a part by what it is made of (SPEC §4). The name comes from the model. Without `opacity` one cannot see through it. */
-const PALETTE: Record<string, [color: number, metalness: number, roughness: number, opacity?: number]> = {
-  'cast-aluminium': [0x8d9296, 0.55, 0.62],
-  'machined-aluminium': [0xc9cdd1, 1, 0.3],
-  'cast-iron': [0x4a4c50, 0.6, 0.65],
-  steel: [0x9aa1ab, 1, 0.3],
-  'dark-steel': [0x4a4e56, 0.95, 0.42],
-  rubber: [0x26272a, 0, 0.85],
-  'black-plastic': [0x1f2124, 0, 0.55],
-  gasket: [0x6d7f8d, 0.5, 0.5],
-  copper: [0xc98455, 1, 0.38],
-  'sensor-plastic': [0x2c2e33, 0, 0.45],
-  'white-plastic': [0xc9c7bd, 0, 0.5],
-  friction: [0x4e4034, 0, 0.9],
-  paint: [0x9aa1a8, 0.15, 0.34],
-  glass: [0x27323a, 0, 0.06, 0.38],
-  'clear-glass': [0xd5dde2, 0, 0.05, 0.24],
-  chrome: [0xd9dde0, 1, 0.14],
-  lamp: [0x8f979e, 0.75, 0.16],
-  'red-lens': [0x9c1216, 0, 0.18],
-  fabric: [0x5d5a56, 0, 0.95],
-  film: [0xaeb4b8, 0, 0.5, 0.5],
-}
 const ACCENT = new THREE.Color(0xff5a2a)
-
-export type View = 'iso' | 'front' | 'left' | 'right' | 'rear' | 'top'
-const VIEWS: Record<View, [number, number, number]> = {
-  iso: [0.62, 0.62, 0.82], front: [0, 0.12, 1], left: [1, 0.12, 0], right: [-1, 0.12, 0], rear: [0, 0.12, -1], top: [0, 1, 0.02],
-}
 
 /** What the page wants to see. The stage finds the way there from wherever the parts are. */
 export interface Look {
@@ -81,12 +54,8 @@ interface Actor extends Piece, Drawn {
   glow: Glide
 }
 
-const LAYER_TIME = 600
-const FADE = 200
-const LONGEST = 2.2 // sizes of the model: a longer row of parts is drawn together
 const SLOW = 36 // milliseconds between two frames: longer ones and the picture gets coarser while it moves
 const REST = 160 // milliseconds without a motion, then the picture is sharp again
-const TRAVEL = 0.26 / 1.2 // of the size of the model: the way a part goes when its layer comes off
 
 const middleOf = (boxes: THREE.Box3[]): THREE.Vector3 => boxes.reduce((all, box) => all.union(box), new THREE.Box3()).getCenter(new THREE.Vector3())
 
@@ -172,7 +141,7 @@ export class Stage {
     // Glass is seen through one pane after the other, so each stays on its own.
     this.batches = new Batches(this.scene, [...this.actors.values()].filter((a) => a.dense === 1))
     const size = this.box.getSize(new THREE.Vector3()).length()
-    this.travel = size * TRAVEL
+    this.travel = size * MOTION.travel
     this.camera.near = size / 120
     this.controls.minDistance = Math.min(size * 0.12, 0.25)
     this.measureExplosion()
@@ -204,7 +173,7 @@ export class Stage {
       mesh.matrixAutoUpdate = false
       mesh.updateMatrixWorld(true)
       const { name: made } = mesh.material as THREE.Material
-      const [color, metalness, roughness, dense = 1] = PALETTE[made] ?? PALETTE['steel']!
+      const [color, metalness, roughness, dense = 1] = MATERIALS[made] ?? MATERIALS['steel']!
       const material = new THREE.MeshStandardMaterial({ color, metalness, roughness, transparent: false, envMapIntensity: 0.95 })
       mesh.material = material
       const along = new THREE.Vector3(...(extras.direction ?? [0, 1, 0])).applyQuaternion(holder.quaternion)
@@ -233,17 +202,17 @@ export class Stage {
       const shown = look.isolated ? a.kind === look.isolated : !off && !look.hidden.has(a.kind)
       const chosen = look.selected?.kind === a.kind
       a.slide.go(look.explode, now, time(before && before.explode !== look.explode ? 90 : 300))
-      const wait = off === wasOff ? 0 : time(LAYER_TIME * 0.45) * (off ? a.turn : 1 - a.turn)
-      a.off.go(off ? 1 : 0, now, time(LAYER_TIME * 0.55), wait)
+      const wait = off === wasOff ? 0 : time(MOTION.layer * 0.45) * (off ? a.turn : 1 - a.turn)
+      a.off.go(off ? 1 : 0, now, time(MOTION.layer * 0.55), wait)
       const opacity = !shown ? 0 : look.ghost && look.selected && !chosen && !look.isolated ? 0.1 : 1
-      a.shown.go(opacity, now, time(off === wasOff ? FADE : LAYER_TIME * 0.45), wait)
+      a.shown.go(opacity, now, time(off === wasOff ? MOTION.fade : MOTION.layer * 0.45), wait)
       const glow = !chosen ? 0 : look.selected?.node && look.selected.node !== a.name ? 0.35 : 1
-      a.glow.go(glow, now, time(150))
+      a.glow.go(glow, now, time(MOTION.glow))
     }
     // Whatever lets one look into an entry opens it; it closes when the last part is back in its place.
     const open = new Set<Source>()
     for (const a of this.actors.values()) if (look.explode || look.ghost || look.isolated || a.off.target || a.shown.target < 0.5) open.add(a.source)
-    if ([...this.open].some((s) => !open.has(s))) this.closing = now + time(LAYER_TIME * 1.1)
+    if ([...this.open].some((s) => !open.has(s))) this.closing = now + time(MOTION.layer * 1.1)
     this.open = open
     if (!this.followed && !this.follow.target && [...this.actors.values()].every((a) => a.slide.at(now) === 0)) this.measureExplosion()
     // Exploding makes the model bigger and moves its middle: the camera follows, whatever the user's own zoom is.
@@ -300,8 +269,9 @@ export class Stage {
     if (names !== this.spreadFor) {
       this.spreadFor = names
       const size = this.box.getSize(new THREE.Vector3()).length()
+      const { gap, longest } = this.crowd ? MOTION.vehicle : MOTION.entry
       for (const a of shown) a.spread = 0
-      for (const [name, distance] of explode(apart, size * (this.crowd ? 0.012 : 0.035), size * (this.crowd ? 1.1 : LONGEST))) this.actors.get(name)!.spread = distance
+      for (const [name, distance] of explode(apart, size * gap, size * longest)) this.actors.get(name)!.spread = distance
     }
     this.whole = shown.length ? shown.map((a) => this.boxOf(a, 0)) : [this.box]
     this.apart = shown.length ? shown.map((a) => this.boxOf(a, 1)) : [this.box]
@@ -367,7 +337,7 @@ export class Stage {
       this.controls.target.copy(target)
       this.flight = null
     } else {
-      this.flight = { start: performance.now(), time: 500, p0: this.camera.position.clone(), p1: position, t0: this.controls.target.clone(), t1: target }
+      this.flight = { start: performance.now(), time: MOTION.flight, p0: this.camera.position.clone(), p1: position, t0: this.controls.target.clone(), t1: target }
     }
     this.wake()
   }

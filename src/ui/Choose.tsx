@@ -1,6 +1,6 @@
 import { entries, modelUrl, type Entry } from '../catalogue.ts'
 import { TYPE_WORDS, useText, type Word } from '../i18n.ts'
-import { form, REPO } from '../project.ts'
+import { form, REPO, type Form } from '../project.ts'
 import { entrySteps, FIRST, link, slug, WHOLE, type Branch, type Place } from '../route.ts'
 import { FOLDERS, TYPES } from '../types.ts'
 
@@ -52,15 +52,19 @@ export function Choose({ place, path }: { place: Extract<Place, { at: 'choice' }
   )
 }
 
+const REQUESTS: Partial<Record<Branch, [Form, Word]>> & Record<'vehicle', [Form, Word]> = {
+  vehicle: ['vehicle-request', 'noCar'], engine: ['engine-request', 'noEngine'], gearbox: ['gearbox-request', 'noGearbox'],
+}
+
 /** The way to ask for what is not in the list; what was chosen already is filled in. */
 function Missing({ branch, path }: { branch: Branch; path: string[] }) {
   const { t } = useText()
   const chosen = entries.find((e) => slug(e.make) === path[1])?.make ?? ''
-  const vehicle = branch === 'vehicle'
+  const [ask, words] = REQUESTS[branch] ?? REQUESTS.vehicle
   return (
     <p className="last">
-      <a href={form(vehicle ? 'vehicle-request' : 'engine-request', chosen ? { make: chosen } : {})} target="_blank" rel="noreferrer">
-        {t(vehicle ? 'noCar' : 'noEngine')}
+      <a href={form(ask, chosen ? { make: chosen } : {})} target="_blank" rel="noreferrer">
+        {t(words)}
       </a>
     </p>
   )

@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Ajv, type ValidateFunction } from 'ajv'
+import { MATERIALS } from '../../src/contract.ts'
 import { FOLDERS, TYPES, type EntryType } from '../../src/types.ts'
 import { entryIds } from './entries.ts'
 
@@ -45,10 +46,10 @@ function links(value: unknown, path: string, found: string[]): void {
   }
 }
 
-export function glbNodes(file: Buffer): GlbNode[] {
+export function glbContent(file: Buffer): { nodes: GlbNode[]; materials: string[] } {
   if (file.toString('latin1', 0, 4) !== 'glTF') throw new Error('not a .glb file')
-  const json = JSON.parse(file.toString('utf8', 20, 20 + file.readUInt32LE(12))) as { nodes?: GlbNode[] }
-  return json.nodes ?? []
+  const { nodes = [], materials = [] } = JSON.parse(file.toString('utf8', 20, 20 + file.readUInt32LE(12))) as { nodes?: GlbNode[]; materials?: { name?: string }[] }
+  return { nodes, materials: materials.map((m) => m.name ?? '') }
 }
 
 /** Checks one catalogue folder: shapes of the files, then what a schema cannot see. */
@@ -168,7 +169,10 @@ function checkType(root: string, type: EntryType, ids: string[], report: Report,
       report.notes.push(`${id}: no model yet`)
       continue
     }
-    checkModel(at('model.glb'), glbNodes(readFileSync(model)), kinds, entry.status === 'draft', report)
+    const { nodes, materials } = glbContent(readFileSync(model))
+    // The viewer would draw it as steel and say nothing.
+    for (const name of materials) if (!Object.hasOwn(MATERIALS, name)) fail(`${at('model.glb')}: the material ${name || 'without a name'} is not in the palette`)
+    checkModel(at('model.glb'), nodes, kinds, entry.status === 'draft', report)
   }
 }
 

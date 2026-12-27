@@ -1,0 +1,59 @@
+name: Gearbox request
+description: Ask for a gearbox that is not in the catalogue yet
+title: "Gearbox: "
+labels: ["gearbox request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please look first whether [somebody asked for it already](https://github.com/nightlightmare/3d-catalogue/issues?q=is%3Aissue+label%3A%22gearbox+request%22): a thumbs-up there counts as a vote.
+        You can write in English or in Russian. Please do not attach manuals, scans or links to them.
+  - type: input
+    id: make
+    attributes:
+      label: Make
+      placeholder: Mitsubishi
+    validations:
+      required: true
+  - type: input
+    id: gearbox
+    attributes:
+      label: Gearbox code
+      description: As it stands on its plate or in the papers
+      placeholder: V5AWF
+    validations:
+      required: true
+  - type: input
+    id: car
+    attributes:
+      label: Car and years
+      placeholder: Pajero IV, 2006 to 2021
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Engine beside it
+      placeholder: 4M41 3.2 diesel
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Manual
+        - Automatic
+        - CVT
+        - Dual clutch
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: differs
+    attributes:
+      label: What is special about it
+      description: Transfer, changes between the years, what differs on your gearbox
+  - type: textarea
+    id: photos
+    attributes:
+      label: Your own photos
+      description: They help to get the shapes right. Please cover the number plate and the VIN, everybody can see this page.

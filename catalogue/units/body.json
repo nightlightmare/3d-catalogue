@@ -301,6 +301,13 @@
   }
  },
  {
+  "id": "carpet",
+  "name": {
+   "ru": "Ковролин",
+   "en": "Carpet"
+  }
+ },
+ {
   "id": "sunroof",
   "name": {
    "ru": "Люк",

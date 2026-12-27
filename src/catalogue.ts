@@ -39,7 +39,7 @@ export interface Part {
   direction: string
   partNumber: PartNumber[] | null
   torque: Torque[]
-  shape: { basis: string; source: string; status: string }
+  shape: { basis: 'drawing' | 'drawing+sizes' | 'photo' | 'none'; source: string; status: string }
 }
 /** What stands in the identity file (engine.json, body.json, ...): the same fields for every type. */
 export interface Identity {

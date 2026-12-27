@@ -1556,15 +1556,15 @@
     "value": "7450A284",
     "source": "mmc-parts",
     "status": "related",
+    "for": "whole assembly",
     "listed": true,
-    "dates": "2008-09..2011-05",
-    "for": "whole assembly"
+    "dates": "2008-09..2011-05"
    },
    {
     "value": "7450A825",
     "source": "mmc-parts",
     "status": "related",
-    "for": "silver badge; whole assembly",
+    "for": "whole assembly; silver badge",
     "listed": true,
     "dates": "2011-06..2011-07"
    },
@@ -1572,7 +1572,7 @@
     "value": "7450A826",
     "source": "mmc-parts",
     "status": "related",
-    "for": "gold badge; whole assembly",
+    "for": "whole assembly; gold badge",
     "listed": true,
     "dates": "2011-06..2014-06"
    }
@@ -17016,14 +17016,14 @@
    "en": "Front room lamp"
   },
   "purpose": {
-   "ru": "Свет для водителя и пассажира, в том же корпусе ящик для очков.",
-   "en": "Light for driver and passenger; the box for sunglasses is in the same housing."
+   "ru": "Свет для водителя и пассажира, выключатель между двумя лампами.",
+   "en": "Light for driver and passenger, the switch is between the two lamps."
   },
   "qty": 1,
   "direction": "down",
   "partNumber": [
    {
-    "value": "MR962021",
+    "value": "MR962020",
     "source": "mmc-parts",
     "status": "related",
     "for": "last two characters by colour",
@@ -17336,8 +17336,8 @@
    "en": "Ceiling lamp"
   },
   "purpose": {
-   "ru": "Слабый свет с потолка рядом с передним плафоном.",
-   "en": "Weak light from the roof next to the front room lamp."
+   "ru": "Слабый свет с потолка рядом с передним плафоном, стоит в крышке датчика сигнализации.",
+   "en": "Weak light from the roof next to the front room lamp; it sits in the cover of the alarm sensor."
   },
   "qty": 1,
   "direction": "down",
@@ -17358,50 +17358,73 @@
   }
  },
  {
-  "kind": "mood-lamp-garnish",
+  "kind": "alarm-sensor-cover",
   "layer": "trim",
   "unit": "interior-lamps",
   "step": 51,
   "name": {
-   "ru": "Накладка потолочной подсветки",
-   "en": "Lamp garnish"
+   "ru": "Крышка датчика сигнализации",
+   "en": "Alarm sensor cover"
   },
   "purpose": {
-   "ru": "Держит лампу подсветки в обивке.",
-   "en": "Holds the lamp in the headlining."
+   "ru": "Закрывает датчик за передним плафоном, звук проходит через две круглые решётки.",
+   "en": "Covers the sensor behind the front room lamp; the sound passes through two round grilles."
   },
   "qty": 1,
   "direction": "down",
   "partNumber": [
    {
-    "value": "8401A051",
+    "value": "8670A041",
     "source": "mmc-parts",
     "status": "related",
     "for": "last two characters by colour",
     "listed": true,
-    "dates": "2008-09..2009-08"
-   },
+    "dates": "2010-10..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-54a",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "alarm-sensor",
+  "layer": "trim",
+  "unit": "interior-lamps",
+  "step": 52,
+  "name": {
+   "ru": "Датчик объёма сигнализации",
+   "en": "Alarm sensor"
+  },
+  "purpose": {
+   "ru": "Замечает движение в закрытом салоне и включает сигнализацию.",
+   "en": "Notices movement in the locked cabin and sets off the alarm."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
    {
-    "value": "8401A052",
+    "value": "8640A501",
     "source": "mmc-parts",
     "status": "related",
-    "for": "last two characters by colour",
     "listed": true,
-    "dates": "2008-09..2009-08"
+    "dates": "2010-03..2010-09"
    }
   ],
   "torque": [],
   "shape": {
    "basis": "drawing",
    "source": "pajero-2011-52a",
-   "status": "confirmed"
+   "status": "estimate"
   }
  },
  {
   "kind": "sunvisor",
   "layer": "trim",
   "unit": "headlining",
-  "step": 52,
+  "step": 53,
   "name": {
    "ru": "Солнцезащитный козырёк",
    "en": "Sunvisor"
@@ -17473,7 +17496,7 @@
   "kind": "sunvisor-holder",
   "layer": "trim",
   "unit": "headlining",
-  "step": 53,
+  "step": 54,
   "name": {
    "ru": "Крючок козырька",
    "en": "Sunvisor holder"
@@ -17513,7 +17536,7 @@
   "kind": "assist-grip",
   "layer": "trim",
   "unit": "headlining",
-  "step": 54,
+  "step": 55,
   "name": {
    "ru": "Поручень над дверью",
    "en": "Assist grip"
@@ -17545,7 +17568,7 @@
   "kind": "assist-grip-hanger",
   "layer": "trim",
   "unit": "headlining",
-  "step": 55,
+  "step": 56,
   "name": {
    "ru": "Поручень второго ряда с крючком",
    "en": "Assist grip with coat hanger"
@@ -17577,7 +17600,7 @@
   "kind": "sunroof-inner-trim",
   "layer": "trim",
   "unit": "headlining",
-  "step": 56,
+  "step": 57,
   "name": {
    "ru": "Кромка проёма люка в потолке",
    "en": "Sunroof lid inner weatherstrip"
@@ -17609,7 +17632,7 @@
   "kind": "roof-vent",
   "layer": "trim",
   "unit": "headlining",
-  "step": 57,
+  "step": 58,
   "name": {
    "ru": "Потолочная решётка обдува",
    "en": "Air outlet assembly"
@@ -17641,7 +17664,7 @@
   "kind": "roof-vent-bracket",
   "layer": "trim",
   "unit": "headlining",
-  "step": 58,
+  "step": 59,
   "name": {
    "ru": "Рамка потолочной решётки",
    "en": "Air outlet assembly bracket"
@@ -17664,7 +17687,7 @@
   "kind": "headlining",
   "layer": "trim",
   "unit": "headlining",
-  "step": 59,
+  "step": 60,
   "name": {
    "ru": "Обивка потолка",
    "en": "Headlining"
@@ -17736,7 +17759,7 @@
   "kind": "assist-grip-bracket-front",
   "layer": "trim",
   "unit": "headlining",
-  "step": 60,
+  "step": 61,
   "name": {
    "ru": "Кронштейн поручня, передний и средний",
    "en": "Assist grip bracket front"
@@ -17767,7 +17790,7 @@
   "kind": "assist-grip-bracket-rear",
   "layer": "trim",
   "unit": "headlining",
-  "step": 61,
+  "step": 62,
   "name": {
    "ru": "Кронштейн поручня, задний",
    "en": "Assist grip bracket rear"
@@ -19638,6 +19661,52 @@
    "basis": "drawing",
    "source": "pajero-2011-52a",
    "status": "confirmed"
+  }
+ },
+ {
+  "kind": "floor-carpet-front",
+  "layer": "dashboard",
+  "unit": "carpet",
+  "step": 54,
+  "name": {
+   "ru": "Ковролин пола, передний",
+   "en": "Floor carpet, front"
+  },
+  "purpose": {
+   "ru": "Закрывает пол передних сидений и ног второго ряда. Чертежа нет, форма и вырезы примерные.",
+   "en": "Covers the floor under the front seats and at the feet of the second row. There is no drawing: its shape and openings are approximate."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "none",
+   "source": "owner",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "floor-carpet-rear",
+  "layer": "dashboard",
+  "unit": "carpet",
+  "step": 55,
+  "name": {
+   "ru": "Ковролин пола, задний",
+   "en": "Floor carpet, rear"
+  },
+  "purpose": {
+   "ru": "Закрывает пол под вторым рядом и перед третьим. Чертежа нет, форма и вырезы примерные.",
+   "en": "Covers the floor under the second row and in front of the third. There is no drawing: its shape and openings are approximate."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "none",
+   "source": "owner",
+   "status": "estimate"
   }
  },
  {

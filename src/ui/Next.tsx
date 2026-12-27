@@ -28,6 +28,7 @@ export function NextPage() {
       ))}
       <p className="queue-links">
         <a href={form('engine-request')} target="_blank" rel="noreferrer">{t('suggest')}</a>
+        <a href={form('gearbox-request')} target="_blank" rel="noreferrer">{t('suggestGearbox')}</a>
         <a href={WISHES} target="_blank" rel="noreferrer">{t('wishes')}</a>
       </p>
     </section>

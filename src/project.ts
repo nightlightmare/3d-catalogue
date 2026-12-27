@@ -2,7 +2,7 @@
 export const REPO = 'https://github.com/nightlightmare/3d-catalogue'
 
 /** The requests of others, those with the most votes first. */
-export const WISHES = `${REPO}/issues?q=${encodeURIComponent('is:issue is:open sort:reactions-+1-desc label:"engine request","vehicle request"')}`
+export const WISHES = `${REPO}/issues?q=${encodeURIComponent('is:issue is:open sort:reactions-+1-desc label:"engine request","gearbox request","vehicle request"')}`
 
 export interface Wallet {
   /** Name of the network as wallets and exchanges write it; the same in both languages. */
@@ -19,7 +19,7 @@ export const WALLETS: Wallet[] = [
   { network: 'BNB Smart Chain (BEP20)', coins: 'BNB, USDT, USDC', address: '0xfE8898BfDB17Ce3bc61A845503F0f628BA75D446' },
 ]
 
-export type Form = 'engine-request' | 'vehicle-request' | 'wrong-data' | 'bug'
+export type Form = 'engine-request' | 'gearbox-request' | 'vehicle-request' | 'wrong-data' | 'bug'
 /** Link to one of the forms; `fields` are its fields by id, filled in before the user sees it. */
 export const form = (name: Form, fields: Record<string, string> = {}): string =>
   `${REPO}/issues/new?${new URLSearchParams({ template: `${name}.yml`, ...fields }).toString()}`

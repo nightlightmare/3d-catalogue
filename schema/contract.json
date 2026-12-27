@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "layers": {
+    "engine": ["cover","intake","accessories","timing","rocker-covers","valvetrain","heads","lubrication","pistons","crankshaft","block"],
+    "gearbox": ["controls","outside","transfer-switching","transfer-rear","transfer-range","tail","converter","hydraulics","input","main-gears","rear-gears","case"],
+    "body": ["exterior","bumpers","doors","panels","tailgate","seats","trim","dashboard","roof","glass","shell"],
+    "chassis": ["wheels","electrics","climate","air-intake","cooling","exhaust","fuel","propeller-shafts","brakes","steering","axles","front-suspension","rear-suspension","frame"],
+    "vehicle": ["outside","doors","wheels","cabin","shell","engine-bay","exhaust-fuel","brakes-steering","running-gear","engine-outside","gearbox-outside","gearbox-inside","engine-inside","engine-block"]
+  },
+  "views": {
+    "iso": [0.62,0.62,0.82],
+    "front": [0,0.12,1],
+    "left": [1,0.12,0],
+    "right": [-1,0.12,0],
+    "rear": [0,0.12,-1],
+    "top": [0,1,0.02]
+  },
+  "motion": {
+    "layer": 600,
+    "fade": 200,
+    "glow": 150,
+    "flight": 500,
+    "travel": 0.2167,
+    "entry": {"gap":0.035,"longest":2.2},
+    "vehicle": {"gap":0.012,"longest":1.1}
+  },
+  "card": ["kind","layer","unit","step","name","purpose","qty","direction","partNumber","torque","shape"],
+  "materials": {
+    "cast-aluminium": [9278102,0.55,0.62],
+    "machined-aluminium": [13225425,1,0.3],
+    "cast-iron": [4869200,0.6,0.65],
+    "steel": [10133931,1,0.3],
+    "dark-steel": [4869718,0.95,0.42],
+    "rubber": [2500394,0,0.85],
+    "black-plastic": [2040100,0,0.55],
+    "gasket": [7176077,0.5,0.5],
+    "copper": [13206613,1,0.38],
+    "sensor-plastic": [2895411,0,0.45],
+    "white-plastic": [13223869,0,0.5],
+    "friction": [5128244,0,0.9],
+    "paint": [10133928,0.15,0.34],
+    "glass": [2568762,0,0.06,0.38],
+    "clear-glass": [14015970,0,0.05,0.24],
+    "chrome": [14278112,1,0.14],
+    "lamp": [9410462,0.75,0.16],
+    "red-lens": [10228246,0,0.18],
+    "fabric": [6117974,0,0.95],
+    "film": [11449528,0,0.5,0.5]
+  },
+  "units": {
+    "engine": ["cover","wiring","emission","plenum","fuel","manifold","fan","belt","units","ignition","cooling","exhaust","covers","sprockets","water-pump","rocker-covers","cam-sensor","mivec","camshafts","rockers","head","valves","filter","pan","pump","rods","pistons","drive-plate","rear-seal","crank","block"],
+    "gearbox": ["controls","mount","wiring","sensors","oil-cooling","converter","dry-clutch","housings","pump","pan","valve-body","solenoids","accumulators","selector","parking","shafts","gears","thrust-bearings","clutch-reverse","clutch-overdrive","clutch-underdrive","clutch-direct","brake-second","brake-low-reverse","brake-band","planetary-main","planetary-rear","synchronizers","shift-rails","transfer-cases","transfer-actuator","transfer-range","chain","centre-differential","transfer-output"],
+    "body": ["badges","wipers","washer-tank","mud-guards","mouldings","overfenders","side-steps","rear-deflector","grille","under-covers","front-bumper","rear-bumper","lamp-washers","front-lamps","rear-lamps","horns","parking-sensors","mirrors","front-door","rear-door","hood","wings","fuel-lid","tow-hook","tailgate","tailgate-trim","plate-carrier","spare-wheel","front-seats","second-row","third-row","child-seats","belts","side-trim","luggage-trim","headlining","interior-lamps","instruments","dashboard","glove-box","air-outlets","audio","console","sunroof","roof-rails","windscreen","quarter-window","shell-front","shell-roof","shell-side","shell-rear","shell-floor"],
+    "chassis": ["wheels","tyre-pressure","battery","relay-boxes","heater-unit","blower","refrigerant","rear-climate","air-cleaner","charge-air","radiator","cooling-hoses","front-pipe","silencer","fuel-tank","fuel-pump","fuel-lines","evaporation","front-propeller-shaft","rear-propeller-shaft","front-brakes","rear-brakes","parking-brake","brake-control","brake-lines","brake-electronics","steering-column","steering-gear","steering-hydraulics","front-hubs","rear-hubs","front-drive-shafts","rear-drive-shafts","front-differential","rear-differential","beam-axle","front-arms","front-springs","front-stabilizer","rear-arms","rear-springs","rear-stabilizer","cross-members","engine-mounts","frame-rails"]
+  },
+  "directions": ["up","front","rear","down","left","right","side","in","bank","bank-down","out","valve","valve-down","pin","none"]
+}

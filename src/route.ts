@@ -10,7 +10,7 @@ export const slug = (text: string): string =>
   text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 /** The types that the first screen offers. The others are reached from a vehicle. */
-export const FIRST: EntryType[] = ['engine']
+export const FIRST: EntryType[] = ['engine', 'gearbox']
 
 export function entrySteps(e: Entry): string[] {
   const start = `${slug(e.make)}-${slug(e.code)}-`

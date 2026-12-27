@@ -18,9 +18,10 @@ would, tap any part and read what it is, how many there are, its part number and
 |---|---|
 | Mitsubishi Pajero IV 2011, long, V97W | the whole car, engine 6G75 3.8 V6 MIVEC, automatic gearbox V5A5A with the Super Select II transfer, body, chassis |
 
-## Ask for an engine or a car
+## Ask for an engine, a gearbox or a car
 
 [Request an engine](https://github.com/nightlightmare/3d-catalogue/issues/new?template=engine-request.yml) ·
+[Request a gearbox](https://github.com/nightlightmare/3d-catalogue/issues/new?template=gearbox-request.yml) ·
 [Request a vehicle](https://github.com/nightlightmare/3d-catalogue/issues/new?template=vehicle-request.yml) ·
 [Report wrong data](https://github.com/nightlightmare/3d-catalogue/issues/new?template=wrong-data.yml) ·
 [Report a bug](https://github.com/nightlightmare/3d-catalogue/issues/new?template=bug.yml)
@@ -40,7 +41,7 @@ pnpm install
 pnpm dev
 ```
 
-Node 24 and pnpm. The data of every entry lies in `catalogue/`, its shape in `schema/catalogue.schema.json`; `pnpm check:catalogue` checks it.
+Node 24 and pnpm. The data of every entry lies in `catalogue/`, its shape in `schema/catalogue.schema.json`, what is equal for all entries in `schema/contract.json`; `pnpm check:catalogue` checks both.
 
 ## Support
 
