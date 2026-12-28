@@ -26,7 +26,7 @@ export function ModelPage({ subject, up, switchLang }: { subject: Subject; up: s
   useEffect(() => {
     let gone = false
     // Without a model there is nothing to turn yet, but the list and the cards say what is known.
-    const own = subject.pieces.some((p) => p.url)
+    const own = subject.pieces.some((p) => p.files.length)
       ? new Stage(host.current!, (hit) =>
           setLook((l) => (hit ? { ...l, selected: hit, ghost: false } : { ...l, selected: null, ghost: false })),
         )
@@ -38,7 +38,9 @@ export function ModelPage({ subject, up, switchLang }: { subject: Subject; up: s
         const { items: list, steps } = await loadItems(subject)
         const places = disassembly(list.map(({ key, layer, step }) => ({ kind: key, layer, step })), layers)
         const kinds = own
-          ? await own.load(subject.pieces.flatMap(({ url, prefix, place }, i) => (url ? [{ url, prefix, at: place?.at, pitch: place?.pitch, place: (kind, step) => places(prefix + kind, steps[i]!(kind, step)) }] : [])))
+          ? await own.load(subject.pieces.flatMap(({ files, prefix, place }, i) => files.map(({ url, without }) => ({
+              url, prefix, at: place?.at, pitch: place?.pitch, place: (kind: string, step?: number) => (without.has(kind) ? null : places(prefix + kind, steps[i]!(kind, step))),
+            }))), subject.whole)
           : []
         if (gone) return
         setParts(list)
@@ -142,7 +144,7 @@ export function ModelPage({ subject, up, switchLang }: { subject: Subject; up: s
 
           {part && (
             <Card
-              part={part} entry={part.entry} own={subject.whole} modelled={modelled.has(part.key)} isolated={look.isolated === part.key}
+              part={part} entry={part.entry} by={part.by} numbersBy={part.numbersBy} own={subject.whole} modelled={modelled.has(part.key)} isolated={look.isolated === part.key}
               onClose={() => change({ selected: null, ghost: false, isolated: null })}
               onHide={() => change({ hidden: new Set([...look.hidden, part.key]), selected: null, ghost: false, isolated: null })}
               onIsolate={() => {

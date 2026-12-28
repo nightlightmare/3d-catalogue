@@ -19191,6 +19191,29 @@
   }
  },
  {
+  "kind": "main-muffler-hanger-pin",
+  "layer": "exhaust",
+  "unit": "silencer",
+  "step": 13,
+  "name": {
+   "ru": "Палец подвеса глушителя",
+   "en": "Pin of the muffler hanger"
+  },
+  "purpose": {
+   "ru": "Приварен к кузову, держит задний подвес основного глушителя. Чертёж показывает подвес без кронштейна; форма и место — оценка.",
+   "en": "Welded to the body, holds the rear hanger of the main muffler. The drawing shows the hanger without a bracket; shape and place are an estimate."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-15",
+   "status": "estimate"
+  }
+ },
+ {
   "kind": "catalytic-converter",
   "layer": "exhaust",
   "unit": "front-pipe",
@@ -21146,7 +21169,7 @@
    "en": "Fixes the mount to the crossmember."
   },
   "qty": 4,
-  "direction": "in",
+  "direction": "up",
   "partNumber": [
    {
     "value": "MF244880",

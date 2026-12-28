@@ -3,7 +3,7 @@ import * as THREE from 'three'
 /** Parts in a batch are drawn by it: the camera does not see this layer, a ray for a tap has to. */
 export const BATCHED = 1
 
-/** What a part looks like in this frame. */
+/** What a part, or what of it is of one material, looks like in this frame. */
 export interface Drawn {
   mesh: THREE.Mesh
   /** Name of the material; parts of one name look the same as long as they do not glow. */
@@ -35,6 +35,7 @@ function layout({ index, attributes }: THREE.BufferGeometry): string {
 
 /**
  * Draws all parts of one material together. A vehicle has about two thousand parts, and a call for each of them is too much for a phone.
+ * A part of several materials has a place in the batch of each, so it costs no call of its own.
  * A part that looks different from the others for a while (chosen, or fading on its own) leaves its batch and is drawn alone.
  */
 export class Batches {

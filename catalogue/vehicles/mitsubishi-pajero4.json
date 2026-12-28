@@ -59,6 +59,62 @@
      "status": "estimate"
     }
    ]
+  },
+  {
+   "year": 2012,
+   "bodyCode": "V98W",
+   "engines": [
+    "mitsubishi-4m41-pajero4"
+   ],
+   "gearboxes": [
+    "mitsubishi-v5awf-pajero4"
+   ],
+   "bodies": [
+    "mitsubishi-v98w-pajero4"
+   ],
+   "chassis": [
+    "mitsubishi-v98w-chassis-pajero4"
+   ],
+   "scene": [
+    {
+     "entry": "mitsubishi-v98w-chassis-pajero4",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "status": "estimate"
+    },
+    {
+     "entry": "mitsubishi-v98w-pajero4",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "status": "confirmed"
+    },
+    {
+     "entry": "mitsubishi-4m41-pajero4",
+     "at": [
+      0,
+      552.6,
+      1228.5
+     ],
+     "pitch": 4.5,
+     "status": "estimate"
+    },
+    {
+     "entry": "mitsubishi-v5awf-pajero4",
+     "at": [
+      0,
+      533.45,
+      985.23
+     ],
+     "pitch": 4.5,
+     "status": "estimate"
+    }
+   ]
   }
  ]
 }

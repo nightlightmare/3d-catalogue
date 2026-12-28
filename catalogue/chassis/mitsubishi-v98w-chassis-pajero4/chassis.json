@@ -1,0 +1,245 @@
+{
+ "id": "mitsubishi-v98w-chassis-pajero4",
+ "status": "accepted",
+ "make": "Mitsubishi",
+ "code": "V98W chassis",
+ "version": {
+  "ru": "Pajero IV, 2012, длинный, 3.2 дизель, автомат",
+  "en": "Pajero IV, 2012, long, 3.2 diesel, automatic",
+  "bodyCode": "V98W",
+  "year": 2012
+ },
+ "name": {
+  "ru": "Pajero IV, ходовая часть и системы",
+  "en": "Pajero IV, chassis and systems"
+ },
+ "base": {
+  "entry": "mitsubishi-v97w-chassis-pajero4",
+  "without": [
+   "front-propeller-shaft",
+   "rear-propeller-shaft",
+   "ps-suction-hose",
+   "ps-pressure-switch",
+   "ps-pressure-gasket",
+   "ps-pressure-hose",
+   "ps-line-bracket",
+   "freewheel-source-hose",
+   "freewheel-intake-pipe",
+   "freewheel-upper-pipe",
+   "freewheel-check-valve",
+   "freewheel-vacuum-hose-plain",
+   "front-diff-drive-gear",
+   "front-diff-drive-pinion",
+   "rear-diff-lock-hose",
+   "rear-diff-lock-vapour-hose",
+   "rear-diff-drive-gear",
+   "rear-diff-drive-pinion",
+   "front-coil-spring",
+   "battery-negative-cable",
+   "engine-control-unit",
+   "engine-control-unit-bracket",
+   "suction-hose",
+   "front-liquid-pipe-a",
+   "discharge-hose",
+   "refrigerant-pressure-sensor",
+   "refrigerant-line-o-ring",
+   "condenser",
+   "heater-hose",
+   "rear-evaporator-pipe",
+   "rear-cooler-cover",
+   "rear-cooler-joint",
+   "rear-evaporator-o-ring",
+   "air-intake-duct-a",
+   "air-intake-duct-b",
+   "air-intake-hose",
+   "air-intake-resonator",
+   "air-flow-sensor",
+   "air-flow-sensor-support",
+   "air-flow-sensor-gasket",
+   "air-cleaner-cover",
+   "reserve-tank-hose",
+   "radiator-shroud-cover-upper",
+   "radiator-shroud-cover-lower",
+   "radiator-shroud",
+   "radiator-upper-hose",
+   "radiator-lower-hose",
+   "engine-oil-cooler-eye-bolt",
+   "engine-oil-cooler-gasket",
+   "engine-oil-cooler",
+   "engine-oil-cooler-bracket",
+   "engine-oil-cooler-return-hose",
+   "engine-oil-cooler-feed-hose",
+   "exhaust-tail-pipe",
+   "main-muffler",
+   "main-muffler-hanger-pin",
+   "main-muffler-bracket-front",
+   "catalytic-converter",
+   "catalyst-seal-ring",
+   "oxygen-sensor",
+   "front-exhaust-pipe-right",
+   "front-exhaust-pipe-left",
+   "front-pipe-gasket",
+   "dash-panel-heat-protector",
+   "fuel-high-pressure-hose",
+   "fuel-line-pipe",
+   "canister-hose",
+   "purge-line-pipe",
+   "fuel-vapour-pipe",
+   "fuel-high-pressure-tube",
+   "tank-suction-hose",
+   "tank-vapour-hose",
+   "check-valve-hose",
+   "tank-check-valve",
+   "front-tank-valve-hose",
+   "rear-tank-valve-hose",
+   "rear-tank-vapour-hose",
+   "fuel-tank-harness",
+   "fuel-pump-bracket",
+   "fuel-pump-cushion",
+   "fuel-pump",
+   "fuel-pump-grommet",
+   "fuel-pump-harness",
+   "fuel-tank-filter",
+   "fuel-assist-pump",
+   "fuel-pressure-regulator",
+   "fuel-pump-housing-cap",
+   "fuel-pump-housing-o-ring",
+   "fuel-pump-housing",
+   "fuel-tank",
+   "filler-neck",
+   "filler-breather-pipe",
+   "tank-valve",
+   "filler-shut-off-valve",
+   "canister-vent-connector",
+   "fuel-vapour-canister",
+   "canister-bracket",
+   "engine-mount-washer",
+   "engine-mount-nut",
+   "engine-mount"
+  ]
+ },
+ "specs": {
+  "wheelbaseMm": 2780,
+  "trackMm": {
+   "front": 1570,
+   "rear": 1570
+  },
+  "source": "pajero-2012-00",
+  "grossAxleWeightKg": {
+   "front": 1330,
+   "rear": 1780,
+   "source": "pajero-2012-00"
+  },
+  "wheels": {
+   "rim": "17x7 1/2J",
+   "offsetMm": 46,
+   "boltCircleMm": 139.7,
+   "nuts": 6,
+   "tyre": "265/65R17 112H",
+   "rimOption": "18x7 1/2J",
+   "tyreOption": "265/60R18 110H",
+   "source": "pajero-2012-31"
+  },
+  "finalDrive": {
+   "front": null,
+   "rear": null,
+   "standardSuspension": 3.917,
+   "lowDownSuspension": 3.692,
+   "source": "pajero-2012-26"
+  },
+  "frontSpringFreeLengthMm": {
+   "fitted": null,
+   "standardSuspension": 315,
+   "lowDownSuspension": 305,
+   "source": "pajero-2012-33"
+  },
+  "rearSpringFreeLengthMm": {
+   "fitted": null,
+   "standardSuspension": 350,
+   "lowDownSuspension": 344,
+   "source": "pajero-2012-34"
+  }
+ },
+ "sources": {
+  "pajero-2011-32": {
+   "ru": "Руководство Pajero IV 2011, гл. 32",
+   "en": "Pajero IV 2011 workshop manual, ch. 32"
+  },
+  "pajero-2012-00": {
+   "ru": "Руководство Pajero IV 2012, гл. 00",
+   "en": "Pajero IV 2012 workshop manual, ch. 00"
+  },
+  "pajero-2012-11c": {
+   "ru": "Руководство Pajero IV 2012, гл. 11C",
+   "en": "Pajero IV 2012 workshop manual, ch. 11C"
+  },
+  "pajero-2012-13b": {
+   "ru": "Руководство Pajero IV 2012, гл. 13B",
+   "en": "Pajero IV 2012 workshop manual, ch. 13B"
+  },
+  "pajero-2012-13c": {
+   "ru": "Руководство Pajero IV 2012, гл. 13C",
+   "en": "Pajero IV 2012 workshop manual, ch. 13C"
+  },
+  "pajero-2012-14": {
+   "ru": "Руководство Pajero IV 2012, гл. 14",
+   "en": "Pajero IV 2012 workshop manual, ch. 14"
+  },
+  "pajero-2012-15": {
+   "ru": "Руководство Pajero IV 2012, гл. 15",
+   "en": "Pajero IV 2012 workshop manual, ch. 15"
+  },
+  "pajero-2012-16": {
+   "ru": "Руководство Pajero IV 2012, гл. 16",
+   "en": "Pajero IV 2012 workshop manual, ch. 16"
+  },
+  "pajero-2012-23c": {
+   "ru": "Руководство Pajero IV 2012, гл. 23C",
+   "en": "Pajero IV 2012 workshop manual, ch. 23C"
+  },
+  "pajero-2012-25": {
+   "ru": "Руководство Pajero IV 2012, гл. 25",
+   "en": "Pajero IV 2012 workshop manual, ch. 25"
+  },
+  "pajero-2012-26": {
+   "ru": "Руководство Pajero IV 2012, гл. 26",
+   "en": "Pajero IV 2012 workshop manual, ch. 26"
+  },
+  "pajero-2012-27": {
+   "ru": "Руководство Pajero IV 2012, гл. 27",
+   "en": "Pajero IV 2012 workshop manual, ch. 27"
+  },
+  "pajero-2012-31": {
+   "ru": "Руководство Pajero IV 2012, гл. 31",
+   "en": "Pajero IV 2012 workshop manual, ch. 31"
+  },
+  "pajero-2012-33": {
+   "ru": "Руководство Pajero IV 2012, гл. 33",
+   "en": "Pajero IV 2012 workshop manual, ch. 33"
+  },
+  "pajero-2012-34": {
+   "ru": "Руководство Pajero IV 2012, гл. 34",
+   "en": "Pajero IV 2012 workshop manual, ch. 34"
+  },
+  "pajero-2012-35a": {
+   "ru": "Руководство Pajero IV 2012, гл. 35A",
+   "en": "Pajero IV 2012 workshop manual, ch. 35A"
+  },
+  "pajero-2012-37": {
+   "ru": "Руководство Pajero IV 2012, гл. 37",
+   "en": "Pajero IV 2012 workshop manual, ch. 37"
+  },
+  "pajero-2012-54a": {
+   "ru": "Руководство Pajero IV 2012, гл. 54A",
+   "en": "Pajero IV 2012 workshop manual, ch. 54A"
+  },
+  "pajero-2012-55": {
+   "ru": "Руководство Pajero IV 2012, гл. 55",
+   "en": "Pajero IV 2012 workshop manual, ch. 55"
+  },
+  "mmc-parts": {
+   "ru": "Каталог запчастей Mitsubishi, V98W",
+   "en": "Mitsubishi parts catalogue, V98W"
+  }
+ }
+}

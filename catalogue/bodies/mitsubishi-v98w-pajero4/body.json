@@ -1,0 +1,74 @@
+{
+ "id": "mitsubishi-v98w-pajero4",
+ "status": "accepted",
+ "make": "Mitsubishi",
+ "code": "V98W",
+ "version": {
+  "ru": "Pajero IV, 2012, длинный, пять дверей",
+  "en": "Pajero IV, 2012, long, five doors",
+  "bodyCode": "V98W",
+  "year": 2012
+ },
+ "name": {
+  "ru": "Pajero IV, длинный кузов",
+  "en": "Pajero IV, long body"
+ },
+ "base": {
+  "entry": "mitsubishi-v97w-pajero4",
+  "without": [
+   "front-bumper-face",
+   "front-bumper-grille",
+   "front-bumper-cover",
+   "headlamp-washer-bumper-hose",
+   "back-door-lower-trim",
+   "room-mirror"
+  ]
+ },
+ "specs": {
+  "type": "SUV, 5 doors, left-hand drive, back door hinged on the right",
+  "seats": 7,
+  "lengthMm": 4900,
+  "widthMm": 1875,
+  "heightMm": 1870,
+  "heightWithRoofRailsMm": 1900,
+  "wheelbaseMm": 2780,
+  "trackMm": {
+   "front": 1570,
+   "rear": 1570
+  },
+  "overhangMm": {
+   "front": 765,
+   "rear": 1355
+  },
+  "groundClearanceMm": 225,
+  "approachDeg": 36.6,
+  "departureDeg": 25,
+  "turningRadiusM": 5.7,
+  "kerbWeightKg": 2255,
+  "kerbWeightFullOptionsKg": 2381,
+  "grossWeightKg": 3030,
+  "source": "pajero-2012-00"
+ },
+ "sources": {
+  "pajero-2012-00": {
+   "ru": "Руководство Pajero IV 2012, гл. 00",
+   "en": "Pajero IV 2012 workshop manual, ch. 00"
+  },
+  "pajero-2012-13c": {
+   "ru": "Руководство Pajero IV 2012, гл. 13C",
+   "en": "Pajero IV 2012 workshop manual, ch. 13C"
+  },
+  "pajero-2012-51": {
+   "ru": "Руководство Pajero IV 2012, гл. 51",
+   "en": "Pajero IV 2012 workshop manual, ch. 51"
+  },
+  "pajero-2012-52a": {
+   "ru": "Руководство Pajero IV 2012, гл. 52A",
+   "en": "Pajero IV 2012 workshop manual, ch. 52A"
+  },
+  "mmc-parts": {
+   "ru": "Каталог запчастей Mitsubishi, V98W",
+   "en": "Mitsubishi parts catalogue, V98W"
+  }
+ }
+}

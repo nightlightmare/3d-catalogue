@@ -1,0 +1,398 @@
+{
+ "id": "mitsubishi-v5awf-pajero4",
+ "status": "accepted",
+ "make": "Mitsubishi",
+ "code": "V5AWF",
+ "version": {
+  "ru": "Pajero IV, 2012, 3.2 DI-D, с раздаткой Super Select II",
+  "en": "Pajero IV, 2012, 3.2 DI-D, with the Super Select II transfer",
+  "bodyCode": "V98W",
+  "year": 2012
+ },
+ "name": {
+  "ru": "АКПП V5AWF",
+  "en": "V5AWF automatic"
+ },
+ "specs": {
+  "layout": "5-speed automatic, 3 planetary sets, with a two-speed transfer",
+  "variant": "V5AWF-K-BBDA or V5AWF-K-BABA",
+  "converter": "3 elements, 1 stage, 2 phases, with lock-up",
+  "converterStallRatio": 1.85,
+  "ratios": {
+   "first": 3.52,
+   "second": 2.042,
+   "third": 1.4,
+   "fourth": 1.0,
+   "fifth": 0.716,
+   "reverse": 3.224
+  },
+  "transfer": "Super Select 4WD II, constant mesh",
+  "transferRatios": {
+   "high": 1.0,
+   "low": 1.9
+  },
+  "clutches": {
+   "multiDisc": 3,
+   "multiDiscBrakes": 4,
+   "oneWay": 3
+  },
+  "discs": {
+   "forwardClutch": 7,
+   "directClutch": 6,
+   "reverseClutch": 5,
+   "brakeB1": 4,
+   "brakeB2": 4,
+   "brakeB3": 4,
+   "brakeB4": 8
+  },
+  "plates": {
+   "forwardClutch": 6,
+   "directClutch": 6,
+   "reverseClutch": 4,
+   "brakeB1": 4,
+   "brakeB2": 3,
+   "brakeB3": 4,
+   "brakeB4": 7
+  },
+  "clearanceMm": {
+   "forwardClutch": [
+    0.8,
+    1.0
+   ],
+   "directClutch": [
+    0.6,
+    0.9
+   ],
+   "reverseClutch": [
+    0.5,
+    0.8
+   ],
+   "brakeB1": [
+    0.56,
+    0.86
+   ],
+   "brakeB4": [
+    0.8,
+    1.1
+   ]
+  },
+  "flangeMm": {
+   "forwardClutch": [
+    2.95,
+    4.05
+   ],
+   "directClutch": [
+    2.95,
+    3.85
+   ],
+   "reverseClutch": [
+    2.75,
+    3.85
+   ],
+   "brakeB1": [
+    1.95,
+    2.65
+   ],
+   "brakeB4": [
+    0,
+    1.45
+   ]
+  },
+  "returnSpringFreeMm": {
+   "forwardClutch": 26.74,
+   "directClutch": 19.51,
+   "reverseClutch": 21.04,
+   "brakeB1": 17.05,
+   "brakeB2": 22.66,
+   "brakeB3": 15.72,
+   "brakeB4": 23.74
+  },
+  "bushMm": {
+   "statorShaft": [
+    21.501,
+    21.527
+   ],
+   "inputShaft": [
+    20.0,
+    20.025
+   ],
+   "directClutchHub": [
+    26.037,
+    26.062
+   ],
+   "reverseClutchHub": [
+    35.812,
+    35.837
+   ],
+   "rearRingGearFlange": [
+    32.176,
+    32.201
+   ],
+   "frontCarrier": [
+    57.405,
+    57.43
+   ],
+   "rearCarrier": [
+    20.0,
+    20.025
+   ]
+  },
+  "oRingMm": {
+   "oilPump": [
+    218.4,
+    3.5
+   ],
+   "forwardPistonOuter": [
+    108.06,
+    3.1
+   ],
+   "forwardPistonInner": [
+    39.5,
+    2.62
+   ],
+   "forwardBalancer": [
+    107.4,
+    2.62
+   ],
+   "directPistonOuter": [
+    126.7,
+    3.1
+   ],
+   "directPistonInner": [
+    74.7,
+    2.62
+   ],
+   "reversePistonLarge": [
+    142.3,
+    3.1
+   ],
+   "reversePistonSmall": [
+    139.5,
+    3.1
+   ],
+   "reverseDrum": [
+    100.8,
+    3.1
+   ],
+   "brakeB1Outer": [
+    142.8,
+    2.62
+   ],
+   "brakeB1Inner": [
+    127.0,
+    2.62
+   ],
+   "brakeB2Outer": [
+    136.5,
+    2.62
+   ],
+   "brakeB2Inner": [
+    117.3,
+    2.62
+   ],
+   "brakeB3Outer": [
+    148.9,
+    2.62
+   ],
+   "brakeB3Inner": [
+    136.5,
+    2.62
+   ],
+   "brakeB4Piston": [
+    131.6,
+    2.62
+   ],
+   "brakeB4SleeveOuter": [
+    128.0,
+    2.62
+   ],
+   "brakeB4SleeveInner": [
+    79.1,
+    2.62
+   ],
+   "brakeB4InnerPistonOuter": [
+    116.4,
+    2.62
+   ],
+   "brakeB4InnerPistonInner": [
+    67.35,
+    2.62
+   ],
+   "accumulatorDirect": [
+    [
+     20.0,
+     2.62
+    ],
+    [
+     28.73,
+     2.62
+    ]
+   ],
+   "accumulatorB3": [
+    [
+     23.55,
+     2.62
+    ],
+    [
+     34.29,
+     2.62
+    ]
+   ],
+   "accumulatorReverse": [
+    [
+     26.75,
+     2.62
+    ],
+    [
+     34.29,
+     2.62
+    ]
+   ],
+   "oilStrainer": [
+    31.0,
+    2.72
+   ],
+   "harness": [
+    21.8,
+    2.4
+   ]
+  },
+  "sealRingMm": {
+   "oilPump": {
+    "outer": 67.46,
+    "thickness": 2.32
+   },
+   "inputShaft": {
+    "inner": 28.97,
+    "thickness": 2.3
+   }
+  },
+  "springMm": {
+   "checkValve": {
+    "free": 38.55,
+    "outer": 4.861
+   },
+   "accumulatorDirect": {
+    "free": 62.0,
+    "outer": 15.9
+   },
+   "accumulatorDirectPiston": {
+    "free": 14.16,
+    "outer": 11.3
+   },
+   "accumulatorB3": {
+    "free": 70.5,
+    "outer": 19.7
+   },
+   "accumulatorB3Piston": {
+    "free": 24.77,
+    "outer": 16.3
+   },
+   "accumulatorReverseLarge": {
+    "free": 73.35,
+    "outer": 19.9
+   },
+   "accumulatorReverseSmall": {
+    "free": 44.0,
+    "outer": 14.0
+   },
+   "accumulatorB1Large": {
+    "free": 48.76,
+    "outer": 16.6
+   },
+   "accumulatorB1Small": {
+    "free": 30.4,
+    "outer": 11.4
+   }
+  },
+  "converterSetbackMm": 28,
+  "transferEndPlayMm": {
+   "highLowHub": [
+    0,
+    0.08
+   ],
+   "differentialLockHub": [
+    0,
+    0.08
+   ],
+   "hub2wd4wd": [
+    0,
+    0.08
+   ],
+   "rearOutputShaft": [
+    0,
+    0.12
+   ],
+   "rearOutputShaftPreload": [
+    0.12,
+    0.24
+   ],
+   "countershaftGear": [
+    0,
+    0.15
+   ],
+   "countershaftBearing": [
+    0,
+    0.08
+   ],
+   "rearOutputBearing": [
+    0,
+    0.08
+   ],
+   "annulusGear": [
+    0,
+    0.08
+   ],
+   "inputGearBearing": [
+    0,
+    0.06
+   ]
+  },
+  "synchronizerRingClearanceLimitMm": 0.3,
+  "linePressureMPa": {
+   "idleD": [
+    0.36,
+    0.43
+   ],
+   "idleR": [
+    0.44,
+    0.64
+   ],
+   "stallD": [
+    1.28,
+    1.46
+   ],
+   "stallR": [
+    1.18,
+    1.4
+   ]
+  },
+  "stallSpeedRpm": [
+   1950,
+   2250
+  ],
+  "oil": "DiaQueen ATF-PA",
+  "oilLitres": 10.9,
+  "transferOil": "GL-4 75W-85W",
+  "transferOilLitres": 2.8,
+  "source": "pajero-2012-23d"
+ },
+ "sources": {
+  "pajero-2012-23c": {
+   "ru": "Руководство Pajero IV 2012, гл. 23C",
+   "en": "Pajero IV 2012 workshop manual, ch. 23C"
+  },
+  "pajero-2012-23d": {
+   "ru": "Руководство Pajero IV 2012, гл. 23D",
+   "en": "Pajero IV 2012 workshop manual, ch. 23D"
+  },
+  "pajero-2011-32": {
+   "ru": "Руководство Pajero IV 2011, гл. 32",
+   "en": "Pajero IV 2011 workshop manual, ch. 32"
+  },
+  "mmc-parts": {
+   "ru": "Каталог запчастей Mitsubishi, V98W",
+   "en": "Mitsubishi parts catalogue, V98W"
+  }
+ }
+}

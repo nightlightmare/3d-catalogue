@@ -1,0 +1,4175 @@
+[
+ {
+  "kind": "battery",
+  "layer": "electrics",
+  "unit": "battery",
+  "step": 7,
+  "name": {
+   "ru": "Аккумулятор",
+   "en": "Battery"
+  },
+  "purpose": {
+   "ru": "Запускает двигатель и питает машину, пока генератор не работает. Размер батареи для дизеля в руководстве не назван.",
+   "en": "Starts the engine and feeds the car while the alternator does not run. The manual does not name the size of the battery for the diesel."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "8201A141",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-54a",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "battery-negative-cable",
+  "layer": "electrics",
+  "unit": "battery",
+  "step": 1,
+  "name": {
+   "ru": "Минусовой провод аккумулятора",
+   "en": "Battery (-) terminal connection harness"
+  },
+  "purpose": {
+   "ru": "Соединяет минус аккумулятора с кузовом и двигателем. Его снимают первым. Где он прикручен к дизелю, в руководстве не показано: здесь это свободная резьба на впускном коллекторе.",
+   "en": "Joins the negative pole of the battery to the body and the engine. It comes off first. The manual does not show where it is screwed to the diesel: here it is a free thread of the inlet manifold."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "8524A092",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "5,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2012-54a",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайка клеммы",
+     "en": "Nut of the clamp"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-54a",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "engine-control-unit",
+  "layer": "electrics",
+  "unit": "relay-boxes",
+  "step": 11,
+  "name": {
+   "ru": "Блок управления двигателем",
+   "en": "Engine-ECU"
+  },
+  "purpose": {
+   "ru": "Управляет впрыском, наддувом, рециркуляцией газов и свечами накала. У автоматической коробки блок свой. Стоит справа под панелью, у ног пассажира.",
+   "en": "Controls injection, boost, exhaust gas recirculation and glow plugs. The automatic gearbox has a unit of its own. Sits on the right under the dashboard, at the feet of the passenger."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1860B366",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2012-07"
+   },
+   {
+    "value": "1860C118",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2012-08..2015-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "5,5 ± 1,5",
+    "unit": "N·m",
+    "source": "pajero-2012-13b",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки",
+     "en": "Nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-control-unit-bracket",
+  "layer": "electrics",
+  "unit": "relay-boxes",
+  "step": 12,
+  "name": {
+   "ru": "Кронштейн блока управления двигателем",
+   "en": "ECU bracket"
+  },
+  "purpose": {
+   "ru": "Держит блок управления на кузове за боковой обшивкой.",
+   "en": "Holds the control unit on the body behind the side trim."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "1862A773",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "4,5 ± 1,5",
+    "unit": "N·m",
+    "source": "pajero-2012-13b",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты",
+     "en": "Bolts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13b",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "at-control-unit",
+  "layer": "electrics",
+  "unit": "relay-boxes",
+  "step": 13,
+  "name": {
+   "ru": "Блок управления коробкой",
+   "en": "A/T-ECU"
+  },
+  "purpose": {
+   "ru": "Управляет переключением автоматической коробки. Стоит за серединой панели, снимается через проём перчаточного ящика.",
+   "en": "Controls the shifts of the automatic gearbox. Sits behind the middle of the dashboard and comes out through the opening of the glove box."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "8631A870",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2012-23c",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки к защите",
+     "en": "Nuts to the protector"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-23c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "at-control-unit-protector",
+  "layer": "electrics",
+  "unit": "relay-boxes",
+  "step": 14,
+  "name": {
+   "ru": "Защита блока управления коробкой",
+   "en": "ECU protector"
+  },
+  "purpose": {
+   "ru": "Металлический лист с рёбрами: держит блок управления коробкой и закрывает его.",
+   "en": "Ribbed metal sheet that carries the control unit of the gearbox and covers it."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-23c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "glow-plug-relay",
+  "layer": "electrics",
+  "unit": "relay-boxes",
+  "step": 15,
+  "name": {
+   "ru": "Реле свечей накала",
+   "en": "Glow plug relay"
+  },
+  "purpose": {
+   "ru": "Подаёт ток на свечи накала по команде блока управления двигателем. Стоит в моторном отсеке слева.",
+   "en": "Feeds the glow plugs when the engine unit asks for it. Sits on the left in the engine bay."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD342751",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-16",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "suction-hose",
+  "layer": "climate",
+  "unit": "refrigerant",
+  "step": 7,
+  "name": {
+   "ru": "Всасывающий шланг",
+   "en": "Flexible suction hose"
+  },
+  "purpose": {
+   "ru": "Ведёт пары хладагента от испарителя к компрессору. Для машин с задним кондиционером у него есть отвод; на нём же клапан низкого давления для заправки.",
+   "en": "Leads the refrigerant vapour from the evaporator to the compressor. With the rear air conditioner it has a branch; the low pressure service valve is on it too."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "7815A129",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2010-09"
+   },
+   {
+    "value": "7815A130",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-06"
+   }
+  ],
+  "torque": [
+   {
+    "value": "8,5 ± 1,5",
+    "unit": "N·m",
+    "source": "pajero-2012-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к компрессору",
+     "en": "Bolt to the compressor"
+    }
+   },
+   {
+    "value": "4,9 ± 0,9",
+    "unit": "N·m",
+    "source": "pajero-2012-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к трубкам отопителя",
+     "en": "Bolt to the pipes of the heater unit"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "front-liquid-pipe-a",
+  "layer": "climate",
+  "unit": "refrigerant",
+  "step": 8,
+  "name": {
+   "ru": "Жидкостная трубка A",
+   "en": "Liquid pipe A"
+  },
+  "purpose": {
+   "ru": "Ведёт жидкий хладагент от конденсатора к переднему испарителю. На ней датчик давления и клапан высокого давления для заправки.",
+   "en": "Leads liquid refrigerant from the condenser to the front evaporator. The pressure sensor and the high pressure service valve are on it."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "7815A117",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "condenser side",
+    "listed": true,
+    "dates": "2010-09..2010-09"
+   },
+   {
+    "value": "7815A125",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "evaporator side",
+    "listed": true,
+    "dates": "2010-09..2010-09"
+   },
+   {
+    "value": "7815A124",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "evaporator side",
+    "listed": true,
+    "dates": "2010-09..2011-06"
+   }
+  ],
+  "torque": [
+   {
+    "value": "8,5 ± 1,5",
+    "unit": "N·m",
+    "source": "pajero-2012-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Длинный болт к конденсатору",
+     "en": "Long bolt to the condenser"
+    }
+   },
+   {
+    "value": "4,9 ± 0,9",
+    "unit": "N·m",
+    "source": "pajero-2012-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к трубкам отопителя",
+     "en": "Bolt to the pipes of the heater unit"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "discharge-hose",
+  "layer": "climate",
+  "unit": "refrigerant",
+  "step": 9,
+  "name": {
+   "ru": "Нагнетательный шланг",
+   "en": "Flexible discharge hose"
+  },
+  "purpose": {
+   "ru": "Ведёт горячий сжатый хладагент от компрессора к конденсатору.",
+   "en": "Leads the hot compressed refrigerant from the compressor to the condenser."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "7815A122",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2010-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "5,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2012-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к компрессору",
+     "en": "Bolt to the compressor"
+    }
+   },
+   {
+    "value": "4,9 ± 0,9",
+    "unit": "N·m",
+    "source": "pajero-2012-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайка к конденсатору",
+     "en": "Nut to the condenser"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "refrigerant-pressure-sensor",
+  "layer": "climate",
+  "unit": "refrigerant",
+  "step": 10,
+  "name": {
+   "ru": "Датчик давления хладагента",
+   "en": "A/C pressure sensor"
+  },
+  "purpose": {
+   "ru": "Измеряет давление в контуре: при опасном давлении компрессор выключается.",
+   "en": "Measures the pressure in the circuit: at a dangerous pressure the compressor is switched off."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "7815A137",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2010-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "refrigerant-line-o-ring",
+  "layer": "climate",
+  "unit": "refrigerant",
+  "step": 11,
+  "name": {
+   "ru": "Уплотнительное кольцо трубок хладагента",
+   "en": "O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет соединения трубок, шлангов и датчика. Ставится один раз. Размеров несколько.",
+   "en": "Seals the joints of the pipes, hoses and the sensor. Used once. There are several sizes."
+  },
+  "qty": 15,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR117053",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2010-09"
+   },
+   {
+    "value": "MR117054",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2010-09"
+   },
+   {
+    "value": "MR117055",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2010-09"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "condenser-dryer-cap",
+  "layer": "climate",
+  "unit": "refrigerant",
+  "step": 13,
+  "name": {
+   "ru": "Пробка осушителя",
+   "en": "Cap"
+  },
+  "purpose": {
+   "ru": "Закрывает снизу гнездо осушителя в боковом бачке конденсатора.",
+   "en": "Closes the seat of the dryer in the side tank of the condenser from below."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "7812A125",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set",
+    "listed": true,
+    "dates": "2006-09..2007-09"
+   }
+  ],
+  "torque": [
+   {
+    "value": "2,9 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2012-55",
+    "status": "confirmed",
+    "for": {
+     "ru": "Пробка",
+     "en": "Cap"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "condenser",
+  "layer": "climate",
+  "unit": "refrigerant",
+  "step": 16,
+  "name": {
+   "ru": "Конденсатор кондиционера",
+   "en": "Condenser"
+  },
+  "purpose": {
+   "ru": "Радиатор кондиционера: горячий хладагент отдаёт в нём тепло и становится жидким.",
+   "en": "Radiator of the air conditioner: the hot refrigerant gives off its heat here and turns liquid."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "7812A223",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-11..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "heater-hose-strap",
+  "layer": "climate",
+  "unit": "heater-unit",
+  "step": 20,
+  "name": {
+   "ru": "Хомут шлангов отопителя",
+   "en": "Heater hose strap"
+  },
+  "purpose": {
+   "ru": "Прижимает пару шлангов отопителя к моторному щиту.",
+   "en": "Holds the pair of heater hoses on the bulkhead."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "heater-hose",
+  "layer": "climate",
+  "unit": "heater-unit",
+  "step": 21,
+  "name": {
+   "ru": "Шланг отопителя",
+   "en": "Heater hose"
+  },
+  "purpose": {
+   "ru": "Горячая охлаждающая жидкость идёт от левого заднего угла головки блока к радиатору отопителя и обратно. На каждом пути два шланга: один у двигателя, другой у кузова; между ними короткая трубка.",
+   "en": "Hot coolant runs from the left rear corner of the cylinder head to the heater core and back. Each way has two hoses, one at the engine and one at the body, with a short pipe between them."
+  },
+  "qty": 4,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-11c",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "heater-duct-right",
+  "layer": "climate",
+  "unit": "heater-unit",
+  "step": 33,
+  "name": {
+   "ru": "Боковой патрубок отопителя, правый",
+   "en": "PTC heater duct RH"
+  },
+  "purpose": {
+   "ru": "Боковой выход корпуса отопителя справа. На дизеле сюда по заказу ставили электронагреватель; здесь он показан без него.",
+   "en": "Side outlet of the heater case on the right. The diesel could have an electric heater in it as an option; it is shown without."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "heater-duct-left",
+  "layer": "climate",
+  "unit": "heater-unit",
+  "step": 45,
+  "name": {
+   "ru": "Боковой патрубок отопителя, левый",
+   "en": "PTC heater duct LH"
+  },
+  "purpose": {
+   "ru": "Боковой выход корпуса отопителя слева. На дизеле сюда по заказу ставили электронагреватель; здесь он показан без него.",
+   "en": "Side outlet of the heater case on the left. The diesel could have an electric heater in it as an option; it is shown without."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-evaporator-pipe",
+  "layer": "climate",
+  "unit": "rear-climate",
+  "step": 60,
+  "name": {
+   "ru": "Трубки заднего испарителя",
+   "en": "A/C pipe"
+  },
+  "purpose": {
+   "ru": "Соединяют подпольные трубки с задним расширительным клапаном.",
+   "en": "Join the pipes under the floor to the rear expansion valve."
+  },
+  "qty": 1,
+  "direction": "in",
+  "partNumber": [
+   {
+    "value": "7801A731",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2011-02..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-cooler-packing",
+  "layer": "climate",
+  "unit": "rear-climate",
+  "step": 61,
+  "name": {
+   "ru": "Прокладка трубок заднего кондиционера",
+   "en": "Packing"
+  },
+  "purpose": {
+   "ru": "Уплотняет фланец трубок на крышке корпуса.",
+   "en": "Seals the flange of the pipes on the cover of the case."
+  },
+  "qty": 1,
+  "direction": "in",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-cooler-cover",
+  "layer": "climate",
+  "unit": "rear-climate",
+  "step": 62,
+  "name": {
+   "ru": "Крышка заднего кондиционера",
+   "en": "Cover"
+  },
+  "purpose": {
+   "ru": "Закрывает трубки и клапан сбоку на корпусе.",
+   "en": "Covers the pipes and the valve at the side of the case."
+  },
+  "qty": 1,
+  "direction": "in",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-evaporator-o-ring",
+  "layer": "climate",
+  "unit": "rear-climate",
+  "step": 64,
+  "name": {
+   "ru": "Кольцо трубок заднего испарителя",
+   "en": "O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет трубки с обеих сторон клапана. Ставится один раз.",
+   "en": "Seals the pipes on both sides of the valve. Used once."
+  },
+  "qty": 4,
+  "direction": "in",
+  "partNumber": [
+   {
+    "value": "MR117055",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   },
+   {
+    "value": "MR117053",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-01"
+   },
+   {
+    "value": "MR117054",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-01"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-55",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-intake-duct-a",
+  "layer": "air-intake",
+  "unit": "air-cleaner",
+  "step": 1,
+  "name": {
+   "ru": "Воздухозаборник, передняя часть",
+   "en": "Air intake duct A"
+  },
+  "purpose": {
+   "ru": "Берёт холодный воздух у передка машины.",
+   "en": "Takes cold air at the front of the car."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "MR404731",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "5,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "pre-air-cleaner",
+  "layer": "air-intake",
+  "unit": "air-cleaner",
+  "step": 2,
+  "name": {
+   "ru": "Предварительный очиститель воздуха",
+   "en": "Pre-air cleaner"
+  },
+  "purpose": {
+   "ru": "Лопатки на входе закручивают воздух: пыль и вода отбрасываются к стенкам и не доходят до фильтра.",
+   "en": "Vanes at its inlet make the air spin: dust and water are thrown to the wall and do not reach the filter."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1500A292",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "air-intake-hose",
+  "layer": "air-intake",
+  "unit": "air-cleaner",
+  "step": 3,
+  "name": {
+   "ru": "Впускной рукав",
+   "en": "Air intake hose"
+  },
+  "purpose": {
+   "ru": "Рукав от крышки фильтра вниз к турбокомпрессору. К нему подходит шланг вентиляции картера.",
+   "en": "Hose from the cover of the filter down to the turbocharger. The breather hose of the engine joins it."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1505A195",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "3,9 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Хомуты",
+     "en": "Clamps"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-flow-sensor",
+  "layer": "air-intake",
+  "unit": "air-cleaner",
+  "step": 5,
+  "name": {
+   "ru": "Датчик расхода воздуха",
+   "en": "Air flow sensor"
+  },
+  "purpose": {
+   "ru": "Измеряет, сколько воздуха идёт в двигатель, и его температуру. Вставлен прямо в крышку фильтра.",
+   "en": "Measures how much air goes to the engine and its temperature. Sits in the cover of the filter itself."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1525A016",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "1,8 ± 0,6",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-cleaner-cover",
+  "layer": "air-intake",
+  "unit": "air-cleaner",
+  "step": 8,
+  "name": {
+   "ru": "Крышка воздушного фильтра",
+   "en": "Air cleaner cover"
+  },
+  "purpose": {
+   "ru": "Закрывает фильтр сверху, держится на защёлках. В её патрубке стоит датчик расхода воздуха.",
+   "en": "Closes the filter from above, held by clips. The air flow sensor stands in its outlet."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1500A146",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "intercooler-hose-clamp",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 12,
+  "name": {
+   "ru": "Хомут наддувочного рукава",
+   "en": "Hose clamp"
+  },
+  "purpose": {
+   "ru": "Держит конец рукава. Затягивают вручную, по меткам.",
+   "en": "Holds the end of a hose. It is tightened by hand, at its mark."
+  },
+  "qty": 6,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD142862",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "MD132568",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "MD159931",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "6,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Хомуты",
+     "en": "Clamps"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "intercooler-hose-a1",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 13,
+  "name": {
+   "ru": "Наддувочный рукав A1",
+   "en": "Intercooler air hose A1"
+  },
+  "purpose": {
+   "ru": "Ведёт горячий сжатый воздух от турбокомпрессора к трубке.",
+   "en": "Leads the hot compressed air from the turbocharger to the pipe."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1505A360",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-10"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "intercooler-hose-b",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 14,
+  "name": {
+   "ru": "Наддувочный рукав B",
+   "en": "Intercooler air hose B"
+  },
+  "purpose": {
+   "ru": "Ведёт охлаждённый воздух от интеркулера к дроссельному узлу.",
+   "en": "Leads the cooled air from the intercooler to the throttle body."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "1505A200",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "intercooler-hose-a2",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 15,
+  "name": {
+   "ru": "Наддувочный рукав A2",
+   "en": "Intercooler air hose A2"
+  },
+  "purpose": {
+   "ru": "Ведёт сжатый воздух от трубки вниз к интеркулеру.",
+   "en": "Leads the compressed air from the pipe down to the intercooler."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "1505A362",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "intercooler-collar",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 17,
+  "name": {
+   "ru": "Втулка крепления интеркулера",
+   "en": "Collar"
+  },
+  "purpose": {
+   "ru": "Металлическая втулка на болте: не даёт пережать резину.",
+   "en": "Metal sleeve on the bolt that keeps the rubber from being crushed."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MR431815",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "intercooler-bushing",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 18,
+  "name": {
+   "ru": "Резиновая втулка интеркулера",
+   "en": "Bushing"
+  },
+  "purpose": {
+   "ru": "Держит нижние ушки интеркулера и гасит дрожь.",
+   "en": "Carries the lower ears of the intercooler and damps the shaking."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MB657075",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "intercooler",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 16,
+  "name": {
+   "ru": "Интеркулер",
+   "en": "Intercooler assembly"
+  },
+  "purpose": {
+   "ru": "Охлаждает сжатый турбокомпрессором воздух: холодного воздуха в цилиндры входит больше. Стоит низко за нижней балкой рамки радиатора, вынимается вниз.",
+   "en": "Cools the air compressed by the turbocharger, so that more of it fits into the cylinders. Stands low behind the lower beam of the radiator support and comes out downwards."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1530A052",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "9,5 ± 3,5",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты",
+     "en": "Bolts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "intercooler-insulator",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 19,
+  "name": {
+   "ru": "Верхняя опора интеркулера",
+   "en": "Insulator"
+  },
+  "purpose": {
+   "ru": "Резина на верхних штырях интеркулера.",
+   "en": "Rubber on the upper pins of the intercooler."
+  },
+  "qty": 2,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR404750",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "intercooler-deflector",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 20,
+  "name": {
+   "ru": "Щиток интеркулера",
+   "en": "Deflector plate"
+  },
+  "purpose": {
+   "ru": "Направляет встречный воздух из-под нижней балки в интеркулер и держит его верхние штыри.",
+   "en": "Leads the oncoming air from under the lower beam into the intercooler and holds its upper pins."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR404760",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "12 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты",
+     "en": "Bolts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "intercooler-pipe",
+  "layer": "air-intake",
+  "unit": "charge-air",
+  "step": 21,
+  "name": {
+   "ru": "Трубка между рукавами A1 и A2",
+   "en": "Intercooler air pipe"
+  },
+  "purpose": {
+   "ru": "Короткая металлическая трубка с кронштейном, соединяет два рукава.",
+   "en": "Short metal pipe with a bracket that joins the two hoses."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1505A361",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,0 ± 3,0",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт кронштейна",
+     "en": "Bolt of the bracket"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "radiator-shroud-cover-upper",
+  "layer": "cooling",
+  "unit": "radiator",
+  "step": 4,
+  "name": {
+   "ru": "Верхняя дуга кожуха вентилятора",
+   "en": "Radiator shroud cover (upper)"
+  },
+  "purpose": {
+   "ru": "Съёмная часть кольца вокруг вентилятора: её снимают, чтобы достать вентилятор.",
+   "en": "Loose part of the ring round the fan: it comes off to take the fan out."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR431290",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-14",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "radiator-shroud-cover-lower",
+  "layer": "cooling",
+  "unit": "radiator",
+  "step": 5,
+  "name": {
+   "ru": "Нижняя дуга кожуха вентилятора",
+   "en": "Radiator shroud cover (lower)"
+  },
+  "purpose": {
+   "ru": "Нижняя съёмная часть кольца вокруг вентилятора.",
+   "en": "Lower loose part of the ring round the fan."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR431290",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-14",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "radiator-upper-hose",
+  "layer": "cooling",
+  "unit": "cooling-hoses",
+  "step": 6,
+  "name": {
+   "ru": "Верхний шланг радиатора",
+   "en": "Radiator upper hose"
+  },
+  "purpose": {
+   "ru": "Горячая жидкость идёт по нему от двигателя в радиатор.",
+   "en": "The hot coolant goes through it from the engine to the radiator."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "MR404865",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-14",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "radiator-lower-hose",
+  "layer": "cooling",
+  "unit": "cooling-hoses",
+  "step": 7,
+  "name": {
+   "ru": "Нижний шланг радиатора",
+   "en": "Radiator lower hose"
+  },
+  "purpose": {
+   "ru": "Остывшая жидкость возвращается по нему к термостату.",
+   "en": "The cooled coolant returns through it to the thermostat."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "MR404872",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-14",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "reserve-tank-hose",
+  "layer": "cooling",
+  "unit": "cooling-hoses",
+  "step": 8,
+  "name": {
+   "ru": "Шланг расширительного бачка",
+   "en": "Radiator condenser tank hose"
+  },
+  "purpose": {
+   "ru": "Один шланг соединяет горловину радиатора с бачком, второй выводит лишнее наружу.",
+   "en": "One hose joins the neck of the radiator to the tank, the other leads the overflow out."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR404893",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "1375A212",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-14",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "radiator-shroud",
+  "layer": "cooling",
+  "unit": "radiator",
+  "step": 10,
+  "name": {
+   "ru": "Кожух вентилятора",
+   "en": "Radiator shroud"
+  },
+  "purpose": {
+   "ru": "Направляет весь поток вентилятора через радиатор.",
+   "en": "Makes the fan draw all its air through the radiator."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR497044",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "5,0 ± 1,0",
+    "unit": "N·m",
+    "source": "pajero-2012-14",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты",
+     "en": "Bolts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-14",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "radiator",
+  "layer": "cooling",
+  "unit": "radiator",
+  "step": 12,
+  "name": {
+   "ru": "Радиатор",
+   "en": "Radiator"
+  },
+  "purpose": {
+   "ru": "Отдаёт тепло охлаждающей жидкости воздуху, поток сверху вниз. В нижнем бачке охлаждается и масло автоматической коробки. Размер сот для дизеля в руководстве не назван.",
+   "en": "Gives the heat of the coolant to the air, the flow goes from top to bottom. The oil of the automatic gearbox is cooled in its lower tank too. The manual does not name the size of the core for the diesel."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1350A628",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2011-06..2012-07"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-14",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "exhaust-tail-pipe",
+  "layer": "exhaust",
+  "unit": "silencer",
+  "step": 1,
+  "name": {
+   "ru": "Задняя труба с глушителем",
+   "en": "Exhaust tail pipe"
+  },
+  "purpose": {
+   "ru": "Последняя часть выпуска: изогнутая труба, второй глушитель и выход.",
+   "en": "Last part of the exhaust: a bent pipe, the second silencer and the outlet."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR552578",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "41 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты фланца к основному глушителю",
+     "en": "Bolts of the flange to the main muffler"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-muffler",
+  "layer": "exhaust",
+  "unit": "silencer",
+  "step": 7,
+  "name": {
+   "ru": "Основной глушитель",
+   "en": "Exhaust main muffler"
+  },
+  "purpose": {
+   "ru": "Главный глушитель с входной и выходной трубой, под полом.",
+   "en": "Main silencer with its inlet and outlet pipe, under the floor."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR552576",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "49 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки фланца к приёмной трубе",
+     "en": "Nuts of the flange to the front pipe"
+    },
+    "note": {
+     "ru": "Гайки ставят один раз",
+     "en": "The nuts are used once"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-muffler-gasket",
+  "layer": "exhaust",
+  "unit": "silencer",
+  "step": 8,
+  "name": {
+   "ru": "Прокладка основного глушителя",
+   "en": "Exhaust pipe gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет фланец между приёмной трубой и глушителем. Ставится один раз.",
+   "en": "Seals the flange between front pipe and muffler. Used once."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR529714",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-muffler-hanger-pin",
+  "layer": "exhaust",
+  "unit": "silencer",
+  "step": 13,
+  "name": {
+   "ru": "Палец подвеса глушителя",
+   "en": "Pin of the muffler hanger"
+  },
+  "purpose": {
+   "ru": "Приварен к кузову, держит овальный подвес основного глушителя, спереди и сзади. Чертёж показывает оба подвеса без кронштейна; форма и место — оценка.",
+   "en": "Welded to the body, holds an oval hanger of the main muffler, front and rear. The drawing shows both hangers without a bracket; shape and place are an estimate."
+  },
+  "qty": 2,
+  "direction": "down",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "front-exhaust-pipe",
+  "layer": "exhaust",
+  "unit": "front-pipe",
+  "step": 13,
+  "name": {
+   "ru": "Приёмная труба",
+   "en": "Front exhaust pipe"
+  },
+  "purpose": {
+   "ru": "Ведёт газы под полом от катализатора к основному глушителю.",
+   "en": "Leads the gases under the floor from the catalytic converter to the main muffler."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1570A745",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "41 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Подпружиненные болты к катализатору",
+     "en": "Bolts with springs to the catalytic converter"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "catalyst-seal-ring",
+  "layer": "exhaust",
+  "unit": "front-pipe",
+  "step": 14,
+  "name": {
+   "ru": "Уплотнительное кольцо катализатора",
+   "en": "Seal ring"
+  },
+  "purpose": {
+   "ru": "Кольцо в шарнирном фланце: труба может немного качаться и не травит. Ставится один раз.",
+   "en": "Ring in the joint with springs: the pipe can move a little and stays tight. Used once."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR431022",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2008-08"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "catalytic-converter",
+  "layer": "exhaust",
+  "unit": "front-pipe",
+  "step": 15,
+  "name": {
+   "ru": "Передний катализатор",
+   "en": "Front catalytic converter"
+  },
+  "purpose": {
+   "ru": "Стоит сразу за турбокомпрессором, поэтому быстро прогревается. Дожигает вредные газы.",
+   "en": "Stands right behind the turbocharger, so it warms up quickly. Burns what is harmful in the gases."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1584A676",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2011-06..2012-07"
+   }
+  ],
+  "torque": [
+   {
+    "value": "41 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки к турбокомпрессору",
+     "en": "Nuts to the turbocharger"
+    },
+    "note": {
+     "ru": "Гайки ставят один раз",
+     "en": "The nuts are used once"
+    }
+   },
+   {
+    "value": "41 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к кронштейну",
+     "en": "Bolt to the bracket"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "front-catalyst-gasket",
+  "layer": "exhaust",
+  "unit": "front-pipe",
+  "step": 16,
+  "name": {
+   "ru": "Прокладка катализатора",
+   "en": "Exhaust pipe gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет фланец катализатора на турбокомпрессоре. Ставится один раз.",
+   "en": "Seals the flange of the converter on the turbocharger. Used once."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR529716",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-support-bracket",
+  "layer": "exhaust",
+  "unit": "front-pipe",
+  "step": 17,
+  "name": {
+   "ru": "Кронштейн трубы катализатора",
+   "en": "Exhaust support bracket"
+  },
+  "purpose": {
+   "ru": "Держит трубу за катализатором, чтобы её вес не висел на турбокомпрессоре.",
+   "en": "Holds the pipe behind the converter, so that its weight does not hang on the turbocharger."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1577A089",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2008-09..2009-02"
+   }
+  ],
+  "torque": [
+   {
+    "value": "48 ± 6",
+    "unit": "N·m",
+    "source": "pajero-2012-15",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт кронштейна",
+     "en": "Bolt of the bracket"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "dash-panel-heat-protector",
+  "layer": "exhaust",
+  "unit": "front-pipe",
+  "step": 19,
+  "name": {
+   "ru": "Теплозащита моторного щита",
+   "en": "Dash panel heat protector"
+  },
+  "purpose": {
+   "ru": "Экран между катализатором и моторным щитом.",
+   "en": "Shield between the catalytic converter and the bulkhead."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "5374A045",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "front-floor-heat-protector",
+  "layer": "exhaust",
+  "unit": "front-pipe",
+  "step": 20,
+  "name": {
+   "ru": "Теплозащита переднего пола",
+   "en": "Front floor heat protector"
+  },
+  "purpose": {
+   "ru": "Длинный экран в тоннеле над приёмной трубой.",
+   "en": "Long shield in the tunnel above the front pipe."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR484683",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-10"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-15",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-filter-feed-hose",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 4,
+  "name": {
+   "ru": "Подающий шланг от фильтра к насосу",
+   "en": "Fuel feed hose"
+  },
+  "purpose": {
+   "ru": "Ведёт топливо от фильтра к подкачивающему насосу двигателя. На части длины на нём защитный чехол. Путь от фильтра до насоса показан предположительно.",
+   "en": "Leads the fuel from the filter to the supply pump of the engine. Over a part of its length it wears a protective sleeve. Its way from the filter to the pump is assumed."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1741A824",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-return-line-hose",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 3,
+  "name": {
+   "ru": "Шланг возврата топлива от двигателя",
+   "en": "Fuel return line hose"
+  },
+  "purpose": {
+   "ru": "Ведёт лишнее топливо от трубки двигателя к обратной трубке, по которой оно уходит в бак. Без подогрева топлива идёт мимо фильтра; с подогревом возврат проходит через его головку. Концы показаны по каталогу деталей, путь между ними предположительный.",
+   "en": "Leads surplus fuel from the pipe of the engine to the return pipe, which takes it to the tank. Without a fuel line heater it passes by the filter; with a heater the return goes through its head. The ends follow the parts list, the way between them is assumed."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1741A825",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   },
+   {
+    "value": "1741A826",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "mmc-parts",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "fuel-filter-inlet-hose",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 5,
+  "name": {
+   "ru": "Шланг от трубки к фильтру",
+   "en": "Fuel hose to the filter"
+  },
+  "purpose": {
+   "ru": "Ведёт топливо от подающей трубки к фильтру, к патрубку у ручного насоса. Руководство называет его обратным шлангом, но каталог деталей рисует его на подающей трубке от бака. Без подогрева топлива шлангов у фильтра два, с подогревом их четыре.",
+   "en": "Leads the fuel from the main pipe to the filter, to the stub beside the hand pump. The manual calls it return hose, but the parts list draws it on the main pipe from the tank. Without a fuel line heater there are two hoses at the filter, with it four."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1741A823",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-filter-drain-plug",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 10,
+  "name": {
+   "ru": "Пробка слива воды",
+   "en": "Drain plug"
+  },
+  "purpose": {
+   "ru": "Через неё сливают воду, которая собралась в фильтре.",
+   "en": "Lets out the water that has gathered in the filter."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1770A056",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "1,0 ± 0,4",
+    "unit": "N·m",
+    "source": "pajero-2012-13c",
+    "status": "confirmed",
+    "for": {
+     "ru": "Пробка",
+     "en": "Plug"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-filter-drain-o-ring",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 11,
+  "name": {
+   "ru": "Кольцо пробки слива",
+   "en": "O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет пробку. Ставится один раз.",
+   "en": "Seals the plug. Used once."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-water-sensor",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 9,
+  "name": {
+   "ru": "Датчик воды в топливе",
+   "en": "Water level sensor"
+  },
+  "purpose": {
+   "ru": "Включает лампу на щитке, когда воды в фильтре много. При снятии ставят новый.",
+   "en": "Lights the lamp in the instruments when there is much water in the filter. A new one is fitted when it is removed."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1770A076",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "4,9 ± 0,4",
+    "unit": "N·m",
+    "source": "pajero-2012-13c",
+    "status": "confirmed",
+    "for": {
+     "ru": "Датчик",
+     "en": "Sensor"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-filter-cartridge",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 8,
+  "name": {
+   "ru": "Топливный фильтр",
+   "en": "Fuel filter cartridge"
+  },
+  "purpose": {
+   "ru": "Задерживает грязь и воду перед насосом высокого давления. Ставится один раз.",
+   "en": "Holds back dirt and water before the high pressure pump. Used once."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1770A208",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2011-06..2012-07"
+   }
+  ],
+  "torque": [
+   {
+    "value": "17 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-13c",
+    "status": "confirmed",
+    "for": {
+     "ru": "Фильтр: 3/4–1 оборот после касания прокладки",
+     "en": "Filter: 3/4 to 1 turn after the gasket touches"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-filter-head",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 7,
+  "name": {
+   "ru": "Головка фильтра с ручным насосом",
+   "en": "Fuel filter pump"
+  },
+  "purpose": {
+   "ru": "Держит фильтр. Ручным насосом сверху прокачивают топливо после замены фильтра и сливают воду.",
+   "en": "Carries the filter. With the hand pump on top one fills the system after the filter is changed and lets the water out."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1770A199",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2012-13c",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты к кронштейну",
+     "en": "Bolts to the bracket"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-filter-bracket",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 6,
+  "name": {
+   "ru": "Кронштейн топливного фильтра",
+   "en": "Fuel filter bracket"
+  },
+  "purpose": {
+   "ru": "Держит головку фильтра на кузове в моторном отсеке. Руководство не говорит, где именно: место у левой внутренней стенки крыла показано предположительно.",
+   "en": "Holds the head of the filter on the body in the engine bay. The manual does not say where: the place at the left inner wing is assumed."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1770A067",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2012-13c",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки к кузову",
+     "en": "Nuts to the body"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-main-hose-front",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 12,
+  "name": {
+   "ru": "Передний подающий шланг бака",
+   "en": "Fuel main hose"
+  },
+  "purpose": {
+   "ru": "Соединяет подающую трубку бака с трубкой под полом.",
+   "en": "Joins the main pipe of the tank to the pipe under the floor."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1741A816",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-return-hose-front",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 13,
+  "name": {
+   "ru": "Передний обратный шланг бака",
+   "en": "Fuel return hose"
+  },
+  "purpose": {
+   "ru": "Соединяет обратную трубку бака с трубкой под полом.",
+   "en": "Joins the return pipe of the tank to the pipe under the floor."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1741A817",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "front-tank-valve-hose",
+  "layer": "fuel",
+  "unit": "evaporation",
+  "step": 14,
+  "name": {
+   "ru": "Шланг переднего клапана бака",
+   "en": "Fuel tank vapour hose"
+  },
+  "purpose": {
+   "ru": "Соединяет передний клапан бака с трубкой паров.",
+   "en": "Joins the front valve of the tank to the vapour pipe."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR342890",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-12"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-tank-valve-hose",
+  "layer": "fuel",
+  "unit": "evaporation",
+  "step": 15,
+  "name": {
+   "ru": "Шланг заднего клапана бака",
+   "en": "Fuel tank hose"
+  },
+  "purpose": {
+   "ru": "Соединяет задний клапан бака с тройником.",
+   "en": "Joins the rear valve of the tank to the three-way connector."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MU602845",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-12"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "tank-valve",
+  "layer": "fuel",
+  "unit": "evaporation",
+  "step": 16,
+  "name": {
+   "ru": "Клапан бака",
+   "en": "Valve assembly"
+  },
+  "purpose": {
+   "ru": "Выпускает пары из верхней точки бака, но не пускает за ними топливо. Один спереди, один сзади.",
+   "en": "Lets vapour out at a high point of the tank but keeps the fuel in. One at the front, one at the rear."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MN120764",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-12"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-tank-vapour-hose",
+  "layer": "fuel",
+  "unit": "evaporation",
+  "step": 18,
+  "name": {
+   "ru": "Задний шланг паров бака",
+   "en": "Fuel tank vapour hose"
+  },
+  "purpose": {
+   "ru": "Короткий шланг от тройника у заднего клапана к трубке на баке.",
+   "en": "Short hose from the connector at the rear valve to the pipe on the tank."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MU602845",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-12"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "tank-hose-connector",
+  "layer": "fuel",
+  "unit": "evaporation",
+  "step": 19,
+  "name": {
+   "ru": "Тройник шлангов бака",
+   "en": "Fuel hose connector"
+  },
+  "purpose": {
+   "ru": "Сводит вместе шланги паров у заднего клапана бака.",
+   "en": "Brings the vapour hoses together at the rear valve of the tank."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR342335",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-12"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-tank-harness",
+  "layer": "fuel",
+  "unit": "fuel-pump",
+  "step": 20,
+  "name": {
+   "ru": "Жгут проводов бака",
+   "en": "Fuel tank harness"
+  },
+  "purpose": {
+   "ru": "Ведёт сигнал датчика уровня.",
+   "en": "Carries the signal of the gauge."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "tank-main-hose",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 21,
+  "name": {
+   "ru": "Подающий шланг на баке",
+   "en": "Fuel tank main hose"
+  },
+  "purpose": {
+   "ru": "Ведёт топливо от крышки заборника к трубке на баке.",
+   "en": "Leads the fuel from the lid of the suction pipe to the pipe on the tank."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1741A733",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "tank-return-hose",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 22,
+  "name": {
+   "ru": "Обратный шланг на баке",
+   "en": "Fuel tank return hose"
+  },
+  "purpose": {
+   "ru": "Возвращает лишнее топливо от трубки на баке к крышке заборника.",
+   "en": "Brings the fuel that was not used from the pipe on the tank back to the lid of the suction pipe."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MU601799",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-pump-retainer",
+  "layer": "fuel",
+  "unit": "fuel-pump",
+  "step": 23,
+  "name": {
+   "ru": "Прижимное кольцо заборника",
+   "en": "Retainer plate"
+  },
+  "purpose": {
+   "ru": "Прижимает заборник топлива к баку. Руководство называет и рисует его у дизеля, в каталоге деталей этой версии его нет.",
+   "en": "Presses the fuel suction pipe to the tank. The manual names and draws it for the diesel, the parts list of this version does not have it."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "fuel-suction-pipe",
+  "layer": "fuel",
+  "unit": "fuel-pump",
+  "step": 24,
+  "name": {
+   "ru": "Топливозаборник с сеткой",
+   "en": "Fuel filter pipe assembly"
+  },
+  "purpose": {
+   "ru": "Через него топливо уходит из бака и возвращается в него; внизу стоит фильтр. Электрического насоса на чертеже нет.",
+   "en": "Through it the fuel leaves the tank and comes back; there is a filter at its foot. The drawing shows no electric pump."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1741A651",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-pump-packing",
+  "layer": "fuel",
+  "unit": "fuel-pump",
+  "step": 25,
+  "name": {
+   "ru": "Прокладка топливозаборника",
+   "en": "Packing"
+  },
+  "purpose": {
+   "ru": "Уплотняет топливозаборник на баке. Ставится один раз.",
+   "en": "Seals the suction pipe on the tank. Used once."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MN106046",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-12"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "fuel-tank",
+  "layer": "fuel",
+  "unit": "fuel-tank",
+  "step": 35,
+  "name": {
+   "ru": "Топливный бак",
+   "en": "Fuel tank"
+  },
+  "purpose": {
+   "ru": "Длинный стальной бак под полом с правой стороны. Сверху по нему идут подающая и обратная трубки.",
+   "en": "Long steel tank under the floor on the right. The main and the return pipe run on top of it."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1700A927",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "24 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2012-13c",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки",
+     "en": "Nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "filler-neck",
+  "layer": "fuel",
+  "unit": "fuel-tank",
+  "step": 38,
+  "name": {
+   "ru": "Заливная горловина",
+   "en": "Fuel filler neck"
+  },
+  "purpose": {
+   "ru": "Труба от лючка вниз к баку, рядом с ней трубки для воздуха и паров.",
+   "en": "Pipe from the lid down to the tank, beside it the pipes for air and vapour."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1710A356",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "12 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-13c",
+    "status": "confirmed"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "filler-breather-pipe",
+  "layer": "fuel",
+  "unit": "fuel-tank",
+  "step": 42,
+  "name": {
+   "ru": "Трубка выхода воздуха",
+   "en": "Fuel filler neck pipe"
+  },
+  "purpose": {
+   "ru": "Жёсткая трубка между двумя шлангами выхода воздуха. На том же кронштейне рядом с ней лежит тонкая трубка для паров топлива.",
+   "en": "Rigid pipe between the two breather hoses. A thin pipe for the fuel vapour lies beside it on the same bracket."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR462123",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "12 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-13c",
+    "status": "confirmed"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "neck-tank-vapour-hose",
+  "layer": "fuel",
+  "unit": "fuel-tank",
+  "step": 44,
+  "name": {
+   "ru": "Шланг паров от бака к горловине",
+   "en": "Fuel tank vapour hose"
+  },
+  "purpose": {
+   "ru": "Ведёт пары от задней части бака к трубке у горловины.",
+   "en": "Leads the vapour from the rear of the tank to the pipe at the filler neck."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR462122",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2006-12"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "neck-vapour-hose-lower",
+  "layer": "fuel",
+  "unit": "fuel-tank",
+  "step": 45,
+  "name": {
+   "ru": "Нижний шланг паров горловины",
+   "en": "Fuel filler neck vapour hose"
+  },
+  "purpose": {
+   "ru": "Соединяет нижнюю трубку паров с трубкой на горловине.",
+   "en": "Joins the lower vapour pipe to the pipe on the filler neck."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MS605158",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "neck-vapour-hose-upper",
+  "layer": "fuel",
+  "unit": "fuel-tank",
+  "step": 46,
+  "name": {
+   "ru": "Верхний шланг паров горловины",
+   "en": "Fuel filler neck vapour hose"
+  },
+  "purpose": {
+   "ru": "Соединяет трубку на горловине с обратным клапаном.",
+   "en": "Joins the pipe on the filler neck to the check valve."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MS605158",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "neck-check-valve",
+  "layer": "fuel",
+  "unit": "fuel-tank",
+  "step": 47,
+  "name": {
+   "ru": "Обратный клапан горловины",
+   "en": "Fuel filler neck check valve"
+  },
+  "purpose": {
+   "ru": "Стоит наверху у заливной горловины, на конце трубки паров.",
+   "en": "Stands at the top of the filler neck, at the end of the vapour pipe."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "MR487889",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-line-pipe",
+  "layer": "fuel",
+  "unit": "fuel-lines",
+  "step": 48,
+  "name": {
+   "ru": "Топливная трубка под полом",
+   "en": "Fuel line pipe"
+  },
+  "purpose": {
+   "ru": "Две трубки: подающая от бака под полом и поперёк моторного отсека к фильтру, обратная от двигателя к баку. В руководстве их нет, каталог деталей показывает их ход и концы рядом друг с другом; точный путь и крепления предположительные.",
+   "en": "Two pipes: the main one from the tank under the floor and across the engine bay to the filter, the return one from the engine to the tank. The manual does not draw them, the parts list shows their course and their ends side by side; the exact way and the holders are assumed."
+  },
+  "qty": null,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "1741A821",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "main",
+    "listed": true
+   },
+   {
+    "value": "1741A822",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "return",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "mmc-parts",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "front-propeller-shaft",
+  "layer": "propeller-shafts",
+  "unit": "front-propeller-shaft",
+  "step": 6,
+  "name": {
+   "ru": "Передний карданный вал",
+   "en": "Front propeller shaft"
+  },
+  "purpose": {
+   "ru": "Передаёт вращение от раздатки к переднему редуктору. У раздатки шариковый шарнир со скользящей вилкой, у редуктора крестовина.",
+   "en": "Takes the drive from the transfer to the front differential. A ball joint with a sleeve yoke at the transfer, a universal joint at the differential."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "3401A296",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-25",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "rear-propeller-shaft",
+  "layer": "propeller-shafts",
+  "unit": "rear-propeller-shaft",
+  "step": 7,
+  "name": {
+   "ru": "Задний карданный вал",
+   "en": "Rear propeller shaft assembly"
+  },
+  "purpose": {
+   "ru": "Передаёт вращение от раздатки к заднему редуктору. Труба из углепластика складывается при ударе; по концам шариковые шарниры. Не разбирается.",
+   "en": "Takes the drive from the transfer to the rear differential. The carbon fibre tube collapses in a crash; there is a ball joint at each end. It is not taken apart."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "3401A466",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "60 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2012-25",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайки к фланцу редуктора",
+     "en": "Nuts to the companion flange"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-25",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "front-brake-caliper",
+  "layer": "brakes",
+  "unit": "front-brakes",
+  "step": 7,
+  "name": {
+   "ru": "Передний тормозной суппорт",
+   "en": "Caliper body"
+  },
+  "purpose": {
+   "ru": "Жёсткий суппорт с четырьмя поршнями, по два с каждой стороны диска.",
+   "en": "Fixed caliper with four pistons, two on each side of the disc."
+  },
+  "qty": 2,
+  "direction": "side",
+  "partNumber": [
+   {
+    "value": "4605B705",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "left; set",
+    "listed": true
+   },
+   {
+    "value": "4605B706",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "right; set",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "115 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2012-35a",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты к поворотному кулаку",
+     "en": "Bolts to the knuckle"
+    }
+   },
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2012-35a",
+    "status": "confirmed",
+    "for": {
+     "ru": "Штуцер прокачки",
+     "en": "Bleeder screw"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-35a",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-brake-caliper",
+  "layer": "brakes",
+  "unit": "rear-brakes",
+  "step": 13,
+  "name": {
+   "ru": "Задний тормозной суппорт",
+   "en": "Caliper body"
+  },
+  "purpose": {
+   "ru": "Плавающий суппорт с одним поршнем: он давит на внутреннюю колодку и подтягивает наружную.",
+   "en": "Floating caliper with one piston: it presses the inner pad and pulls the outer one."
+  },
+  "qty": 2,
+  "direction": "side",
+  "partNumber": [
+   {
+    "value": "4605A909",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "left; set",
+    "listed": true
+   },
+   {
+    "value": "4605A910",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "right; set",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 1",
+    "unit": "N·m",
+    "source": "pajero-2012-35a",
+    "status": "confirmed",
+    "for": {
+     "ru": "Штуцер прокачки",
+     "en": "Bleeder screw"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-35a",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-brake-support",
+  "layer": "brakes",
+  "unit": "rear-brakes",
+  "step": 22,
+  "name": {
+   "ru": "Скоба заднего суппорта",
+   "en": "Caliper support"
+  },
+  "purpose": {
+   "ru": "Привёрнута к кулаку; держит колодки и направляет суппорт.",
+   "en": "Is bolted to the knuckle; holds the pads and guides the caliper."
+  },
+  "qty": 2,
+  "direction": "side",
+  "partNumber": [
+   {
+    "value": "4605A451",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "left",
+    "listed": true
+   },
+   {
+    "value": "4605A452",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "right",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "115 ± 10",
+    "unit": "N·m",
+    "source": "pajero-2012-35a",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты к кулаку",
+     "en": "Bolts to the knuckle"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-35a",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "hbb-insulator",
+  "layer": "brakes",
+  "unit": "brake-control",
+  "step": 63,
+  "name": {
+   "ru": "Изолятор усилителя тормозов",
+   "en": "Insulator"
+  },
+  "purpose": {
+   "ru": "Толстая рамка вокруг проставки между усилителем и моторным щитом. Есть только у дизеля.",
+   "en": "Thick frame round the spacer between booster and bulkhead. Only the diesel has it."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MR407205",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-09..2008-08"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-35a",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ps-suction-hose",
+  "layer": "steering",
+  "unit": "steering-hydraulics",
+  "step": 18,
+  "name": {
+   "ru": "Всасывающий шланг насоса ГУР",
+   "en": "Suction hose"
+  },
+  "purpose": {
+   "ru": "Ведёт жидкость из бачка к насосу. Ставят меткой вверх.",
+   "en": "Leads the fluid from the reservoir to the pump. It is fitted with the mark up."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "4455A237",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-37",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ps-pressure-eye-bolt",
+  "layer": "steering",
+  "unit": "steering-hydraulics",
+  "step": 26,
+  "name": {
+   "ru": "Полый болт напорной трубки ГУР",
+   "en": "Eye bolt"
+  },
+  "purpose": {
+   "ru": "Крепит напорную трубку на насосе и пропускает через себя жидкость.",
+   "en": "Holds the pressure tube on the pump and lets the fluid through."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR130013",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "57 ± 7",
+    "unit": "N·m",
+    "source": "pajero-2012-37",
+    "status": "confirmed",
+    "for": {
+     "ru": "Полый болт",
+     "en": "Eye bolt"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-37",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ps-pressure-gasket",
+  "layer": "steering",
+  "unit": "steering-hydraulics",
+  "step": 27,
+  "name": {
+   "ru": "Шайба напорной трубки ГУР",
+   "en": "Gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет штуцер напорной трубки сверху и снизу. При снятии меняют.",
+   "en": "Seals the union of the pressure tube above and below. It is renewed when removed."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MF660066",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-37",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ps-pressure-hose",
+  "layer": "steering",
+  "unit": "steering-hydraulics",
+  "step": 28,
+  "name": {
+   "ru": "Напорный шланг ГУР",
+   "en": "Pressure hose assembly"
+  },
+  "purpose": {
+   "ru": "Ведёт жидкость под давлением от насоса к рулевому механизму.",
+   "en": "Leads the fluid under pressure from the pump to the steering gear."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "4455A231",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "15 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-37",
+    "status": "confirmed",
+    "for": {
+     "ru": "Накидная гайка у рулевого механизма",
+     "en": "Flare nut at the steering gear"
+    }
+   },
+   {
+    "value": "11 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-37",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты крепления",
+     "en": "Bolts of the clamps"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-37",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ps-line-bracket",
+  "layer": "steering",
+  "unit": "steering-hydraulics",
+  "step": 29,
+  "name": {
+   "ru": "Кронштейн напорного шланга ГУР",
+   "en": "Oil line bracket"
+  },
+  "purpose": {
+   "ru": "Держит изгиб напорной трубки у насоса.",
+   "en": "Holds the bend of the pressure tube near the pump."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "4455A240",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-37",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт",
+     "en": "Bolt"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-37",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "freewheel-check-valve",
+  "layer": "axles",
+  "unit": "front-differential",
+  "step": 36,
+  "name": {
+   "ru": "Обратный клапан вакуума",
+   "en": "Check valve"
+  },
+  "purpose": {
+   "ru": "Пропускает воздух только к двигателю и сохраняет разрежение в баллоне. Стрелка на нём смотрит в сторону источника вакуума.",
+   "en": "Lets air pass only towards the engine and keeps the vacuum in the tank. Its arrow points to the side of the vacuum."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MB188950",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-26",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "freewheel-source-hose",
+  "layer": "axles",
+  "unit": "front-differential",
+  "step": 35,
+  "name": {
+   "ru": "Вакуумный шланг клапанов к источнику",
+   "en": "Vacuum hose"
+  },
+  "purpose": {
+   "ru": "Ведёт от электромагнитных клапанов к обратному клапану и дальше к двигателю: разрежение создаёт вакуумный насос.",
+   "en": "Leads from the solenoid valves to the check valve and on to the engine: a vacuum pump makes the vacuum."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MS632192",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-26",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "freewheel-vacuum-hose-plain",
+  "layer": "axles",
+  "unit": "front-differential",
+  "step": 34,
+  "name": {
+   "ru": "Вакуумный шланг без полосы",
+   "en": "Vacuum hose"
+  },
+  "purpose": {
+   "ru": "Короткий отрезок от обратного клапана к вакуумной магистрали двигателя.",
+   "en": "Short piece from the check valve to the vacuum line of the engine."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MS632192",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-26",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "freewheel-upper-pipe",
+  "layer": "axles",
+  "unit": "front-differential",
+  "step": 39,
+  "name": {
+   "ru": "Верхний блок вакуумных трубок",
+   "en": "Vacuum pipe assembly"
+  },
+  "purpose": {
+   "ru": "Четыре трубки в одном блоке: линии муфты переднего моста и сапун редуктора.",
+   "en": "Four pipes in one set: the lines of the free wheel clutch and the breather of the differential."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MR430368",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-26",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты",
+     "en": "Bolts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-26",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "front-diff-drive-gear",
+  "layer": "axles",
+  "unit": "front-differential",
+  "step": 80,
+  "name": {
+   "ru": "Ведомая шестерня главной пары спереди",
+   "en": "Drive gear"
+  },
+  "purpose": {
+   "ru": "Показана пара обычной подвески: 47 зубьев, с ведущей шестернёй понижает обороты кардана в 3,917 раза. На машинах с заниженной подвеской 48 зубьев и 3,692.",
+   "en": "The pair of the standard suspension is shown: 47 teeth, with the drive pinion it brings the speed of the propeller shaft down 3.917 times. Cars with the low-down suspension have 48 teeth and 3.692."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "MR465010",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set",
+    "listed": true,
+    "dates": "2008-09..2009-02"
+   }
+  ],
+  "torque": [
+   {
+    "value": "84 ± 4",
+    "unit": "N·m",
+    "source": "pajero-2012-26",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты к корпусу дифференциала",
+     "en": "Bolts to the differential case"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2012-26",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "front-diff-drive-pinion",
+  "layer": "axles",
+  "unit": "front-differential",
+  "step": 94,
+  "name": {
+   "ru": "Ведущая шестерня главной пары спереди",
+   "en": "Drive pinion"
+  },
+  "purpose": {
+   "ru": "Получает вращение от фланца и ведёт ведомую шестерню. Показана пара обычной подвески: 12 зубьев; у заниженной 13.",
+   "en": "Is driven by the flange and turns the drive gear. The pair of the standard suspension is shown: 12 teeth; the low-down one has 13."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "MR465010",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set",
+    "listed": true,
+    "dates": "2008-09..2009-02"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2012-26",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "rear-diff-lock-hose",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 121,
+  "name": {
+   "ru": "Воздушный шланг блокировки A",
+   "en": "Air hose (A)"
+  },
+  "purpose": {
+   "ru": "Подаёт воздух от насоса к трубке на кронштейне.",
+   "en": "Brings the air from the pump to the pipe on the bracket."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "3590A026",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-27",
+   "status": "related"
+  }
+ },
+ {
+  "kind": "rear-diff-lock-hose-b",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 121,
+  "name": {
+   "ru": "Воздушный шланг блокировки B",
+   "en": "Air hose (B)"
+  },
+  "purpose": {
+   "ru": "Подаёт воздух от трубки на кронштейне к редуктору: давление сдвигает кулачковую муфту.",
+   "en": "Brings the air from the pipe on the bracket to the differential, where its pressure moves the drive cam."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "3590A027",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-27",
+   "status": "related"
+  }
+ },
+ {
+  "kind": "rear-diff-lock-harness",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 120,
+  "name": {
+   "ru": "Провод датчика блокировки",
+   "en": "Differential lock switch harness"
+  },
+  "purpose": {
+   "ru": "Соединяет датчик включения блокировки с проводкой машины.",
+   "en": "Joins the detection switch of the lock to the wiring of the car."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "8612A026",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-27",
+   "status": "related"
+  }
+ },
+ {
+  "kind": "rear-diff-lock-pipe-bracket",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 122,
+  "name": {
+   "ru": "Воздушная трубка блокировки с кронштейном",
+   "en": "Air pipe bracket assembly"
+  },
+  "purpose": {
+   "ru": "Стальная трубка между двумя шлангами, на своём кронштейне.",
+   "en": "Steel pipe between the two hoses, on a bracket of its own."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "3590A025",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-27",
+   "status": "related"
+  }
+ },
+ {
+  "kind": "rear-diff-lock-vapour-hose",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 119,
+  "name": {
+   "ru": "Шланг дыхания насоса блокировки",
+   "en": "Air breather hose"
+  },
+  "purpose": {
+   "ru": "Через него насос берёт и выпускает воздух там, где сухо.",
+   "en": "Lets the pump draw and release its air where it is dry."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "3590A018",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-27",
+   "status": "related"
+  }
+ },
+ {
+  "kind": "rear-diff-lock-pump",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 123,
+  "name": {
+   "ru": "Воздушный насос блокировки с кронштейном",
+   "en": "Rear differential lock air pump assembly"
+  },
+  "purpose": {
+   "ru": "Электрический насос с реле давления и клапаном сброса внутри. Держит от 24,5 до 34 кПа, в мороз до 39 кПа.",
+   "en": "Electric pump with a pressure switch and a release valve inside. Keeps 24.5 to 34 kPa, up to 39 kPa in frost."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "3590A021",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "11 ± 2",
+    "unit": "N·m",
+    "source": "pajero-2012-27",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты",
+     "en": "Bolts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-27",
+   "status": "related"
+  }
+ },
+ {
+  "kind": "rear-diff-lock-detection-switch",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 124,
+  "name": {
+   "ru": "Датчик включения блокировки",
+   "en": "Rear differential lock detection switch"
+  },
+  "purpose": {
+   "ru": "Замыкает цепь, когда шток вытянут, то есть когда блокировка включилась.",
+   "en": "Closes the circuit when its rod is pulled, that is when the lock has engaged."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "8612A025",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "37 ± 6",
+    "unit": "N·m",
+    "source": "pajero-2012-27",
+    "status": "confirmed",
+    "for": {
+     "ru": "Датчик",
+     "en": "Switch"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-27",
+   "status": "related"
+  }
+ },
+ {
+  "kind": "rear-diff-drive-gear",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 140,
+  "name": {
+   "ru": "Ведомая шестерня главной пары сзади",
+   "en": "Drive gear"
+  },
+  "purpose": {
+   "ru": "Показана пара обычной подвески: 47 зубьев, с ведущей шестернёй понижает обороты кардана в 3,917 раза. На машинах с заниженной подвеской 48 зубьев и 3,692.",
+   "en": "The pair of the standard suspension is shown: 47 teeth, with the drive pinion it brings the speed of the propeller shaft down 3.917 times. Cars with the low-down suspension have 48 teeth and 3.692."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "MR496346",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "152 ± 15",
+    "unit": "N·m",
+    "source": "pajero-2012-27",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты к корпусу дифференциала",
+     "en": "Bolts to the differential case"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2012-27",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "rear-diff-drive-pinion",
+  "layer": "axles",
+  "unit": "rear-differential",
+  "step": 161,
+  "name": {
+   "ru": "Ведущая шестерня главной пары сзади",
+   "en": "Drive pinion"
+  },
+  "purpose": {
+   "ru": "Получает вращение от фланца и ведёт ведомую шестерню. Показана пара обычной подвески: 12 зубьев; у заниженной 13.",
+   "en": "Is driven by the flange and turns the drive gear. The pair of the standard suspension is shown: 12 teeth; the low-down one has 13."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MR496346",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "set",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2012-27",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "front-height-sensor",
+  "layer": "front-suspension",
+  "unit": "front-arms",
+  "step": 1,
+  "name": {
+   "ru": "Передний датчик высоты кузова",
+   "en": "Front height sensor"
+  },
+  "purpose": {
+   "ru": "Измеряет наклон кузова для автоматической регулировки фар. Тяга датчика крепится к верхнему рычагу. Стоит только на машинах с автокорректором.",
+   "en": "Measures how the body sits for the automatic levelling of the headlamps. Its rod is fixed to the upper arm. Only cars with automatic levelling have it."
+  },
+  "qty": 1,
+  "direction": "side",
+  "partNumber": [
+   {
+    "value": "8651A064",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5 ± 1,5",
+    "unit": "N·m",
+    "source": "pajero-2012-26",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайка к верхнему рычагу",
+     "en": "Nut to the upper arm"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-26",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "front-coil-spring",
+  "layer": "front-suspension",
+  "unit": "front-springs",
+  "step": 25,
+  "name": {
+   "ru": "Передняя пружина",
+   "en": "Coil spring"
+  },
+  "purpose": {
+   "ru": "Держит вес передней части машины и позволяет колесу ходить вверх и вниз. Показана пружина обычной подвески: 315 мм без нагрузки. У заниженной 305 мм.",
+   "en": "Carries the front of the car and lets the wheel move up and down. The spring of the standard suspension is shown: 315 mm without load. The low-down one has 305 mm."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "4040A068",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2007-10..2009-02"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "pajero-2012-33",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "rear-height-sensor",
+  "layer": "rear-suspension",
+  "unit": "rear-arms",
+  "step": 1,
+  "name": {
+   "ru": "Задний датчик высоты кузова",
+   "en": "Rear height sensor"
+  },
+  "purpose": {
+   "ru": "Измеряет, насколько просела задняя часть кузова, для автоматической регулировки фар. Стоит только на машинах с автокорректором.",
+   "en": "Measures how far the rear of the body has settled, for the automatic levelling of the headlamps. Only cars with automatic levelling have it."
+  },
+  "qty": 1,
+  "direction": "side",
+  "partNumber": [
+   {
+    "value": "8651A065",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2010-09..2011-05"
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5 ± 1,5",
+    "unit": "N·m",
+    "source": "pajero-2012-34",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт и гайка тяги",
+     "en": "Bolt and nut of the rod"
+    }
+   },
+   {
+    "value": "23 ± 6",
+    "unit": "N·m",
+    "source": "pajero-2012-34",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты к кузову",
+     "en": "Bolts to the body"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-34",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rear-toe-arm-nut",
+  "layer": "rear-suspension",
+  "unit": "rear-arms",
+  "step": 22,
+  "name": {
+   "ru": "Гайка шарнира рычага схождения",
+   "en": "Self-locking nut (toe control arm ball joint connection)"
+  },
+  "purpose": {
+   "ru": "Крепит шаровой палец рычага схождения к кулаку. При сборке ставят новую.",
+   "en": "Holds the ball stud of the toe control arm in the knuckle. A new one is fitted every time."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "MU000282",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "78 ± 12",
+    "unit": "N·m",
+    "source": "pajero-2012-34",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайка",
+     "en": "Nut"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-34",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-mount-nut",
+  "layer": "frame",
+  "unit": "engine-mounts",
+  "step": 1,
+  "name": {
+   "ru": "Гайка опоры двигателя",
+   "en": "Engine mounting nut"
+  },
+  "purpose": {
+   "ru": "Притягивает лапу двигателя к шпильке опоры. Шайбы под ней у дизеля нет.",
+   "en": "Pulls the bracket of the engine to the stud of the mount. The diesel has no washer under it."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "MD189541",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "59 ± 9",
+    "unit": "N·m",
+    "source": "pajero-2011-32",
+    "status": "confirmed",
+    "note": {
+     "ru": "Окончательно затянуть, когда машина стоит ровно и держит вес двигателя",
+     "en": "Tighten fully with the car level and carrying the weight of the engine"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-32",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-mount",
+  "layer": "frame",
+  "unit": "engine-mounts",
+  "step": 6,
+  "name": {
+   "ru": "Опора двигателя",
+   "en": "Engine mounting"
+  },
+  "purpose": {
+   "ru": "Резиновая опора с жидкостью внутри: держит двигатель и гасит дрожь на холостом ходу. У дизеля она своя; чем её форма отличается от опоры бензиновой машины, в источниках не сказано.",
+   "en": "Rubber mount filled with liquid: it carries the engine and damps the shaking at idle. The diesel has its own; how its shape differs from the mount of the petrol car, the sources do not say."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "1093A105",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2011-32",
+   "status": "confirmed"
+  }
+ }
+]

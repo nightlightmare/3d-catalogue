@@ -1,4 +1,4 @@
-import { entries, modelUrl, type Entry } from '../catalogue.ts'
+import { entries, modelsOf, type Entry } from '../catalogue.ts'
 import { TYPE_WORDS, useText, type Word } from '../i18n.ts'
 import { form, REPO, type Form } from '../project.ts'
 import { entrySteps, FIRST, link, slug, WHOLE, type Branch, type Place } from '../route.ts'
@@ -107,7 +107,7 @@ export function VehiclePage({ place, path }: { place: Extract<Place, { at: 'vehi
           <a key={e.id} href={link(...entrySteps(e))} className={fitted.length === 1 && !year.scene ? 'chosen' : undefined}>
             <span>{t(TYPE_WORDS[e.type].title)}</span>
             <b>{e.name[lang]}</b>
-            <span>{modelUrl(e) ? e.version[lang] : t('notModelled')}</span>
+            <span>{modelsOf(e).length ? e.version[lang] : t('notModelled')}</span>
           </a>
         ))}
       </nav>

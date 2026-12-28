@@ -67,6 +67,9 @@ export function reach(min: Vec, max: Vec, d: Vec): [number, number] {
 export const backwards = (rider: Pick<Piece, 'direction'>, carrier: Pick<Piece, 'direction' | 'room'>): boolean =>
   carrier.room === true && dot(rider.direction, carrier.direction) < -0.9
 
+/** Do two copies leave along axes that have little in common? */
+const across = (a: Piece, b: Piece): boolean => a.direction.reduce((sum, c, i) => sum + Math.abs(c * b.direction[i]!), 0) < 0.5
+
 /** Do two boxes hide each other when looked at along the direction? */
 function inTheWay(a: Piece, b: Piece, d: Vec): boolean {
   for (const i of [0, 1, 2] as const) {
@@ -81,8 +84,8 @@ const row = (p: Piece): string => `${p.on ?? ''} ${p.direction.map((c) => c.toFi
 
 /**
  * Distance of every piece along its own direction in the full explosion. What comes off earlier ends up further out: each kind
- * clears by `gap` the part of the size `share` of everything under it that goes the same way. Copies of a kind move together, unless their
- * places in the disassembly differ. A row that would get longer than `limit` gets smaller gaps, but the order in it stays.
+ * clears by `gap` the part of the size `share` of everything under it that goes the same way, the riders of a carrier under it too. Copies of a
+ * kind move together, unless their places in the disassembly differ or they leave across each other. A row that would get longer than `limit` gets smaller gaps, but the order in it stays.
  * A carrier with `room` (a door: the parts inside come off towards the cabin) goes as much further out, so that its riders fit behind it;
  * they stand apart by the size of their carrier, not of the whole model.
  */
@@ -104,11 +107,17 @@ function spread(pieces: Piece[], gap: number, share: number, tight: Map<string, 
   const whole = size(pieces)
   const groups = new Map<string, Piece[]>()
   for (const p of [...pieces].sort((a, b) => b.order - a.order)) {
-    const key = `${p.kind} ${p.order}`
+    // Copies that leave across each other's way, one up and one aside, have nothing to keep them together. The two sides of an engine have.
+    let key = `${p.kind} ${p.order}`
+    for (let first = groups.get(key)?.[0]; first && across(p, first); first = groups.get(key)?.[0]) key += "'"
     groups.set(key, [...(groups.get(key) ?? []), p])
   }
   const out = new Map<string, number>()
   const placed: Piece[] = []
+  const along = (carrier: string, way: Vec): number | null => {
+    const c = named.get(carrier)
+    return c && out.has(carrier) && dot(c.direction, way) > 0.95 ? out.get(carrier)! : null
+  }
   for (const group of groups.values()) {
     let distance = 0
     const carrier = named.get(group[0]!.on ?? '')
@@ -117,11 +126,14 @@ function spread(pieces: Piece[], gap: number, share: number, tight: Map<string, 
       const k = tight.get(row(p)) ?? 1
       const [lo, hi] = reach(p.min, p.max, p.direction)
       for (const q of placed) {
-        if (q.on !== p.on || dot(p.direction, q.direction) < 0.95 || !inTheWay(p, q, p.direction)) continue
+        if (dot(p.direction, q.direction) < 0.95 || !inTheWay(p, q, p.direction)) continue
+        // What rides on a carrier that goes the same way stands as far out as both together.
+        const ride = q.on === p.on ? 0 : p.on || !q.on ? null : along(q.on, p.direction)
+        if (ride === null) continue
         const under = reach(q.min, q.max, p.direction)
         const overlap = Math.max(0, under[1] - lo) * share * k
         const behind = (under[0] + under[1] - lo - hi) / 2
-        distance = Math.max(distance, out.get(q.name)! + Math.max(overlap, behind) + apart * k)
+        distance = Math.max(distance, ride + out.get(q.name)! + Math.max(overlap, behind) + apart * k)
       }
       if (placed.length || p.on) distance = Math.max(distance, apart * k)
       // A part that sits inside its carrier comes out of it whole, or there would be nothing to see.

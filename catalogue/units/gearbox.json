@@ -154,10 +154,31 @@
   }
  },
  {
+  "id": "clutch-forward",
+  "name": {
+   "ru": "Муфта переднего хода",
+   "en": "Forward clutch"
+  }
+ },
+ {
   "id": "brake-second",
   "name": {
    "ru": "Второй тормоз",
    "en": "Second brake"
+  }
+ },
+ {
+  "id": "brake-b1",
+  "name": {
+   "ru": "Тормоз B1",
+   "en": "Brake B1"
+  }
+ },
+ {
+  "id": "brake-b2",
+  "name": {
+   "ru": "Тормоз B2",
+   "en": "Brake B2"
   }
  },
  {

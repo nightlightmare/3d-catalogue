@@ -119,7 +119,7 @@ export const TYPE_WORDS: Record<EntryType, Record<'title' | 'many' | 'other', Wo
 
 /** Terms that stand in the data in one language only. */
 const terms: [string, string][] = [
-  ['Болт, в три приёма', 'Bolt, in three steps'], ['Болт датчика', 'Sensor bolt'], ['Болты со стороны коробки', 'Bolts on the side of the gearbox'], ['Фильтр: 3/4 оборота после касания кольца', 'Filter: 3/4 turn after the ring touches'], ['Болт жгута', 'Harness bolt'], ['Болт опоры', 'Mounting bolt'], ['Накидная гайка', 'Flare nut'], ['Контргайка', 'Lock nut'],
+  ['Болт, в три приёма', 'Bolt, in three steps'], ['Болт кронштейна жгута', 'Harness bracket bolt'], ['Полый болт', 'Eye bolt'], ['Болт датчика', 'Sensor bolt'], ['Болты со стороны коробки', 'Bolts on the side of the gearbox'], ['Фильтр: 3/4 оборота после касания кольца', 'Filter: 3/4 turn after the ring touches'], ['Болт жгута', 'Harness bolt'], ['Болт опоры', 'Mounting bolt'], ['Накидная гайка', 'Flare nut'], ['Контргайка', 'Lock nut'],
   ['Болт', 'Bolt'], ['Гайка', 'Nut'], ['Датчик', 'Sensor'], ['Клапан', 'Valve'], ['Пробка', 'Plug'], ['Свеча', 'Spark plug'],
   ['последние два знака — код цвета', 'last two characters by colour'], ['узел в сборе', 'whole assembly'],
   ['с отверстиями под расширители и омыватели', 'with holes for flares and washers'], ['с отверстиями под датчики и расширители', 'with holes for sensors and flares'], ['с отверстиями под расширители', 'with holes for flares'], ['без отверстий', 'without holes'], ['с отверстием под буксирную петлю', 'with hole for the tow hook'],
@@ -127,11 +127,11 @@ const terms: [string, string][] = [
   ['без преднатяжителя', 'without pretensioner'], ['с преднатяжителем', 'with pretensioner'], ['без фиксатора', 'without lock'], ['с фиксатором', 'with lock'], ['без воздуховода', 'without air outlet'], ['с воздуховодом', 'with air outlet'],
   ['с зеркалом и лампой', 'with mirror and lamp'], ['с зеркалом', 'with mirror'], ['с экраном', 'with monitor'], ['с датчиком', 'with sensor'], ['с часами', 'with clock'], ['с накладкой', 'with garnish'], ['на клипсах', 'on clips'], ['на клею', 'glued'],
   ['серебристая эмблема', 'silver badge'], ['золотистая эмблема', 'gold badge'], ['галоген', 'halogen'], ['ксенон', 'xenon'], ['кожа', 'leather'], ['ткань', 'fabric'], ['гладкая крыша', 'plain roof'], ['рейлинги', 'roof rails'], ['люк', 'sunroof'],
-  ['цвет', 'colour'], ['чёрный', 'black'], ['светло-бежевый', 'light beige'], ['бежевый', 'beige'], ['белый', 'white'], ['серебристый', 'silver'], ['хром', 'chrome'], ['тёмно-серый', 'dark grey'], ['светло-серый', 'light grey'], ['серый', 'grey'], ['тёмно-синий', 'dark blue'], ['зелёный', 'green'],
+  ['цвет', 'colour'], ['чёрный', 'black'], ['светло-бежевый', 'light beige'], ['бежевый', 'beige'], ['белый', 'white'], ['серебристый', 'silver'], ['хром', 'chrome'], ['тёмно-серый', 'dark grey'], ['светло-серый', 'light grey'], ['серый', 'grey'], ['тёмно-синий', 'dark blue'], ['зелёный', 'green'], ['тонированное', 'tinted'], ['дюймов', 'inch'],
   ['передняя стойка', 'front pillar'], ['средняя стойка', 'centre pillar'], ['заднее крыло', 'rear wing'], ['порог', 'sill'], ['усилитель', 'reinforcement'], ['угол', 'corner'], ['под петлю', 'hinge'], ['наружная', 'outer'], ['внутренняя', 'inner'], ['верхняя', 'upper'], ['нижняя', 'lower'], ['передняя', 'front'], ['по центру', 'centre'], ['сбоку', 'side'],
   ['к переднему тормозу', 'front brake'], ['магистраль', 'main line'], ['от конденсатора', 'condenser side'], ['к испарителю', 'evaporator side'],
   ['диск', 'rim'], ['шина', 'tyre'], ['клипса', 'clip'], ['жёлтая', 'amber'], ['Вт', 'W'], ['В', 'V'],
-  ['в сборе с осью', 'assembly'], ['болт', 'bolt'], ['шайба', 'washer'], ['прокладка', 'gasket'], ['гайка', 'nut'], ['пробка', 'plug'], ['плунжер', 'plunger'], ['винт', 'screw'], ['пружина', 'spring'], ['комплект', 'set'],
+  ['в сборе с осью', 'assembly'], ['в сборе с поршнем', 'with the piston'], ['в сборе с шатуном', 'with the rod'], ['в сборе с головкой', 'with the head'], ['в сборе с блоком', 'with the block'], ['подбирается по толщине', 'chosen by thickness'], ['цилиндр', 'cylinder'], ['шарик', 'ball'], ['болт', 'bolt'], ['шайба', 'washer'], ['прокладка', 'gasket'], ['гайка', 'nut'], ['пробка', 'plug'], ['плунжер', 'plunger'], ['винт', 'screw'], ['пружина', 'spring'], ['комплект', 'set'],
   ['правая', 'right'], ['левая', 'left'], ['впуск', 'intake'], ['выпуск', 'exhaust'], ['увеличенный', 'oversize'], ['стандарт', 'STD'], ['ремонтный +', 'O/SIZE '],
   ['щуп', 'gauge'], ['трубка', 'tube'], ['мм', 'mm'],
 ]

@@ -1127,7 +1127,7 @@
    "en": "Holds the pipes so that they do not shake."
   },
   "qty": 1,
-  "direction": "right",
+  "direction": "up",
   "partNumber": [
    {
     "value": "MR483031",

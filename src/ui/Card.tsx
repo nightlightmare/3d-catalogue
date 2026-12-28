@@ -7,9 +7,13 @@ import { entrySteps, link } from '../route.ts'
 const SHAPES = { drawing: 'shapeNote', 'drawing+sizes': 'shapeSizes', photo: 'shapePhoto', none: 'shapeGuess' } as const
 
 /** One card for all copies of a part: always the same fields in the same order (SPEC §5). */
-export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, onClose }: {
+export function Card({ part, entry, by, numbersBy, own, modelled, isolated, onHide, onIsolate, onClose }: {
   part: Part
   entry: Entry
+  /** Whose sources the card names: `entry`, or the one it stands on (ADR 0007). */
+  by: Entry
+  /** The same for the part numbers. */
+  numbersBy: Entry
   /** On the page of a vehicle: the way to the entry the part belongs to. */
   own: boolean
   modelled: boolean
@@ -22,7 +26,10 @@ export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, 
   const nothing = <span className="none">{t('noData')}</span>
   const year = entry.version.year ?? entry.version[lang]
   const conflict = part.torque.some((x) => x.status === 'conflict')
-  const from = [...new Set([...part.torque.map((x) => x.source), ...(part.partNumber ?? []).map((x) => x.source), ...(part.shape.basis === 'none' ? [] : [part.shape.source])])]
+  const named = (of: Entry, sources: string[]): (string | undefined)[] => sources.map((s) => of.sources[s]?.[lang])
+  const from = [...new Set([
+    ...named(by, part.torque.map((x) => x.source)), ...named(numbersBy, (part.partNumber ?? []).map((x) => x.source)), ...named(by, part.shape.basis === 'none' ? [] : [part.shape.source]),
+  ])]
   const dates = (d: string): string => {
     const [a, b] = d.replaceAll('-', '‑').split('..')
     return b ? `${a} – ${b}` : `${a} –`
@@ -61,7 +68,7 @@ export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, 
                   <code>{n.value}</code> {n.for && <span>{term(lang, n.for)}</span>}
                   {n.status === 'related' && (
                     <small>
-                      {t('notProven', { year })}
+                      {n.from ? t(TYPE_WORDS[entry.type].other, { from: n.from }) : t('notProven', { year })}
                       {n.dates && `, ${t('inList', { dates: dates(n.dates) })}`}
                       {n.listed && `, ${t('listed')}`}
                     </small>
@@ -77,7 +84,7 @@ export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, 
                 <div key={`${x.value}${x.source}${x.for && term(lang, x.for)}`} className={x.status}>
                   <b>{unitText(lang, x.value, x.unit)}</b> {x.for && <span>{term(lang, x.for)}</span>}
                   {x.note && <small className="warn">{term(lang, x.note)}</small>}
-                  {x.status === 'conflict' && <small>{entry.sources[x.source]?.[lang]}</small>}
+                  {x.status === 'conflict' && <small>{by.sources[x.source]?.[lang]}</small>}
                   {x.status === 'related' && <small>{t(TYPE_WORDS[entry.type].other, { from: x.from ?? '' })}</small>}
                 </div>
               ))
@@ -87,7 +94,7 @@ export function Card({ part, entry, own, modelled, isolated, onHide, onIsolate, 
         <dt>{t('shape')}</dt>
         <dd>{t(SHAPES[part.shape.basis])}</dd>
         <dt>{t('source')}</dt>
-        <dd>{from.length ? from.map((s) => <div key={s}>{entry.sources[s]?.[lang]}</div>) : nothing}</dd>
+        <dd>{from.length ? from.map((s) => <div key={s}>{s}</div>) : nothing}</dd>
       </dl>
       <p className="own">
         <a href={form('wrong-data', { part: part.name.en, entry: entry.id })} target="_blank" rel="noreferrer">{t('wrongData')}</a>

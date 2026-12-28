@@ -7,10 +7,10 @@ import { MATERIALS, MOTION, VIEWS, type View } from '../contract.ts'
 import { Batches, BATCHED, type Drawn } from './batches.ts'
 import { backwards, explode, Glide, type Piece, type Place } from './motion.ts'
 
-/** One file and where it stands. Several of them make a vehicle (ADR 0005). */
+/** One file and where it stands. Several of them make a vehicle (ADR 0005), and an entry on a base has two (ADR 0007). */
 export interface Source {
   url: string
-  /** Stands before the names of the nodes and kinds, so that two files may use the same ones. */
+  /** Stands before the names of the nodes and kinds, so that two entries may use the same ones. The two files of an entry have one, and so are one thing. */
   prefix: string
   /** Millimetres. */
   at?: [number, number, number] | undefined
@@ -33,12 +33,20 @@ export interface Look {
   ghost: boolean
 }
 
-interface Actor extends Piece, Drawn {
+/** What of a part is of one material. */
+interface Skin extends Drawn {
   material: THREE.MeshStandardMaterial
   color: THREE.Color
   metalness: number
   /** How much of the light the material itself stops, 1 for all but glass. */
   dense: number
+}
+
+interface Actor extends Piece {
+  /** One for each material the part is made of (ADR 0006). They stand, glow and fade as one. */
+  skins: Skin[]
+  /** Not hidden, and not shut in a closed entry. */
+  seen: boolean
   home: THREE.Vector3
   source: Source
   /** Cannot be seen while its entry is closed: a vehicle does not draw it then. */
@@ -91,9 +99,11 @@ export class Stage {
   private whole: THREE.Box3[] = []
   private apart: THREE.Box3[] = []
   private look: Look | null = null
-  /** The entries of a vehicle that something has opened, and when the last motion that closes one is over. */
-  private open = new Set<Source>()
+  /** The entries of a vehicle that something has opened, by their prefix, and when the last motion that closes one is over. */
+  private open = new Set<string>()
   private closing = 0
+  /** Parts of a base that can be seen because what covered them is left out: the model of the entry on it names them. */
+  private readonly uncovered = new Set<string>()
   private gone = false
   /** Free space of the canvas in pixels: panels lie over the rest. */
   private inset = { left: 0, right: 0, top: 0, bottom: 0 }
@@ -132,14 +142,16 @@ export class Stage {
     this.fitCanvas()
   }
 
-  async load(sources: Source[]): Promise<string[]> {
+  /** `vehicle`: several entries together, not one. */
+  async load(sources: Source[], vehicle: boolean): Promise<string[]> {
     const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
     const files = await Promise.all(sources.map((s) => loader.loadAsync(s.url)))
     if (this.gone) return []
-    this.crowd = sources.length > 1
-    for (const [i, { scene }] of files.entries()) this.take(scene, sources[i]!, sources.length > 1)
+    this.crowd = vehicle
+    for (const [i, { scene }] of files.entries()) this.take(scene, sources[i]!, vehicle)
+    for (const a of this.actors.values()) if (this.uncovered.has(a.name)) a.inside = false
     // Glass is seen through one pane after the other, so each stays on its own.
-    this.batches = new Batches(this.scene, [...this.actors.values()].filter((a) => a.dense === 1))
+    this.batches = new Batches(this.scene, [...this.actors.values()].flatMap((a) => a.skins.filter((s) => s.dense === 1)))
     const size = this.box.getSize(new THREE.Vector3()).length()
     this.travel = size * MOTION.travel
     this.camera.near = size / 120
@@ -157,29 +169,40 @@ export class Stage {
     holder.rotation.x = -THREE.MathUtils.degToRad(pitch)
     this.scene.add(holder)
     holder.updateMatrixWorld(true)
-    const found: THREE.Mesh[] = []
+    const found: THREE.Object3D[] = []
     holder.traverse((o) => {
-      if (o instanceof THREE.Mesh) found.push(o)
+      for (const name of ((o.userData['uncovers'] as string | undefined) ?? '').split(' ')) this.uncovered.add(prefix + name)
+      if (o.userData['kind']) found.push(o)
     })
-    for (const mesh of found) {
-      const extras = mesh.userData as { kind?: string; direction?: [number, number, number]; on?: string; step?: number; room?: boolean; inside?: boolean }
-      const where = extras.kind ? source.place(extras.kind, extras.step) : null
-      if (!extras.kind || !where) continue
-      // Baked into the scene without the parent, so that a position is in metres of the model.
-      this.scene.attach(mesh)
-      mesh.name = prefix + mesh.name
-      const box = new THREE.Box3().setFromObject(mesh, true)
+    for (const node of found) {
+      const extras = node.userData as { kind: string; direction?: [number, number, number]; on?: string; step?: number; room?: boolean; inside?: boolean }
+      const where = source.place(extras.kind, extras.step)
+      // The loader makes a mesh of a node with one material, and a group of meshes of one with several.
+      const meshes: THREE.Mesh[] = []
+      node.traverse((o) => {
+        if (o instanceof THREE.Mesh) meshes.push(o)
+      })
+      if (!where || !meshes.length) continue
+      const name = prefix + node.name
+      const box = new THREE.Box3()
+      const skins = meshes.map((mesh): Skin => {
+        // Baked into the scene without the parent, so that a position is in metres of the model.
+        this.scene.attach(mesh)
+        mesh.name = name // a tap on any of them finds the part
+        box.union(new THREE.Box3().setFromObject(mesh, true))
+        mesh.matrixAutoUpdate = false
+        mesh.updateMatrixWorld(true)
+        const { name: made } = mesh.material as THREE.Material
+        const [color, metalness, roughness, dense = 1] = MATERIALS[made] ?? MATERIALS['steel']!
+        const material = new THREE.MeshStandardMaterial({ color, metalness, roughness, transparent: false, envMapIntensity: 0.95 })
+        mesh.material = material
+        return { mesh, look: made, opacity: 1, plain: true, material, color: material.color.clone(), metalness, dense }
+      })
       this.box.union(box)
-      mesh.matrixAutoUpdate = false
-      mesh.updateMatrixWorld(true)
-      const { name: made } = mesh.material as THREE.Material
-      const [color, metalness, roughness, dense = 1] = MATERIALS[made] ?? MATERIALS['steel']!
-      const material = new THREE.MeshStandardMaterial({ color, metalness, roughness, transparent: false, envMapIntensity: 0.95 })
-      mesh.material = material
       const along = new THREE.Vector3(...(extras.direction ?? [0, 1, 0])).applyQuaternion(holder.quaternion)
-      this.actors.set(mesh.name, {
-        name: mesh.name, kind: prefix + extras.kind, on: extras.on && prefix + extras.on, room: extras.room, direction: along.toArray(), min: box.min.toArray(), max: box.max.toArray(), ...where,
-        mesh, look: made, opacity: 1, plain: true, material, color: material.color.clone(), metalness, dense, home: mesh.position.clone(), along, spread: 0, source, inside: vehicle && extras.inside === true,
+      this.actors.set(name, {
+        name, kind: prefix + extras.kind, on: extras.on && prefix + extras.on, room: extras.room, direction: along.toArray(), min: box.min.toArray(), max: box.max.toArray(), ...where,
+        skins, seen: true, home: skins[0]!.mesh.position.clone(), along, spread: 0, source, inside: vehicle && extras.inside === true,
         slide: new Glide(0), off: new Glide(0), shown: new Glide(this.calm.matches ? 1 : 0), glow: new Glide(0),
       })
     }
@@ -210,8 +233,8 @@ export class Stage {
       a.glow.go(glow, now, time(MOTION.glow))
     }
     // Whatever lets one look into an entry opens it; it closes when the last part is back in its place.
-    const open = new Set<Source>()
-    for (const a of this.actors.values()) if (look.explode || look.ghost || look.isolated || a.off.target || a.shown.target < 0.5) open.add(a.source)
+    const open = new Set<string>()
+    for (const a of this.actors.values()) if (look.explode || look.ghost || look.isolated || a.off.target || a.shown.target < 0.5) open.add(a.source.prefix)
     if ([...this.open].some((s) => !open.has(s))) this.closing = now + time(MOTION.layer * 1.1)
     this.open = open
     if (!this.followed && !this.follow.target && [...this.actors.values()].every((a) => a.slide.at(now) === 0)) this.measureExplosion()
@@ -234,13 +257,24 @@ export class Stage {
     this.fly(boxes, direction, false, node ? 3.2 : 1.7)
   }
 
-  /** Middle of a part on the screen, for tests. */
-  where(name: string): { x: number; y: number } | null {
+  /** Middle of a part on the screen, or a place where nothing stands before what is of this material in it. For tests. */
+  where(name: string, material?: string): { x: number; y: number } | null {
     const a = this.actors.get(name)
     if (!a) return null
-    const p = this.boxOf(a).getCenter(new THREE.Vector3()).project(this.camera)
     const r = this.renderer.domElement.getBoundingClientRect()
-    return { x: r.left + ((p.x + 1) / 2) * r.width, y: r.top + ((1 - p.y) / 2) * r.height }
+    const onScreen = (v: THREE.Vector3): { x: number; y: number } => {
+      const p = v.project(this.camera)
+      return { x: r.left + ((p.x + 1) / 2) * r.width, y: r.top + ((1 - p.y) / 2) * r.height }
+    }
+    const box = this.boxOf(a)
+    if (!material) return onScreen(box.getCenter(new THREE.Vector3()))
+    const spots: { x: number; y: number }[] = []
+    for (let i = 0; i < 1000; i++) {
+      const spot = onScreen(new THREE.Vector3(...[i % 10, Math.floor(i / 10) % 10, Math.floor(i / 100)].map((n) => (n + 0.5) / 10)).multiply(box.getSize(new THREE.Vector3())).add(box.min))
+      const hit = this.under(spot.x, spot.y)
+      if (hit?.object.name === name && a.skins.some((s) => s.mesh === hit.object && s.look === material)) spots.push(spot)
+    }
+    return spots[Math.floor(spots.length / 2)] ?? null
   }
 
   dispose(): void {
@@ -250,9 +284,9 @@ export class Stage {
     this.batches?.dispose()
     this.resize.disconnect()
     this.controls.dispose()
-    for (const a of this.actors.values()) {
-      a.mesh.geometry.dispose()
-      a.material.dispose()
+    for (const { mesh, material } of [...this.actors.values()].flatMap((a) => a.skins)) {
+      mesh.geometry.dispose()
+      material.dispose()
     }
     this.scene.environment?.dispose()
     this.renderer.dispose()
@@ -262,8 +296,8 @@ export class Stage {
   private measureExplosion(): void {
     const shown = [...this.actors.values()].filter((a) => a.shown.target > 0.5 || !this.look)
     // In a vehicle the inner parts of an entry stay together until something of it is taken off: else a row of pistons is longer than the car.
-    const begun = new Set([...this.actors.values()].filter((a) => a.off.target).map((a) => a.source))
-    const apart = shown.filter((a) => !a.inside || begun.has(a.source) || this.look?.isolated)
+    const begun = new Set([...this.actors.values()].filter((a) => a.off.target).map((a) => a.source.prefix))
+    const apart = shown.filter((a) => !a.inside || begun.has(a.source.prefix) || this.look?.isolated)
     // The fewer parts are left, the more room each of them gets.
     const names = apart.map((a) => a.name).join()
     if (names !== this.spreadFor) {
@@ -361,30 +395,34 @@ export class Stage {
   /** Puts every part where it is now and gives it its look. True while one of them is still on its way. */
   private arrange(now: number): boolean {
     let moving = now < this.closing
-    const closed = (a: Actor): boolean => a.inside && now >= this.closing && !this.open.has(a.source)
+    const closed = (a: Actor): boolean => a.inside && now >= this.closing && !this.open.has(a.source.prefix)
     for (const a of this.actors.values()) {
       moving ||= a.slide.moving(now) || a.off.moving(now) || a.shown.moving(now) || a.glow.moving(now)
-      a.mesh.position.copy(a.home).add(this.offset(a, a.slide.at(now), a.off.at(now)))
-      a.mesh.updateMatrix()
-      a.mesh.matrixWorld.copy(a.mesh.matrix)
+      const place = this.offset(a, a.slide.at(now), a.off.at(now)).add(a.home)
       const shown = a.shown.at(now)
-      // A chosen pane is painted like any other part, so it has to be seen too.
       const glow = a.glow.at(now)
-      a.opacity = shown * (a.dense + (1 - a.dense) * glow * 0.7)
-      a.plain = glow === 0
-      const solid = a.opacity > 0.99
-      a.mesh.visible = shown > 0.01 && !closed(a)
-      a.material.opacity = a.opacity
-      if (a.material.transparent === solid) {
-        a.material.transparent = !solid
-        a.material.depthWrite = solid
-        a.material.needsUpdate = true
+      a.seen = shown > 0.01 && !closed(a)
+      for (const s of a.skins) {
+        s.mesh.position.copy(place)
+        s.mesh.updateMatrix()
+        s.mesh.matrixWorld.copy(s.mesh.matrix)
+        s.mesh.visible = a.seen
+        // A chosen pane is painted like any other part, so it has to be seen too.
+        s.opacity = shown * (s.dense + (1 - s.dense) * glow * 0.7)
+        s.plain = glow === 0
+        const solid = s.opacity > 0.99
+        s.material.opacity = s.opacity
+        if (s.material.transparent === solid) {
+          s.material.transparent = !solid
+          s.material.depthWrite = solid
+          s.material.needsUpdate = true
+        }
+        // Bright metal turns a glow into pale pink, so the part is painted instead.
+        s.material.color.lerpColors(s.color, ACCENT, glow * 0.95)
+        s.material.metalness = s.metalness * (1 - glow * 0.75)
+        s.material.emissive.copy(ACCENT)
+        s.material.emissiveIntensity = glow * 0.12
       }
-      // Bright metal turns a glow into pale pink, so the part is painted instead.
-      a.material.color.lerpColors(a.color, ACCENT, glow * 0.95)
-      a.material.metalness = a.metalness * (1 - glow * 0.75)
-      a.material.emissive.copy(ACCENT)
-      a.material.emissiveIntensity = glow * 0.12
     }
     this.batches?.update()
     return moving
@@ -421,6 +459,21 @@ export class Stage {
     const now = performance.now()
     let moving = false
     if (this.stirred) moving = this.stirred = this.arrange(now)
+    const follow = this.follow.at(now)
+    if (follow !== this.followed) {
+      // A flight to a view that is still on its way has to end where the explosion wants the camera, or it would take the camera back.
+      const ends: [THREE.Vector3, THREE.Vector3][] = this.flight ? [[this.flight.p0, this.flight.t0], [this.flight.p1, this.flight.t1]] : [[this.camera.position, this.controls.target]]
+      const drift = middleOf(this.apart).sub(middleOf(this.whole)).multiplyScalar(follow - this.followed)
+      for (const [position, target] of ends) {
+        const arm = position.clone().sub(target)
+        const direction = arm.clone().normalize()
+        const [near, far] = [this.distanceFor(this.whole, direction), this.distanceFor(this.apart, direction)]
+        arm.multiplyScalar(THREE.MathUtils.lerp(near, far, follow) / THREE.MathUtils.lerp(near, far, this.followed))
+        target.add(drift)
+        position.copy(target).add(arm)
+      }
+      this.followed = follow
+    }
     if (this.flight) {
       const f = this.flight
       const t = Math.min(1, (now - f.start) / f.time)
@@ -429,17 +482,6 @@ export class Stage {
       this.controls.target.lerpVectors(f.t0, f.t1, k)
       if (t >= 1) this.flight = null
       moving = true
-    }
-    const follow = this.follow.at(now)
-    if (follow !== this.followed) {
-      const arm = this.camera.position.clone().sub(this.controls.target)
-      const direction = arm.clone().normalize()
-      const [near, far] = [this.distanceFor(this.whole, direction), this.distanceFor(this.apart, direction)]
-      arm.multiplyScalar(THREE.MathUtils.lerp(near, far, follow) / THREE.MathUtils.lerp(near, far, this.followed))
-      const drift = middleOf(this.apart).sub(middleOf(this.whole))
-      this.controls.target.addScaledVector(drift, follow - this.followed)
-      this.camera.position.copy(this.controls.target).add(arm)
-      this.followed = follow
     }
     moving ||= this.follow.moving(now)
     if (this.controls.update()) moving = true
@@ -466,13 +508,18 @@ export class Stage {
     canvas.addEventListener('pointercancel', up)
   }
 
-  private pick(e: PointerEvent): void {
+  /** What stands foremost at a place of the screen. */
+  private under(x: number, y: number): THREE.Intersection | undefined {
     const r = this.renderer.domElement.getBoundingClientRect()
     const ray = new THREE.Raycaster()
-    ray.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2), this.camera)
+    ray.setFromCamera(new THREE.Vector2(((x - r.left) / r.width) * 2 - 1, 1 - ((y - r.top) / r.height) * 2), this.camera)
     ray.layers.enable(BATCHED)
-    const targets = [...this.actors.values()].filter((a) => a.shown.target > 0.5 && a.mesh.visible).map((a) => a.mesh)
-    const hit = ray.intersectObjects(targets, false)[0]
+    const targets = [...this.actors.values()].filter((a) => a.shown.target > 0.5 && a.seen).flatMap((a) => a.skins.map((s) => s.mesh))
+    return ray.intersectObjects(targets, false)[0]
+  }
+
+  private pick(e: PointerEvent): void {
+    const hit = this.under(e.clientX, e.clientY)
     const actor = hit && this.actors.get(hit.object.name)
     this.onPick(actor ? { kind: actor.kind, node: actor.name } : null)
   }

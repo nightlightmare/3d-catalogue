@@ -1,14 +1,19 @@
 /** What a page with a model shows: one entry, or a whole vehicle put together from its entries (ADR 0005). The page and the viewer see no difference. */
-import { entries, layersOf, lightUrl, loadParts, modelUrl, vehicleLayers, type Entry, type Named, type Part, type Placed, type Text, type Vehicle, type Year } from './catalogue.ts'
+import { entries, layersOf, loadParts, modelsOf, vehicleLayers, type Entry, type ModelFile, type Named, type Part, type Placed, type Text, type Vehicle, type Written, type Year } from './catalogue.ts'
 
 /** A part as the page holds it. Two entries may both have an `oil-pan`, so in a vehicle the key names the entry too. */
 export interface Item extends Part {
   key: string
   entry: Entry
+  /** Whose sources the card names: the entry, or the base it stands on (ADR 0007). */
+  by: Entry
+  /** The same for its part numbers: a card of the base may have those of the entry. */
+  numbersBy: Entry
 }
 export interface Piece {
   entry: Entry
-  url: string | undefined
+  /** None when it has no model yet, two when it stands on another entry. */
+  files: ModelFile[]
   /** Stands before the names of the nodes and kinds of this piece. */
   prefix: string
   place?: Placed
@@ -25,13 +30,13 @@ export interface Subject {
 
 export const subjectOf = (entry: Entry): Subject => ({
   id: entry.id, name: entry.name, note: entry.version, draft: entry.status === 'draft', whole: false, layers: layersOf(entry.type),
-  pieces: [{ entry, url: modelUrl(entry), prefix: '' }],
+  pieces: [{ entry, files: modelsOf(entry), prefix: '' }],
 })
 
 export function wholeOf(vehicle: Vehicle, year: Year): Subject {
   const pieces = year.scene!.map((place): Piece => {
     const entry = entries.find((e) => e.id === place.entry)!
-    return { entry, url: lightUrl(entry), prefix: `${entry.type}/`, place }
+    return { entry, files: modelsOf(entry, true), prefix: `${entry.type}/`, place }
   })
   const name = `${vehicle.make} ${vehicle.model}`
   const note = [year.bodyCode, year.year].filter(Boolean).join(', ')
@@ -39,9 +44,10 @@ export function wholeOf(vehicle: Vehicle, year: Year): Subject {
 }
 
 /** The parts of a piece in the layers of the page. In a vehicle a layer holds several of the entry, one after the other, and the steps run on. */
-export function arrange(parts: Part[], piece: Piece, whole: boolean): { items: Item[]; stepOf: (kind: string, own?: number) => number | undefined } {
+export function arrange(cards: Written[], piece: Piece, whole: boolean): { items: Item[]; stepOf: (kind: string, own?: number) => number | undefined } {
   const { entry, prefix } = piece
-  if (!whole) return { items: parts.map((p) => ({ ...p, key: p.kind, entry })), stepOf: (_, own) => own }
+  if (!whole) return { items: cards.map(({ part, ...by }) => ({ ...part, key: part.kind, entry, ...by })), stepOf: (_, own) => own }
+  const parts = cards.map((c) => c.part)
   const longest = (layer: string): number => Math.max(0, ...parts.filter((p) => p.layer === layer).map((p) => p.step))
   const from = new Map<string, { layer: string; before: number }>()
   for (const layer of vehicleLayers) {
@@ -53,7 +59,7 @@ export function arrange(parts: Part[], piece: Piece, whole: boolean): { items: I
   }
   const before = new Map(parts.map((p) => [p.kind, from.get(p.layer)!.before]))
   return {
-    items: parts.map((p) => ({ ...p, key: prefix + p.kind, entry, layer: from.get(p.layer)!.layer, step: p.step + before.get(p.kind)! })),
+    items: cards.map(({ part: p, ...by }) => ({ ...p, key: prefix + p.kind, entry, ...by, layer: from.get(p.layer)!.layer, step: p.step + before.get(p.kind)! })),
     stepOf: (kind, own) => (own === undefined ? undefined : own + (before.get(kind) ?? 0)),
   }
 }

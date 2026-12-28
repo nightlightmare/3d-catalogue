@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Ajv, type ValidateFunction } from 'ajv'
+import { onBase, type Base } from '../../src/base.ts'
 import { MATERIALS } from '../../src/contract.ts'
 import { FOLDERS, TYPES, type EntryType } from '../../src/types.ts'
 import { entryIds } from './entries.ts'
@@ -18,6 +19,7 @@ interface Valued {
 interface Part {
   kind: string
   layer: string
+  step: number
   unit: string
   qty: number | null
   partNumber: Valued[] | null
@@ -28,7 +30,14 @@ interface Part {
 interface GlbNode {
   name?: string
   mesh?: number
-  extras?: { kind?: string; direction?: number[]; on?: string; step?: number }
+  extras?: { kind?: string; direction?: number[]; on?: string; step?: number; uncovers?: string }
+}
+interface Glb {
+  nodes: GlbNode[]
+  /** Names of the materials. */
+  materials: string[]
+  /** The materials of the pieces of each mesh, by their place in the list; none where a piece has none. */
+  meshes: (number | undefined)[][]
 }
 
 const schema = JSON.parse(readFileSync(new URL('../../schema/catalogue.schema.json', import.meta.url), 'utf8')) as object
@@ -46,10 +55,14 @@ function links(value: unknown, path: string, found: string[]): void {
   }
 }
 
-export function glbContent(file: Buffer): { nodes: GlbNode[]; materials: string[] } {
+export function glbContent(file: Buffer): Glb {
   if (file.toString('latin1', 0, 4) !== 'glTF') throw new Error('not a .glb file')
-  const { nodes = [], materials = [] } = JSON.parse(file.toString('utf8', 20, 20 + file.readUInt32LE(12))) as { nodes?: GlbNode[]; materials?: { name?: string }[] }
-  return { nodes, materials: materials.map((m) => m.name ?? '') }
+  const { nodes = [], materials = [], meshes = [] } = JSON.parse(file.toString('utf8', 20, 20 + file.readUInt32LE(12))) as {
+    nodes?: GlbNode[]
+    materials?: { name?: string }[]
+    meshes?: { primitives: { material?: number }[] }[]
+  }
+  return { nodes, materials: materials.map((m) => m.name ?? ''), meshes: meshes.map((m) => m.primitives.map((p) => p.material)) }
 }
 
 /** Checks one catalogue folder: shapes of the files, then what a schema cannot see. */
@@ -66,7 +79,7 @@ export function checkCatalogue(root: string): Report {
   const ids = Object.fromEntries(TYPES.map((type) => [type, entryIds(root, type)])) as Record<EntryType, string[]>
   const all = TYPES.flatMap((type) => ids[type])
   for (const id of new Set(all.filter((id, i) => all.indexOf(id) !== i))) fail(`${id}: the id is used by two entries`)
-  for (const type of TYPES) checkType(root, type, ids[type], report, valid)
+  for (const type of TYPES) checkType(root, type, ids[type], all, report, valid)
 
   const vehicles = join(root, 'vehicles')
   let scenes = false
@@ -116,8 +129,38 @@ function checkVehicleLayers(root: string, needed: boolean, report: Report, valid
   }
 }
 
+/** What an entry on a base (ADR 0007) shows of it. */
+interface Under {
+  parts: Part[]
+  nodes: GlbNode[]
+  /** Nodes that are left out, with their kinds. */
+  left: Map<string, string>
+  modelled: boolean
+}
+
+/** Reads the base of an entry. Null when there is nothing one could stand on; what is wrong inside the base is said at the base. */
+function readBase(root: string, type: EntryType, all: string[], base: Base, status: string, where: string, report: Report): Under | null {
+  const fail = (text: string): null => {
+    report.errors.push(`${where}: ${text}`)
+    return null
+  }
+  const folder = join(root, FOLDERS[type], base.entry)
+  if (!existsSync(folder)) return fail(all.includes(base.entry) ? `the base ${base.entry} is not of the type ${type}` : `the base ${base.entry} is not there`)
+  if (!existsSync(join(folder, `${type}.json`)) || !existsSync(join(folder, 'parts.json'))) return null
+  const under = read(join(folder, `${type}.json`)) as { status: string; base?: Base }
+  if (under.base) return fail(`the base ${base.entry} stands on another entry itself`)
+  if (status === 'accepted' && under.status !== 'accepted') fail(`is accepted, but its base ${base.entry} is not`)
+  const parts = read(join(folder, 'parts.json')) as Part[]
+  if (!validator('parts')(parts)) return null
+  for (const kind of base.without) if (!parts.some((p) => p.kind === kind)) fail(`the base has no ${kind} to be left out`)
+  const model = join(folder, 'model.glb')
+  const nodes = existsSync(model) ? glbContent(readFileSync(model)).nodes.filter((n) => n.mesh !== undefined) : []
+  const gone = (n: GlbNode): boolean => base.without.includes(n.extras?.kind ?? '')
+  return { parts, nodes: nodes.filter((n) => !gone(n)), left: new Map(nodes.filter(gone).map((n) => [n.name ?? '', n.extras!.kind!])), modelled: nodes.length > 0 }
+}
+
 /** The lists and the entries of one type. A type that has neither yet is fine. */
-function checkType(root: string, type: EntryType, ids: string[], report: Report, valid: Valid): void {
+function checkType(root: string, type: EntryType, ids: string[], all: string[], report: Report, valid: Valid): void {
   const fail = (text: string): void => void report.errors.push(text)
   const list = (name: 'layers' | 'units'): Set<string> => {
     const file = `${name}/${type}.json`
@@ -138,7 +181,7 @@ function checkType(root: string, type: EntryType, ids: string[], report: Report,
     const absent = [identity, 'parts.json'].filter((file) => !existsSync(join(folder, file)))
     for (const file of absent) fail(`${at(file)}: is not there`)
     if (absent.length) continue
-    const entry = read(join(folder, identity)) as { id: string; status: string; specs: { source: string }; sources: Record<string, unknown> }
+    const entry = read(join(folder, identity)) as { id: string; status: string; base?: Base; specs: { source: string }; sources: Record<string, unknown> }
     const parts = read(join(folder, 'parts.json')) as Part[]
     links(entry, at(identity), report.errors)
     links(parts, at('parts.json'), report.errors)
@@ -150,33 +193,67 @@ function checkType(root: string, type: EntryType, ids: string[], report: Report,
       if (!Object.hasOwn(entry.sources, source)) fail(`${where}: unknown source ${source}`)
     }
     known(entry.specs.source, at(identity))
-    const kinds = new Map<string, Part>()
+    if (!parts.length && !entry.base) fail(`${at('parts.json')}: lists no part`)
+    const checkValues = (values: Valued[], where: string): void => {
+      for (const v of values) known(v.source, where)
+      if (new Set(values.filter((v) => v.status === 'conflict').map((v) => v.value)).size === 1) fail(`${where}: a conflict needs at least two different values`)
+    }
+    const own = new Set<string>()
     for (const part of parts) {
       const where = `${at('parts.json')} ${part.kind}`
-      if (kinds.has(part.kind)) fail(`${where}: the kind is listed twice`)
-      kinds.set(part.kind, part)
+      if (own.has(part.kind)) fail(`${where}: the kind is listed twice`)
+      own.add(part.kind)
       if (!layerIds.has(part.layer)) fail(`${where}: unknown layer ${part.layer}`)
       if (!unitIds.has(part.unit)) fail(`${where}: unknown unit ${part.unit}`)
       known(part.shape.source, where)
-      for (const values of [part.partNumber ?? [], part.torque]) {
-        for (const v of values) known(v.source, where)
-        if (new Set(values.filter((v) => v.status === 'conflict').map((v) => v.value)).size === 1) fail(`${where}: a conflict needs at least two different values`)
-      }
+      for (const values of [part.partNumber ?? [], part.torque]) checkValues(values, where)
     }
 
+    const under = entry.base ? readBase(root, type, all, entry.base, entry.status, at(identity), report) : undefined
+    if (under === null) continue
+    const file = at('part-numbers.json')
+    if (existsSync(join(folder, 'part-numbers.json'))) {
+      const numbers = read(join(folder, 'part-numbers.json')) as Record<string, Valued[]>
+      links(numbers, file, report.errors)
+      if (!under) fail(`${file}: there is no base whose numbers it could replace`)
+      else if (valid('partNumbers', numbers, file))
+        for (const [kind, values] of Object.entries(numbers)) {
+          const where = `${file} ${kind}`
+          if (own.has(kind)) fail(`${where}: has a card in parts.json, the number belongs there`)
+          else if (entry.base!.without.includes(kind)) fail(`${where}: is left out of the base`)
+          else if (!under.parts.some((p) => p.kind === kind)) fail(`${where}: the base has no such kind`)
+          checkValues(values, where)
+        }
+    }
+    const kinds = new Map((under ? onBase(under.parts, parts, entry.base!.without).map((x) => x.part) : parts).map((p) => [p.kind, p]))
     const model = join(folder, 'model.glb')
-    if (!existsSync(model)) {
+    if (!existsSync(model) && !under?.modelled) {
       report.notes.push(`${id}: no model yet`)
       continue
     }
-    const { nodes, materials } = glbContent(readFileSync(model))
+    if (!existsSync(model)) report.notes.push(`${id}: no model of its own, it shows what it has of its base`)
+    const { nodes, materials, meshes } = existsSync(model) ? glbContent(readFileSync(model)) : { nodes: [], materials: [], meshes: [] }
     // The viewer would draw it as steel and say nothing.
     for (const name of materials) if (!Object.hasOwn(MATERIALS, name)) fail(`${at('model.glb')}: the material ${name || 'without a name'} is not in the palette`)
-    checkModel(at('model.glb'), nodes, kinds, entry.status === 'draft', report)
+    checkPieces(at('model.glb'), { nodes, materials, meshes }, report)
+    checkModel(at('model.glb'), nodes, kinds, entry.status === 'draft', report, under)
   }
 }
 
-function checkModel(where: string, nodes: GlbNode[], kinds: Map<string, Part>, draft: boolean, report: Report): void {
+/** A node has one piece for each material it is made of (ADR 0006): two of the same would only cost a second call to draw. */
+function checkPieces(where: string, { nodes, materials, meshes }: Glb, report: Report): void {
+  for (const { name, mesh } of nodes) {
+    const made = meshes[mesh ?? -1] ?? []
+    if (made.includes(undefined)) report.errors.push(`${where}: node ${name} has a piece without a material`)
+    for (const twice of new Set(made.filter((m, i) => m !== undefined && made.indexOf(m) !== i))) report.errors.push(`${where}: node ${name} has two pieces of ${materials[twice!]}`)
+  }
+}
+
+/** `under`: what stands there of the base. Then the model is whole only with it, and each kind comes from one of the two. */
+function checkModel(where: string, drawn: GlbNode[], kinds: Map<string, Part>, draft: boolean, report: Report, under?: Under): void {
+  const nodes = [...(under?.nodes ?? []), ...drawn]
+  const own = new Set(drawn.filter((n) => n.mesh !== undefined).map((n) => n.extras?.kind ?? ''))
+  for (const kind of new Set(under?.nodes.map((n) => n.extras?.kind ?? ''))) if (own.has(kind)) report.errors.push(`${where}: ${kind} is drawn here and in the base; to draw it anew, name it in "without"`)
   const count = new Map<string, number>()
   const names = new Set<string>()
   for (const { name = '', mesh, extras } of nodes) {
@@ -196,7 +273,14 @@ function checkModel(where: string, nodes: GlbNode[], kinds: Map<string, Part>, d
     }
     count.set(kind, (count.get(kind) ?? 0) + 1)
   }
-  for (const { name, extras } of nodes) if (extras?.on && !names.has(extras.on)) report.errors.push(`${where}: node ${name} rides on ${extras.on}, which is not there`)
+  for (const { name, extras } of nodes) {
+    if (!extras?.on || names.has(extras.on)) continue
+    const left = under?.left.get(extras.on)
+    // The carrier is to be drawn anew and is not yet: that is a kind a draft may miss.
+    if (draft && left && kinds.has(left) && !own.has(left)) report.notes.push(`${where}: node ${name} waits for ${extras.on} to be drawn anew`)
+    else report.errors.push(`${where}: node ${name} rides on ${extras.on}, which is ${left ? 'left out of the base' : 'not there'}`)
+  }
+  for (const name of drawn.flatMap((n) => n.extras?.uncovers?.split(' ') ?? [])) if (!under?.nodes.some((n) => n.name === name)) report.errors.push(`${where}: uncovers ${name}, which is not there of the base`)
   const missing: string[] = []
   for (const part of kinds.values()) {
     const have = count.get(part.kind) ?? 0

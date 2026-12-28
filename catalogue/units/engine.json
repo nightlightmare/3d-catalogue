@@ -21,6 +21,13 @@
   }
  },
  {
+  "id": "egr",
+  "name": {
+   "ru": "Рециркуляция газов",
+   "en": "Exhaust gas recirculation"
+  }
+ },
+ {
   "id": "plenum",
   "name": {
    "ru": "Ресивер впуска",
@@ -81,6 +88,13 @@
   "name": {
    "ru": "Выпуск",
    "en": "Exhaust"
+  }
+ },
+ {
+  "id": "turbo",
+  "name": {
+   "ru": "Турбонаддув",
+   "en": "Turbocharger"
   }
  },
  {
@@ -207,6 +221,13 @@
   "name": {
    "ru": "Коленвал",
    "en": "Crankshaft"
+  }
+ },
+ {
+  "id": "balance-shafts",
+  "name": {
+   "ru": "Балансирные валы",
+   "en": "Balance shafts"
   }
  },
  {

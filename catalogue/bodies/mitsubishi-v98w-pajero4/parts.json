@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "front-bumper-face",
+  "layer": "bumpers",
+  "unit": "front-bumper",
+  "step": 8,
+  "name": {
+   "ru": "Передний бампер",
+   "en": "Front bumper face"
+  },
+  "purpose": {
+   "ru": "Наружная облицовка передка, вместе с нижней решёткой. Мягко принимает лёгкие удары и направляет воздух.",
+   "en": "Outer skin of the front end, in one piece with the lower grille. Gives way in light knocks and leads the air."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "6400F214",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2011-06..2011-06"
+   }
+  ],
+  "torque": [
+   {
+    "value": "4,0 ± 2,0",
+    "unit": "N·m",
+    "source": "pajero-2012-51",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты",
+     "en": "Bolts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-51",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "headlamp-washer-bumper-hose",
+  "layer": "bumpers",
+  "unit": "lamp-washers",
+  "step": 20,
+  "name": {
+   "ru": "Шланг омывателя фар, на бампере",
+   "en": "Headlamp washer hose, bumper side"
+  },
+  "purpose": {
+   "ru": "Разводит жидкость к двум форсункам фар.",
+   "en": "Shares the fluid between the nozzles of both lamps."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "8264A189",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2011-06..2011-06"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-51",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "back-door-belt",
+  "layer": "tailgate",
+  "unit": "tailgate-trim",
+  "step": 27,
+  "name": {
+   "ru": "Ремешок обшивки двери багажника",
+   "en": "Belt"
+  },
+  "purpose": {
+   "ru": "Ремешок с пряжкой, продет через прорези нижней обшивки. Что им крепят, руководство не говорит.",
+   "en": "Strap with a buckle, passed through slots of the lower trim. The manual does not say what it holds."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-52a",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "back-door-lower-trim",
+  "layer": "tailgate",
+  "unit": "tailgate-trim",
+  "step": 28,
+  "name": {
+   "ru": "Нижняя обшивка двери багажника",
+   "en": "Back door lower trim"
+  },
+  "purpose": {
+   "ru": "Закрывает изнутри низ двери с замком и бачком. В ней прорези для ремешков.",
+   "en": "Covers the lower part of the door with the latch and the tank from inside. It has slots for the straps."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "7225A030",
+    "source": "mmc-parts",
+    "status": "related",
+    "for": "last two characters by colour",
+    "listed": true,
+    "dates": "2010-09..2012-07"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-52a",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "room-mirror",
+  "layer": "trim",
+  "unit": "headlining",
+  "step": 37,
+  "name": {
+   "ru": "Салонное зеркало",
+   "en": "Inside rear view mirror"
+  },
+  "purpose": {
+   "ru": "Показывает, что позади, через заднее стекло. Показано зеркало, которое темнеет само; ставили и обычное.",
+   "en": "Shows what is behind through the back window. The mirror that dims by itself is shown; there was a plain one too."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "7630A057",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "with monitor",
+    "listed": true
+   },
+   {
+    "value": "7630A058",
+    "source": "mmc-parts",
+    "status": "confirmed",
+    "for": "with sensor",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-52a",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "combination-meter",
+  "layer": "dashboard",
+  "unit": "instruments",
+  "step": 4,
+  "name": {
+   "ru": "Щиток приборов",
+   "en": "Combination meter"
+  },
+  "purpose": {
+   "ru": "Показывает скорость, обороты, топливо, температуру и предупреждения. Шкалы и лампы дизеля в руководстве не показаны.",
+   "en": "Shows speed, revs, fuel, temperature and warnings. The manual does not show the scales and lamps of the diesel."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "8100B879",
+    "source": "mmc-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2011-06..2011-06"
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-52a",
+   "status": "estimate"
+  }
+ },
+ {
+  "kind": "fuel-pump-service-cover",
+  "layer": "shell",
+  "unit": "shell-floor",
+  "step": 26,
+  "name": {
+   "ru": "Крышка лючка топливного насоса",
+   "en": "Fuel pump service hole cover"
+  },
+  "purpose": {
+   "ru": "Закрывает лючок в полу под вторым рядом: через него достают топливозаборник, не снимая бак.",
+   "en": "Closes the hole in the floor below the second row through which the suction pipe comes out without taking the tank down."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "pajero-2012-13c",
+   "status": "confirmed"
+  }
+ }
+]

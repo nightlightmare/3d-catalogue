@@ -1,0 +1,90 @@
+{
+ "id": "mitsubishi-4m41-pajero4",
+ "status": "accepted",
+ "make": "Mitsubishi",
+ "code": "4M41",
+ "family": "4M4",
+ "version": {
+  "ru": "Pajero IV, 2012",
+  "en": "Pajero IV, 2012",
+  "bodyCode": "V98W",
+  "year": 2012
+ },
+ "name": {
+  "ru": "4M41 3.2 DI-D",
+  "en": "4M41 3.2 DI-D"
+ },
+ "specs": {
+  "layout": "inline 4, DOHC, 16 valves, common rail diesel with a variable geometry turbocharger",
+  "displacementCc": 3200,
+  "boreMm": 98.5,
+  "strokeMm": 105.0,
+  "compression": 16,
+  "mainJournalMm": [
+   67.961,
+   67.978
+  ],
+  "crankPinMm": [
+   53.971,
+   53.988
+  ],
+  "headHeightMm": 128,
+  "valveStemMm": {
+   "intake": [
+    6.56,
+    6.585
+   ],
+   "exhaust": [
+    6.53,
+    6.56
+   ]
+  },
+  "valveLengthMm": {
+   "intake": 115.4,
+   "exhaust": 115.4
+  },
+  "valveSpringFreeMm": {
+   "intake": 51.35,
+   "exhaust": 51.35
+  },
+  "source": "pajero-2012-11d"
+ },
+ "sources": {
+  "pajero-2012-11c": {
+   "ru": "Руководство Pajero IV 2012, гл. 11C",
+   "en": "Pajero IV 2012 workshop manual, ch. 11C"
+  },
+  "pajero-2012-11d": {
+   "ru": "Руководство Pajero IV 2012, гл. 11D",
+   "en": "Pajero IV 2012 workshop manual, ch. 11D"
+  },
+  "pajero-2012-12": {
+   "ru": "Руководство Pajero IV 2012, гл. 12",
+   "en": "Pajero IV 2012 workshop manual, ch. 12"
+  },
+  "pajero-2012-13b": {
+   "ru": "Руководство Pajero IV 2012, гл. 13B",
+   "en": "Pajero IV 2012 workshop manual, ch. 13B"
+  },
+  "pajero-2012-14": {
+   "ru": "Руководство Pajero IV 2012, гл. 14",
+   "en": "Pajero IV 2012 workshop manual, ch. 14"
+  },
+  "pajero-2012-15": {
+   "ru": "Руководство Pajero IV 2012, гл. 15",
+   "en": "Pajero IV 2012 workshop manual, ch. 15"
+  },
+  "pajero-2012-16": {
+   "ru": "Руководство Pajero IV 2012, гл. 16",
+   "en": "Pajero IV 2012 workshop manual, ch. 16"
+  },
+  "pajero-2012-17": {
+   "ru": "Руководство Pajero IV 2012, гл. 17",
+   "en": "Pajero IV 2012 workshop manual, ch. 17"
+  },
+  "mmc-parts": {
+   "ru": "Каталог запчастей Mitsubishi, V98W",
+   "en": "Mitsubishi parts catalogue, V98W"
+  }
+ }
+}
