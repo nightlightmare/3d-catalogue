@@ -16,6 +16,8 @@
  "base": {
   "entry": "mitsubishi-v97w-chassis-pajero4",
   "without": [
+   "tyre",
+   "road-wheel",
    "front-propeller-shaft",
    "rear-propeller-shaft",
    "ps-suction-hose",
@@ -36,6 +38,11 @@
    "rear-diff-drive-pinion",
    "front-coil-spring",
    "battery-negative-cable",
+   "battery-terminal-cap",
+   "fusible-link-box",
+   "battery-holder",
+   "battery-l-bolt",
+   "battery",
    "engine-control-unit",
    "engine-control-unit-bracket",
    "suction-hose",
@@ -161,6 +168,10 @@
   }
  },
  "sources": {
+  "pajero-2011-27": {
+   "ru": "Руководство Pajero IV 2011, гл. 27",
+   "en": "Pajero IV 2011 workshop manual, ch. 27"
+  },
   "pajero-2011-32": {
    "ru": "Руководство Pajero IV 2011, гл. 32",
    "en": "Pajero IV 2011 workshop manual, ch. 32"
