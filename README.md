@@ -14,23 +14,6 @@ would, tap any part and read what it is, how many there are, its part number and
 
 ## What is in it
 
-Tap a picture to open the model.
-
-### Engines
-
-| | |
-|:---:|:---:|
-| [![Mitsubishi 6G75, taken apart](docs/gif/6g75.gif)](https://nightlightmare.github.io/3d-catalogue/#/engine/mitsubishi/6g75/pajero4)<br>**[Mitsubishi 6G75](https://nightlightmare.github.io/3d-catalogue/#/engine/mitsubishi/6g75/pajero4)**<br>3.8 V6 MIVEC, Pajero IV 2011 | [![Mitsubishi 4M41, taken apart](docs/gif/4m41.gif)](https://nightlightmare.github.io/3d-catalogue/#/engine/mitsubishi/4m41/pajero4)<br>**[Mitsubishi 4M41](https://nightlightmare.github.io/3d-catalogue/#/engine/mitsubishi/4m41/pajero4)**<br>3.2 DI-D, Pajero IV 2012 |
-| [![Toyota 1GR-FE, taken apart](docs/gif/1gr-fe.gif)](https://nightlightmare.github.io/3d-catalogue/#/engine/toyota/1gr-fe/prado120)<br>**[Toyota 1GR-FE](https://nightlightmare.github.io/3d-catalogue/#/engine/toyota/1gr-fe/prado120)**<br>4.0 V6 VVT-i, Land Cruiser Prado 120 | [![Toyota 2UZ-FE, taken apart](docs/gif/2uz-fe.gif)](https://nightlightmare.github.io/3d-catalogue/#/engine/toyota/2uz-fe/lc100)<br>**[Toyota 2UZ-FE](https://nightlightmare.github.io/3d-catalogue/#/engine/toyota/2uz-fe/lc100)**<br>4.7 V8 VVT-i, Land Cruiser 100 |
-
-### Gearboxes
-
-| | |
-|:---:|:---:|
-| [![Mitsubishi V5A5A, taken apart](docs/gif/v5a5a.gif)](https://nightlightmare.github.io/3d-catalogue/#/gearbox/mitsubishi/v5a5a/pajero4)<br>**[Mitsubishi V5A5A](https://nightlightmare.github.io/3d-catalogue/#/gearbox/mitsubishi/v5a5a/pajero4)**<br>5-speed automatic with the Super Select II transfer, Pajero IV 2011 | [![Mitsubishi V5AWF, taken apart](docs/gif/v5awf.gif)](https://nightlightmare.github.io/3d-catalogue/#/gearbox/mitsubishi/v5awf/pajero4)<br>**[Mitsubishi V5AWF](https://nightlightmare.github.io/3d-catalogue/#/gearbox/mitsubishi/v5awf/pajero4)**<br>5-speed automatic with the Super Select II transfer, Pajero IV 2012 |
-
-### By vehicle
-
 | Vehicle | Entries |
 |---|---|
 | Mitsubishi Pajero IV 2011, long, V97W | the whole car, engine 6G75 3.8 V6 MIVEC, automatic gearbox V5A5A with the Super Select II transfer, body, chassis |
