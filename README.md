@@ -18,6 +18,8 @@ would, tap any part and read what it is, how many there are, its part number and
 |---|---|
 | Mitsubishi Pajero IV 2011, long, V97W | the whole car, engine 6G75 3.8 V6 MIVEC, automatic gearbox V5A5A with the Super Select II transfer, body, chassis |
 | Mitsubishi Pajero IV 2012, long, V98W | the whole car, engine 4M41 3.2 DI-D, automatic gearbox V5AWF with the Super Select II transfer, body, chassis |
+| Toyota Land Cruiser Prado 120, 2003–2009 | engine 1GR-FE 4.0 V6 VVT-i |
+| Toyota Land Cruiser 100, 2005–2007 | engine 2UZ-FE 4.7 V8 VVT-i |
 
 ## Ask for an engine, a gearbox or a car
 

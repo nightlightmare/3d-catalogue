@@ -1,0 +1,152 @@
+{
+ "id": "toyota-2uz-fe-lc100",
+ "status": "accepted",
+ "make": "Toyota",
+ "code": "2UZ-FE",
+ "family": "UZ",
+ "version": {
+  "ru": "Land Cruiser 100, 2005–2007",
+  "en": "Land Cruiser 100, 2005–2007",
+  "bodyCode": "UZJ100",
+  "year": 2005
+ },
+ "name": {
+  "ru": "2UZ-FE 4.7 V8 VVT-i",
+  "en": "2UZ-FE 4.7 V8 VVT-i"
+ },
+ "specs": {
+  "layout": "V8, DOHC, 32 valves, belt drive, VVT-i on the intake camshafts, exhaust camshafts driven by gears",
+  "displacementCc": 4664,
+  "boreMm": 94.0,
+  "strokeMm": 84.0,
+  "compression": null,
+  "firingOrder": [
+   1,
+   8,
+   4,
+   3,
+   6,
+   5,
+   7,
+   2
+  ],
+  "mainJournalMm": [
+   66.988,
+   67.0
+  ],
+  "crankPinMm": [
+   51.982,
+   52.0
+  ],
+  "pistonPinMm": [
+   21.997,
+   22.009
+  ],
+  "camJournalMm": [
+   26.954,
+   26.97
+  ],
+  "camHeightMm": {
+   "intake": [
+    42.61,
+    42.71
+   ],
+   "exhaust": [
+    42.63,
+    42.73
+   ]
+  },
+  "valveStemMm": {
+   "intake": [
+    5.47,
+    5.485
+   ],
+   "exhaust": [
+    5.465,
+    5.48
+   ]
+  },
+  "valveLengthMm": {
+   "intake": 95.05,
+   "exhaust": 95.1
+  },
+  "valveSpringFreeMm": {
+   "intake": 54.1,
+   "exhaust": 54.1
+  },
+  "bankOffsetMm": 21.0,
+  "borePitchMm": 105.5,
+  "banks": {
+   "right": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "left": [
+    1,
+    3,
+    5,
+    7
+   ]
+  },
+  "source": "lc100-2007-em",
+  "related": {
+   "source": "lc100-1998-ncf",
+   "from": "2UZ-FE without VVT-i, 1998",
+   "fields": [
+    "displacementCc",
+    "strokeMm",
+    "firingOrder",
+    "bankOffsetMm",
+    "borePitchMm"
+   ]
+  }
+ },
+ "sources": {
+  "lc100-2007-em": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, механика двигателя",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, engine mechanical"
+  },
+  "lc100-2007-fu": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, топливо",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, fuel"
+  },
+  "lc100-2007-ec": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, токсичность",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, emission control"
+  },
+  "lc100-2007-it": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, впуск",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, intake"
+  },
+  "lc100-2007-ex": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, выпуск",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, exhaust"
+  },
+  "lc100-2007-co": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, охлаждение",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, cooling"
+  },
+  "lc100-2007-lu": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, смазка",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, lubrication"
+  },
+  "lc100-2007-ig": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, зажигание",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, ignition"
+  },
+  "lc100-2007-st": {
+   "ru": "Руководство Land Cruiser 100, 2007, рынок США, пуск",
+   "en": "Land Cruiser 100 workshop manual, 2007, US market, starting"
+  },
+  "lc100-1998-ncf": {
+   "ru": "Описание новой модели Land Cruiser 100, 1998 (двигатель без VVT-i)",
+   "en": "Land Cruiser 100 new car features, 1998 (engine without VVT-i)"
+  },
+  "toyota-parts": {
+   "ru": "Каталог запчастей Toyota, UZJ100",
+   "en": "Toyota parts catalogue, UZJ100"
+  }
+ }
+}

@@ -1,0 +1,8570 @@
+[
+ {
+  "kind": "engine-cover",
+  "layer": "cover",
+  "unit": "cover",
+  "step": 1,
+  "name": {
+   "ru": "Декоративная крышка двигателя",
+   "en": "V-bank cover"
+  },
+  "purpose": {
+   "ru": "Закрывает впуск и проводку сверху, глушит шум впуска и форсунок. На ней надпись V8 4700.",
+   "en": "Covers the intake and the wiring from above and dampens the noise of the intake and the injectors. It bears the words V8 4700."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "11209-50210",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайки",
+     "en": "Bolts and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-connector",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 1,
+  "name": {
+   "ru": "Воздуховод к дроссельному узлу",
+   "en": "Intake air connector pipe"
+  },
+  "purpose": {
+   "ru": "Ведёт воздух от воздушного фильтра к дроссельному узлу. Пустые короба на нём глушат шум впуска.",
+   "en": "Leads the air from the air cleaner to the throttle body. The empty boxes on it dampen the noise of the intake."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "17875-50330",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "5,0",
+    "unit": "N·m",
+    "source": "lc100-2007-ig",
+    "status": "conflict",
+    "for": "Болт",
+    "note": {
+     "ru": "На большинстве чертежей",
+     "en": "On most of the drawings"
+    }
+   },
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "conflict",
+    "for": "Болт",
+    "note": {
+     "ru": "На чертеже датчиков VVT-i",
+     "en": "On the drawing of the VVT sensors"
+    }
+   },
+   {
+    "value": "5,0",
+    "unit": "N·m",
+    "source": "lc100-2007-ig",
+    "status": "confirmed",
+    "for": {
+     "ru": "Хомут",
+     "en": "Clamp"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pcv-hoses",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 2,
+  "name": {
+   "ru": "Шланги вентиляции картера",
+   "en": "Ventilation hoses"
+  },
+  "purpose": {
+   "ru": "Один ведёт картерные газы от клапана вентиляции во впуск, другой соединяет двигатель с воздуховодом.",
+   "en": "One leads the crankcase gases from the ventilation valve into the intake, the other joins the engine to the air connector."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "12261-50070",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "12262-50080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "purge-hose",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 3,
+  "name": {
+   "ru": "Шланг продувки адсорбера",
+   "en": "Purge hose"
+  },
+  "purpose": {
+   "ru": "Ведёт пары топлива от клапана продувки во впуск за дроссельной заслонкой.",
+   "en": "Leads the fuel vapour from the purge valve into the intake behind the throttle."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23829-50161",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "purge-valve",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 4,
+  "name": {
+   "ru": "Клапан продувки адсорбера",
+   "en": "Purge VSV"
+  },
+  "purpose": {
+   "ru": "Пускает во впуск пары топлива, собранные адсорбером.",
+   "en": "Lets the fuel vapour collected in the canister into the intake."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "25860-50160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "18",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pulsation-damper",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 5,
+  "name": {
+   "ru": "Гаситель пульсаций топлива",
+   "en": "Fuel pressure pulsation damper"
+  },
+  "purpose": {
+   "ru": "Сглаживает толчки давления топлива, которые возникают, когда открываются форсунки. Он же служит болтом топливного шланга.",
+   "en": "Evens out the pulses of the fuel pressure that come from the opening injectors. It is also the bolt of the fuel hose."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23270-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "23270-50011",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "33",
+    "unit": "N·m",
+    "source": "lc100-2007-fu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Со спецключом-удлинителем",
+     "en": "With the special tool"
+    }
+   },
+   {
+    "value": "39",
+    "unit": "N·m",
+    "source": "lc100-2007-fu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Без спецключа",
+     "en": "Without the special tool"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-main-hose",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 6,
+  "name": {
+   "ru": "Топливный шланг подачи",
+   "en": "Fuel main hose"
+  },
+  "purpose": {
+   "ru": "Подводит топливо под давлением к левой рампе.",
+   "en": "Brings the fuel under pressure to the left delivery pipe."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23271-50180",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pulsation-damper-gasket",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 7,
+  "name": {
+   "ru": "Прокладки гасителя пульсаций",
+   "en": "Pulsation damper gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют топливный шланг сверху и снизу. При каждой сборке ставят новые.",
+   "en": "Seal the fuel hose from above and below. New ones go in every time."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23232-41081",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "upper",
+    "listed": true
+   },
+   {
+    "value": "90430-12026",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "lower",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-return-pipe",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 8,
+  "name": {
+   "ru": "Трубка возврата топлива",
+   "en": "Fuel return pipe"
+  },
+  "purpose": {
+   "ru": "Отводит лишнее топливо от регулятора давления обратно в бак.",
+   "en": "Takes the spare fuel from the pressure regulator back to the tank."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23803-50130",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "23803-50131",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-fu",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-pressure-regulator",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 9,
+  "name": {
+   "ru": "Регулятор давления топлива",
+   "en": "Fuel pressure regulator"
+  },
+  "purpose": {
+   "ru": "Держит нужное давление топлива в рампах и отправляет лишнее обратно в бак. Стоит на правой рампе.",
+   "en": "Keeps the fuel in the delivery pipes at the right pressure and sends the rest back to the tank. It stands on the right delivery pipe."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23280-50050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-fu",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-pressure-regulator-o-ring",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 10,
+  "name": {
+   "ru": "Уплотнительное кольцо регулятора давления",
+   "en": "Pressure regulator O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет регулятор в топливной рампе.",
+   "en": "Seals the regulator in the delivery pipe."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "90301-07037",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-tube-bolt",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 11,
+  "name": {
+   "ru": "Полые болты передней топливной трубки",
+   "en": "Union bolts of the front fuel pipe"
+  },
+  "purpose": {
+   "ru": "Крепят концы трубки к рампам. Топливо идёт через сам болт.",
+   "en": "Fix the ends of the pipe to the delivery pipes. The fuel flows through the bolt itself."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "90401-12023",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "39",
+    "unit": "N·m",
+    "source": "lc100-2007-fu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Полый болт",
+     "en": "Eye bolt"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-tube",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 12,
+  "name": {
+   "ru": "Соединительная трубка топливных рамп",
+   "en": "Front fuel pipe"
+  },
+  "purpose": {
+   "ru": "Соединяет левую и правую рампы спереди двигателя.",
+   "en": "Joins the left and right delivery pipes at the front of the engine."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23801-50070",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05..2006-06"
+   },
+   {
+    "value": "23801-50071",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05.."
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-fu",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fuel-tube-gasket",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 13,
+  "name": {
+   "ru": "Прокладки передней топливной трубки",
+   "en": "Front fuel pipe gaskets"
+  },
+  "purpose": {
+   "ru": "Шайбы по обе стороны каждого наконечника трубки. При каждой сборке ставят новые.",
+   "en": "Washers on both sides of each end of the pipe. New ones go in every time."
+  },
+  "qty": 4,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "90430-12026",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "delivery-pipe-r",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 14,
+  "name": {
+   "ru": "Топливная рампа, правая",
+   "en": "Fuel delivery pipe, right"
+  },
+  "purpose": {
+   "ru": "Подводит топливо под давлением к форсункам цилиндров 2, 4, 6 и 8.",
+   "en": "Brings fuel under pressure to the injectors of cylinders 2, 4, 6 and 8."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23807-50080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "21",
+    "unit": "N·m",
+    "source": "lc100-2007-fu",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "delivery-pipe-l",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 15,
+  "name": {
+   "ru": "Топливная рампа, левая",
+   "en": "Fuel delivery pipe, left"
+  },
+  "purpose": {
+   "ru": "Подводит топливо под давлением к форсункам цилиндров 1, 3, 5 и 7.",
+   "en": "Brings fuel under pressure to the injectors of cylinders 1, 3, 5 and 7."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23808-50070",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "21",
+    "unit": "N·m",
+    "source": "lc100-2007-fu",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "injector",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 16,
+  "name": {
+   "ru": "Топливная форсунка",
+   "en": "Fuel injector"
+  },
+  "purpose": {
+   "ru": "Впрыскивает топливо к впускным клапанам. Своя на каждый цилиндр.",
+   "en": "Sprays fuel at the intake valves. One to each cylinder."
+  },
+  "qty": 8,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23209-50080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "injector-o-rings",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 17,
+  "name": {
+   "ru": "Уплотнительные кольца форсунок",
+   "en": "Injector O-rings"
+  },
+  "purpose": {
+   "ru": "Уплотняют верх форсунки в топливной рампе.",
+   "en": "Seal the top of the injector in the delivery pipe."
+  },
+  "qty": 8,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "90301-07024",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05..2006-07"
+   },
+   {
+    "value": "90301-07037",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-07.."
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "injector-insulator",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 18,
+  "name": {
+   "ru": "Изоляторы форсунок",
+   "en": "Injector insulators"
+  },
+  "purpose": {
+   "ru": "Кольца под форсунками: уплотняют их в коллекторе и глушат шум.",
+   "en": "Rings under the injectors: seal them in the manifold and dampen their noise."
+  },
+  "qty": 8,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "23291-41010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "delivery-pipe-insulator",
+  "layer": "intake",
+  "unit": "fuel",
+  "step": 19,
+  "name": {
+   "ru": "Втулки топливных рамп",
+   "en": "Delivery pipe spacers"
+  },
+  "purpose": {
+   "ru": "Стоят между рампами и коллектором у гаек крепления.",
+   "en": "Stand between the delivery pipes and the manifold at the fixing nuts."
+  },
+  "qty": 4,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "none",
+   "source": "lc100-2007-fu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "throttle-water-hose",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 20,
+  "name": {
+   "ru": "Шланги подогрева дроссельного узла",
+   "en": "Water by-pass hoses of the throttle body"
+  },
+  "purpose": {
+   "ru": "Подводят охлаждающую жидкость к дроссельному узлу и отводят обратно: он прогревается и не обмерзает.",
+   "en": "Bring coolant to the throttle body and take it back, which warms it and keeps ice away."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "16295-50110",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-cover-bracket",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 21,
+  "name": {
+   "ru": "Кронштейн крышки у дроссельного узла",
+   "en": "Throttle body cover bracket"
+  },
+  "purpose": {
+   "ru": "Небольшая стойка на впускном коллекторе, на неё опирается декоративная крышка.",
+   "en": "Small stay on the intake manifold that carries the V-bank cover."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-it",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "harness-bracket",
+  "layer": "intake",
+  "unit": "wiring",
+  "step": 22,
+  "name": {
+   "ru": "Кронштейн жгута на впускном коллекторе",
+   "en": "Wire bracket on the intake manifold"
+  },
+  "purpose": {
+   "ru": "Держит жгут проводов двигателя у коллектора.",
+   "en": "Holds the wiring of the engine at the manifold."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": null,
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-it",
+    "status": "conflict",
+    "for": "Болт",
+    "note": {
+     "ru": "В главе о впуске",
+     "en": "In the chapter on intake"
+    }
+   },
+   {
+    "value": "8,2",
+    "unit": "N·m",
+    "source": "lc100-2007-st",
+    "status": "conflict",
+    "for": "Болт",
+    "note": {
+     "ru": "В главе о пуске",
+     "en": "In the chapter on starting"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vic-solenoid-wire",
+  "layer": "intake",
+  "unit": "wiring",
+  "step": 23,
+  "name": {
+   "ru": "Провод клапана изменяемого впуска",
+   "en": "VSV wire (ACIS)"
+  },
+  "purpose": {
+   "ru": "Короткий провод с кронштейном: соединяет клапан под коллектором с жгутом двигателя.",
+   "en": "Short wire with a bracket that joins the valve under the manifold to the wiring of the engine."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "25860-50170",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-it",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "throttle-body",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 24,
+  "name": {
+   "ru": "Дроссельный узел",
+   "en": "Throttle body"
+  },
+  "purpose": {
+   "ru": "Заслонкой с электроприводом регулирует, сколько воздуха идёт в двигатель.",
+   "en": "Controls how much air goes into the engine with a flap turned by a motor."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "22030-50200",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "throttle-gasket",
+  "layer": "intake",
+  "unit": "plenum",
+  "step": 25,
+  "name": {
+   "ru": "Прокладка дроссельного узла",
+   "en": "Throttle body gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет дроссель на впускном коллекторе.",
+   "en": "Seals the throttle body on the intake manifold."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "22271-50050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "none",
+   "source": "toyota-parts",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "inlet-manifold",
+  "layer": "intake",
+  "unit": "manifold",
+  "step": 26,
+  "name": {
+   "ru": "Впускной коллектор",
+   "en": "Intake manifold"
+  },
+  "purpose": {
+   "ru": "Раздаёт воздух от дросселя по восьми цилиндрам. Длину впуска внутри него меняет заслонка. Состоит из верхней и нижней частей, снимается целиком.",
+   "en": "Shares the air from the throttle among the eight cylinders. A valve inside changes the length of the intake. It has an upper and a lower part and comes off in one piece."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "17120-50011",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05..2006-07"
+   },
+   {
+    "value": "17120-50020",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05.."
+   }
+  ],
+  "torque": [
+   {
+    "value": "18",
+    "unit": "N·m",
+    "source": "lc100-2007-it",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайки",
+     "en": "Bolts and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vic-solenoid",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 26,
+  "name": {
+   "ru": "Электромагнитный клапан изменяемого впуска",
+   "en": "Vacuum switching valve (ACIS)"
+  },
+  "purpose": {
+   "ru": "По команде блока управления подаёт разрежение на привод заслонки в коллекторе и меняет длину впуска. Стоит под коллектором сзади.",
+   "en": "Sends vacuum to the actuator of the valve in the manifold when the control unit says so, and so changes the length of the intake. It stands under the manifold at the rear."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "25860-50170",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-it",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vacuum-hoses",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 26,
+  "name": {
+   "ru": "Вакуумные шланги",
+   "en": "Vacuum hoses"
+  },
+  "purpose": {
+   "ru": "Тонкие шланги от коллектора к клапанам и регулятору давления топлива.",
+   "en": "Thin hoses from the manifold to the valves and the fuel pressure regulator."
+  },
+  "qty": null,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "17340-50020",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05..2006-10"
+   },
+   {
+    "value": "17340-50030",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05.."
+   },
+   {
+    "value": "90447-08166",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "90447-08174",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "90999-92002",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-solenoid",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 26,
+  "name": {
+   "ru": "Блок клапанов управления подачей воздуха",
+   "en": "Vacuum control valve set (air injection)"
+  },
+  "purpose": {
+   "ru": "Два электромагнитных клапана на коллекторе справа: открывают разрежением воздушные клапаны у выпускных коллекторов.",
+   "en": "Two solenoid valves on the right of the manifold: they open the air valves of the exhaust manifolds by vacuum."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "25804-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "inlet-manifold-gasket",
+  "layer": "intake",
+  "unit": "manifold",
+  "step": 27,
+  "name": {
+   "ru": "Прокладки впускного коллектора",
+   "en": "Intake manifold gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют впускной коллектор на головках. Каждая уплотняет сразу четыре канала.",
+   "en": "Seal the intake manifold on the heads. Each one seals four ports."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "17171-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-it",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-tube-r",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 28,
+  "name": {
+   "ru": "Трубка подачи воздуха в выпуск, правая",
+   "en": "No. 3 air tube, right"
+  },
+  "purpose": {
+   "ru": "Ведёт воздух от клапана к правому выпускному коллектору.",
+   "en": "Leads the air from the valve to the right exhaust manifold."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "17304-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "10",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайки",
+     "en": "Bolts and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-tube-l",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 29,
+  "name": {
+   "ru": "Трубка подачи воздуха в выпуск, левая",
+   "en": "No. 3 air tube, left"
+  },
+  "purpose": {
+   "ru": "Ведёт воздух от клапана к левому выпускному коллектору.",
+   "en": "Leads the air from the valve to the left exhaust manifold."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "17363-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "10",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайки",
+     "en": "Bolts and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-port-gasket",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 30,
+  "name": {
+   "ru": "Прокладки воздушных трубок у коллекторов",
+   "en": "Air tube gaskets at the exhaust manifolds"
+  },
+  "purpose": {
+   "ru": "Уплотняют трубки на выпускных коллекторах.",
+   "en": "Seal the tubes on the exhaust manifolds."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "17376-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-tube-gasket",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 31,
+  "name": {
+   "ru": "Прокладки воздушных трубок у клапанов",
+   "en": "Air tube gaskets at the valves"
+  },
+  "purpose": {
+   "ru": "Уплотняют трубки на воздушных клапанах.",
+   "en": "Seal the tubes on the air valves."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "17377-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-valve",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 32,
+  "name": {
+   "ru": "Воздушные клапаны у выпускных коллекторов",
+   "en": "No. 2 air switching valves"
+  },
+  "purpose": {
+   "ru": "Пропускают воздух к выпускным коллекторам и не пускают отработавшие газы назад. Стоят сзади, на заднем водяном патрубке.",
+   "en": "Let the air through to the exhaust manifolds and keep the exhaust gas from coming back. They stand at the rear, on the rear water joint."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "25720-50010",
+    "source": "toyota-parts",
+    "status": "related",
+    "for": "right",
+    "listed": true,
+    "dates": "2005-05..2006-11"
+   },
+   {
+    "value": "25720-50011",
+    "source": "toyota-parts",
+    "status": "related",
+    "for": "right",
+    "listed": true,
+    "dates": "2005-05.."
+   },
+   {
+    "value": "25720-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "10",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-valve-gasket",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 33,
+  "name": {
+   "ru": "Прокладки воздушных клапанов",
+   "en": "No. 2 air switching valve gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют клапаны на заднем водяном патрубке.",
+   "en": "Seal the valves on the rear water joint."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "17377-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-hoses",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 34,
+  "name": {
+   "ru": "Шланги воздушного насоса",
+   "en": "Air hoses of the air pump"
+  },
+  "purpose": {
+   "ru": "Один соединяет насос с его клапаном, другой ведёт воздух дальше, к задним клапанам.",
+   "en": "One joins the pump to its valve, the other takes the air on to the valves at the rear."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "17341-50180",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "17342-50180",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-pressure-sensor",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 35,
+  "name": {
+   "ru": "Датчик давления воздуха",
+   "en": "Air injection pressure sensor"
+  },
+  "purpose": {
+   "ru": "Проверяет, что насос подаёт воздух.",
+   "en": "Checks that the pump delivers air."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "89421-71010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "5,0",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-switching-valve",
+  "layer": "intake",
+  "unit": "emission",
+  "step": 36,
+  "name": {
+   "ru": "Клапан воздушного насоса",
+   "en": "Air switching valve"
+  },
+  "purpose": {
+   "ru": "Открывает и закрывает подачу воздуха от насоса.",
+   "en": "Opens and shuts the air supply from the pump."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "25704-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "25710-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   },
+   {
+    "value": "25710-50021",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-pump",
+  "layer": "accessories",
+  "unit": "emission",
+  "step": 35,
+  "name": {
+   "ru": "Насос подачи воздуха в выпуск",
+   "en": "Air pump"
+  },
+  "purpose": {
+   "ru": "Сразу после холодного пуска подаёт воздух в выпускные коллекторы, чтобы нейтрализаторы быстрее прогрелись. Стоит в развале блока под впускным коллектором. На машинах не для США его может не быть.",
+   "en": "Blows air into the exhaust manifolds right after a cold start, so that the catalytic converters warm up sooner. It stands in the valley of the block under the intake manifold. Cars not made for the US may not have it."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "17610-0C010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "17600-0F010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-injection-bracket",
+  "layer": "accessories",
+  "unit": "emission",
+  "step": 36,
+  "name": {
+   "ru": "Кронштейн воздушного насоса",
+   "en": "Air pump bracket"
+  },
+  "purpose": {
+   "ru": "Плита, на которой насос и его клапан стоят в развале блока.",
+   "en": "Plate on which the pump and its valve stand in the valley of the block."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "17314-0F010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайки",
+     "en": "Bolts and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fan",
+  "layer": "accessories",
+  "unit": "fan",
+  "step": 1,
+  "name": {
+   "ru": "Вентилятор охлаждения",
+   "en": "Cooling fan"
+  },
+  "purpose": {
+   "ru": "Тянет воздух через радиатор, когда машина стоит или едет медленно.",
+   "en": "Draws air through the radiator when the car stands still or moves slowly."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16361-50170",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "8,5",
+    "unit": "N·m",
+    "source": "lc100-2007-co",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-co",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fan-clutch",
+  "layer": "accessories",
+  "unit": "fan",
+  "step": 2,
+  "name": {
+   "ru": "Вискомуфта вентилятора",
+   "en": "Fluid coupling"
+  },
+  "purpose": {
+   "ru": "Соединяет вентилятор со шкивом через вязкую жидкость: чем горячее радиатор, тем быстрее крутится вентилятор.",
+   "en": "Couples the fan to its pulley through a viscous fluid: the hotter the radiator, the faster the fan turns."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16210-50101",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "16210-50102",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "29",
+    "unit": "N·m",
+    "source": "lc100-2007-co",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-co",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "drive-belt",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 3,
+  "name": {
+   "ru": "Ремень навесного оборудования",
+   "en": "Drive belt"
+  },
+  "purpose": {
+   "ru": "Один ремень крутит от коленвала вентилятор, генератор, насос гидроусилителя и компрессор кондиционера.",
+   "en": "One belt drives the fan, the alternator, the steering pump and the air conditioning compressor from the crankshaft."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90916-02585",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fan-pulley",
+  "layer": "accessories",
+  "unit": "fan",
+  "step": 4,
+  "name": {
+   "ru": "Шкив вентилятора",
+   "en": "Fan pulley"
+  },
+  "purpose": {
+   "ru": "Передаёт вращение от ремня на вискомуфту.",
+   "en": "Passes the drive of the belt to the fluid coupling."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16371-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-co",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ps-pump",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 5,
+  "name": {
+   "ru": "Насос гидроусилителя руля",
+   "en": "Power steering vane pump"
+  },
+  "purpose": {
+   "ru": "Создаёт давление жидкости, которое помогает поворачивать руль.",
+   "en": "Makes the fluid pressure that helps to turn the steering wheel."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "44310-60390",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "17",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "alternator",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 6,
+  "name": {
+   "ru": "Генератор",
+   "en": "Alternator"
+  },
+  "purpose": {
+   "ru": "Питает бортовую сеть и заряжает аккумулятор, пока двигатель работает.",
+   "en": "Feeds the electrical system and charges the battery while the engine runs."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "27060-50360",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "39",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Длинный болт и гайка",
+     "en": "Long bolt and nut"
+    }
+   },
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Вторая гайка",
+     "en": "Second nut"
+    }
+   },
+   {
+    "value": "9,8",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайка провода",
+     "en": "Nut of the terminal"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ac-compressor",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 7,
+  "name": {
+   "ru": "Компрессор кондиционера",
+   "en": "A/C compressor"
+  },
+  "purpose": {
+   "ru": "Сжимает хладагент кондиционера; включается электромагнитной муфтой в шкиве.",
+   "en": "Compresses the refrigerant of the air conditioning; an electromagnetic clutch in the pulley switches it on."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "88320-60681",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "49",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "conflict",
+    "for": "Болт",
+    "note": {
+     "ru": "В главе о механике двигателя",
+     "en": "In the chapter on engine mechanical"
+    }
+   },
+   {
+    "value": "29",
+    "unit": "N·m",
+    "source": "lc100-2007-co",
+    "status": "conflict",
+    "for": "Болт",
+    "note": {
+     "ru": "В главе об охлаждении",
+     "en": "In the chapter on cooling"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ac-compressor-stay",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 8,
+  "name": {
+   "ru": "Опора компрессора кондиционера",
+   "en": "No. 1 compressor stay"
+  },
+  "purpose": {
+   "ru": "Связывает компрессор с кронштейном масляного фильтра.",
+   "en": "Ties the compressor to the oil filter bracket."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "88433-60030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "at the oil filter bracket",
+    "listed": true
+   },
+   {
+    "value": "88433-60040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "at the compressor",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "61",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к компрессору",
+     "en": "Bolt to the compressor"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "air-fuel-sensor",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 12,
+  "name": {
+   "ru": "Датчик состава смеси",
+   "en": "Air fuel ratio sensor"
+  },
+  "purpose": {
+   "ru": "Измеряет кислород в отработавших газах перед нейтрализатором. По нему блок управления подбирает количество топлива. По одному на ряд.",
+   "en": "Measures the oxygen in the exhaust gas ahead of the catalytic converter. By it the control unit sets the amount of fuel. One to a bank."
+  },
+  "qty": 2,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "89467-60020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right",
+    "listed": true
+   },
+   {
+    "value": "89467-71020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "40",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": {
+     "ru": "Со спецключом-удлинителем",
+     "en": "With the special tool"
+    }
+   },
+   {
+    "value": "44",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": {
+     "ru": "Без спецключа",
+     "en": "Without the special tool"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-heat-shield-r",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 13,
+  "name": {
+   "ru": "Теплозащита выпускного коллектора, правая",
+   "en": "No. 1 exhaust manifold heat insulator"
+  },
+  "purpose": {
+   "ru": "Закрывает соседние детали от жара правого коллектора.",
+   "en": "Shields the neighbouring parts from the heat of the right manifold."
+  },
+  "qty": 1,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "17167-50190",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-manifold-r",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 14,
+  "name": {
+   "ru": "Выпускной коллектор, правый",
+   "en": "Exhaust manifold, right"
+  },
+  "purpose": {
+   "ru": "Собирает отработавшие газы цилиндров 2, 4, 6 и 8. Сверху в него входит канал для воздуха от насоса.",
+   "en": "Collects the exhaust gases of cylinders 2, 4, 6 and 8. Along its top runs a passage for the air of the pump."
+  },
+  "qty": 1,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "17104-50210",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "44",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Гайка",
+    "note": {
+     "ru": "Гайки ставят новые",
+     "en": "Fit new nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-heat-shield-l",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 15,
+  "name": {
+   "ru": "Теплозащита выпускного коллектора, левая",
+   "en": "No. 2 exhaust manifold heat insulator"
+  },
+  "purpose": {
+   "ru": "Закрывает соседние детали от жара левого коллектора.",
+   "en": "Shields the neighbouring parts from the heat of the left manifold."
+  },
+  "qty": 1,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "17168-50180",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-manifold-l",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 16,
+  "name": {
+   "ru": "Выпускной коллектор, левый",
+   "en": "Exhaust manifold, left"
+  },
+  "purpose": {
+   "ru": "Собирает отработавшие газы цилиндров 1, 3, 5 и 7. Сверху в него входит канал для воздуха от насоса.",
+   "en": "Collects the exhaust gases of cylinders 1, 3, 5 and 7. Along its top runs a passage for the air of the pump."
+  },
+  "qty": 1,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "17105-50200",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "44",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Гайка",
+    "note": {
+     "ru": "Гайки ставят новые",
+     "en": "Fit new nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "exhaust-gasket",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 17,
+  "name": {
+   "ru": "Прокладки выпускных коллекторов",
+   "en": "Exhaust manifold gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют горячий стык коллекторов с головками.",
+   "en": "Seal the hot joint between the manifolds and the heads."
+  },
+  "qty": 2,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "17173-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-cooler-pipe",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 19,
+  "name": {
+   "ru": "Трубка охлаждения масляного радиатора",
+   "en": "Oil cooler pipe"
+  },
+  "purpose": {
+   "ru": "Ведёт охлаждающую жидкость к масляному радиатору. Привёрнута спереди к левой крышке ремня ГРМ.",
+   "en": "Takes coolant to the oil cooler. Bolted to the front of the left timing belt cover."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "15767-50101",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Колпачковая гайка и болт",
+     "en": "Cap nut and bolt"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "belt-idler",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 20,
+  "name": {
+   "ru": "Обводной ролик ремня",
+   "en": "No. 2 idler pulley"
+  },
+  "purpose": {
+   "ru": "Направляет ремень, чтобы он лучше обхватывал шкивы и не задевал соседние детали.",
+   "en": "Guides the belt so that it wraps the pulleys well and stays clear of its neighbours."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16604-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "39",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "belt-tensioner",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 21,
+  "name": {
+   "ru": "Автоматический натяжитель ремня",
+   "en": "Drive belt tensioner"
+  },
+  "purpose": {
+   "ru": "Пружиной держит ремень натянутым, пока он вытягивается и изнашивается.",
+   "en": "Keeps the belt tight with a spring while it stretches and wears."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16620-0W100",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05..2006-09"
+   },
+   {
+    "value": "16620-0W101",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05.."
+   }
+  ],
+  "torque": [
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт и гайки",
+     "en": "Bolt and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "fan-bracket",
+  "layer": "accessories",
+  "unit": "fan",
+  "step": 22,
+  "name": {
+   "ru": "Кронштейн вентилятора",
+   "en": "Fan bracket"
+  },
+  "purpose": {
+   "ru": "Держит на подшипнике шкив и вентилятор перед двигателем.",
+   "en": "Carries the pulley and the fan ahead of the engine on a bearing."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16307-50012",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт и гайка, головка 12 мм",
+     "en": "Bolt and nut, 12 mm head"
+    }
+   },
+   {
+    "value": "32",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт и гайка, головка 14 мм",
+     "en": "Bolt and nut, 14 mm head"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-pulley-bolt",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 23,
+  "name": {
+   "ru": "Болт шкива коленвала",
+   "en": "Crankshaft damper bolt"
+  },
+  "purpose": {
+   "ru": "Крепит шкив на носке коленвала.",
+   "en": "Fixes the pulley on the nose of the crankshaft."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90109-18003",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "245",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-pulley",
+  "layer": "accessories",
+  "unit": "belt",
+  "step": 24,
+  "name": {
+   "ru": "Шкив коленвала с демпфером",
+   "en": "Crankshaft damper"
+  },
+  "purpose": {
+   "ru": "Отдаёт ремню вращение коленвала, а резиновое кольцо внутри гасит крутильные колебания.",
+   "en": "Gives the belt the turning of the crankshaft, and the rubber ring inside damps its vibration."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13407-50091",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "13407-50090",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-inlet-fitting",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 25,
+  "name": {
+   "ru": "Впускной патрубок охлаждения",
+   "en": "Water inlet"
+  },
+  "purpose": {
+   "ru": "К нему подходит нижний шланг радиатора. За ним стоит термостат.",
+   "en": "The lower radiator hose is fitted to it. The thermostat stands behind it."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16321-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "19",
+    "unit": "N·m",
+    "source": "lc100-2007-co",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-co",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thermostat",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 26,
+  "name": {
+   "ru": "Термостат",
+   "en": "Thermostat"
+  },
+  "purpose": {
+   "ru": "Не пускает жидкость из радиатора, пока двигатель не прогреется. Начинает открываться при 80–84 °C.",
+   "en": "Keeps the coolant of the radiator out until the engine is warm. It starts to open at 80-84 °C."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90916-03100",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05..2006-07"
+   },
+   {
+    "value": "90916-03138",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2006-07.."
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-co",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thermostat-o-ring",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 27,
+  "name": {
+   "ru": "Уплотнительное кольцо термостата",
+   "en": "Thermostat gasket"
+  },
+  "purpose": {
+   "ru": "Надето на край термостата и уплотняет патрубок в корпусе.",
+   "en": "Goes round the rim of the thermostat and seals the water inlet in its housing."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16346-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-co",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-hoses",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 18,
+  "name": {
+   "ru": "Шланги охлаждения двигателя",
+   "en": "Water by-pass hoses"
+  },
+  "purpose": {
+   "ru": "Короткие шланги между корпусом термостата, трубкой и масляным радиатором.",
+   "en": "Short hoses between the thermostat housing, the pipe and the oil cooler."
+  },
+  "qty": null,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16261-50140",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "16281-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "16282-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "15777-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thermostat-case",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 28,
+  "name": {
+   "ru": "Корпус термостата",
+   "en": "Water inlet housing"
+  },
+  "purpose": {
+   "ru": "Здесь встречаются холодная жидкость из радиатора и горячая из двигателя. Отсюда жидкость идёт в водяной насос.",
+   "en": "Cold coolant from the radiator meets the hot coolant of the engine here and goes on into the water pump."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16032-50110",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "18",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thermostat-case-o-ring",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 29,
+  "name": {
+   "ru": "Уплотнительное кольцо корпуса термостата",
+   "en": "Water inlet housing O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык корпуса с передним водяным патрубком.",
+   "en": "Seals the joint of the housing and the front water joint."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "96761-35035",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "coolant-sensor",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 30,
+  "name": {
+   "ru": "Датчик температуры охлаждающей жидкости",
+   "en": "Engine coolant temperature sensor"
+  },
+  "purpose": {
+   "ru": "Сообщает блоку управления температуру двигателя: от неё зависят топливо и зажигание. Стоит в переднем водяном патрубке.",
+   "en": "Tells the control unit how warm the engine is: fuel and ignition depend on it. It sits in the front water joint."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "89422-33030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-outlet-fitting",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 31,
+  "name": {
+   "ru": "Передний водяной патрубок",
+   "en": "Front water by-pass joint"
+  },
+  "purpose": {
+   "ru": "Собирает горячую жидкость из обеих головок и ведёт её к верхнему шлангу радиатора и к термостату.",
+   "en": "Collects the hot coolant of both heads and leads it to the upper radiator hose and to the thermostat."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "16355-50110",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "18",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-outlet-gasket",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 32,
+  "name": {
+   "ru": "Прокладки переднего водяного патрубка",
+   "en": "Front water by-pass joint gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют стыки патрубка с головками.",
+   "en": "Seal the joints between the water joint and the heads."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "16341-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-passage",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 33,
+  "name": {
+   "ru": "Задний водяной патрубок",
+   "en": "Rear water by-pass joint"
+  },
+  "purpose": {
+   "ru": "Соединяет каналы охлаждения двух головок сзади и ведёт горячую жидкость к отопителю.",
+   "en": "Joins the coolant passages of the two heads at the rear and leads the hot coolant to the heater."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "16356-50130",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "18",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-passage-gasket",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 34,
+  "name": {
+   "ru": "Прокладки заднего водяного патрубка",
+   "en": "Rear water by-pass joint gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют стыки патрубка с головками.",
+   "en": "Seal the joints between the water joint and the heads."
+  },
+  "qty": 2,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "16341-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-pipe",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 37,
+  "name": {
+   "ru": "Подводящая труба водяного насоса",
+   "en": "Water by-pass pipe"
+  },
+  "purpose": {
+   "ru": "Лежит в развале блока и возвращает жидкость от отопителя к водяному насосу.",
+   "en": "Lies in the valley of the block and takes the coolant from the heater back to the water pump."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "16206-50170",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "18",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-pipe-o-ring",
+  "layer": "accessories",
+  "unit": "cooling",
+  "step": 38,
+  "name": {
+   "ru": "Уплотнительное кольцо подводящей трубы",
+   "en": "Water by-pass pipe O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет трубу там, где она входит в водяной насос.",
+   "en": "Seals the pipe where it goes into the water pump."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "96761-24019",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "starter",
+  "layer": "accessories",
+  "unit": "units",
+  "step": 39,
+  "name": {
+   "ru": "Стартер",
+   "en": "Starter"
+  },
+  "purpose": {
+   "ru": "Вводит шестерню в зубчатый венец и раскручивает двигатель при пуске. Лежит в развале блока под впускным коллектором.",
+   "en": "Pushes its pinion into the ring gear and spins the engine to start it. It lies in the valley of the block under the intake manifold."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "28100-50101",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "39",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   },
+   {
+    "value": "9,8",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Гайка провода",
+     "en": "Nut of the terminal"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "dipstick",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 9,
+  "name": {
+   "ru": "Масляный щуп",
+   "en": "Oil level gauge"
+  },
+  "purpose": {
+   "ru": "Показывает уровень масла в поддоне.",
+   "en": "Shows the level of the oil in the pan."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "15301-50080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "dipstick-guide",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 10,
+  "name": {
+   "ru": "Направляющая масляного щупа",
+   "en": "Oil dipstick guide"
+  },
+  "purpose": {
+   "ru": "Ведёт щуп от верха двигателя в масляный поддон. Проходит слева от двигателя.",
+   "en": "Leads the dipstick from the top of the engine into the oil pan. It runs along the left side of the engine."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "11452-50121",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "15",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "dipstick-o-rings",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 11,
+  "name": {
+   "ru": "Уплотнительное кольцо направляющей щупа",
+   "en": "Oil dipstick guide O-ring"
+  },
+  "purpose": {
+   "ru": "Не выпускает масло там, где направляющая входит в поддон.",
+   "en": "Keeps the oil in where the guide enters the oil pan."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "96721-19010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "ignition-coil",
+  "layer": "accessories",
+  "unit": "ignition",
+  "step": 40,
+  "name": {
+   "ru": "Катушка зажигания",
+   "en": "Ignition coil"
+  },
+  "purpose": {
+   "ru": "Делает из напряжения бортовой сети высокое напряжение для искры. Своя катушка на каждую свечу.",
+   "en": "Turns the voltage of the car into the high voltage of the spark. Every plug has its own coil."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "90919-02249",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "90919-02259",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ig",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "spark-plug",
+  "layer": "accessories",
+  "unit": "ignition",
+  "step": 41,
+  "name": {
+   "ru": "Свеча зажигания",
+   "en": "Spark plug"
+  },
+  "purpose": {
+   "ru": "Поджигает смесь в цилиндре искрой.",
+   "en": "Lights the mixture in the cylinder with a spark."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "90919-01210",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "17,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Свеча"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ig",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-hanger",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 42,
+  "name": {
+   "ru": "Подъёмная проушина, задняя",
+   "en": "Engine hanger, rear"
+  },
+  "purpose": {
+   "ru": "За неё двигатель цепляют, когда вынимают его из машины. Стоит сзади на правой головке, со стороны развала.",
+   "en": "The engine is hooked here when it is lifted out of the car. It stands at the rear of the right head, on the side of the valley."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "12281-50050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "37",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-hanger-front",
+  "layer": "accessories",
+  "unit": "exhaust",
+  "step": 43,
+  "name": {
+   "ru": "Подъёмная проушина, передняя",
+   "en": "Engine hanger, front"
+  },
+  "purpose": {
+   "ru": "Вторая точка, за которую двигатель поднимают. Стоит спереди на левой головке, со стороны развала.",
+   "en": "The second point by which the engine is lifted. It stands at the front of the left head, on the side of the valley."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "12281-50050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "37",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-upper-r",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 1,
+  "name": {
+   "ru": "Верхняя крышка ремня ГРМ, правая",
+   "en": "No. 3 timing belt cover, right"
+  },
+  "purpose": {
+   "ru": "Закрывает правый шкив распредвала от грязи и воды.",
+   "en": "Keeps dirt and water off the right camshaft pulley."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11304-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Колпачковая гайка и болты",
+     "en": "Cap nut and bolts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-upper-l",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 2,
+  "name": {
+   "ru": "Верхняя крышка ремня ГРМ, левая",
+   "en": "No. 3 timing belt cover, left"
+  },
+  "purpose": {
+   "ru": "Закрывает левый шкив распредвала. Через неё проходит провод датчика распредвала.",
+   "en": "Covers the left camshaft pulley. The wire of the camshaft sensor goes through it."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11308-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-gasket",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 3,
+  "name": {
+   "ru": "Прокладки верхних крышек ремня ГРМ",
+   "en": "Timing belt cover gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют край верхних крышек от пыли и воды.",
+   "en": "Seal the rim of the upper covers against dust and water."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": null,
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-center",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 4,
+  "name": {
+   "ru": "Средняя крышка ремня ГРМ",
+   "en": "No. 2 timing belt cover"
+  },
+  "purpose": {
+   "ru": "Закрывает ремень между верхними и нижней крышками.",
+   "en": "Covers the belt between the upper covers and the lower one."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11303-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-lower",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 5,
+  "name": {
+   "ru": "Нижняя крышка ремня ГРМ",
+   "en": "No. 1 timing belt cover"
+  },
+  "purpose": {
+   "ru": "Закрывает ремень вокруг коленвала. По её меткам и канавке на шкиве выставляют первый цилиндр.",
+   "en": "Covers the belt round the crankshaft. The first cylinder is set by its marks and the groove of the pulley."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11302-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-spacer",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 6,
+  "name": {
+   "ru": "Вставка крышки ремня ГРМ",
+   "en": "Timing belt cover spacer"
+  },
+  "purpose": {
+   "ru": "Закрывает щель сбоку от нижней крышки.",
+   "en": "Closes the gap beside the lower cover."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11348-50011",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-spacer-gasket",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 7,
+  "name": {
+   "ru": "Прокладка вставки крышки ремня ГРМ",
+   "en": "Timing belt cover spacer gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет вставку крышки.",
+   "en": "Seals the spacer of the cover."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11338-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-sensor",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 8,
+  "name": {
+   "ru": "Датчик положения коленвала",
+   "en": "Crankshaft position sensor"
+  },
+  "purpose": {
+   "ru": "Читает зубья диска на коленвале и определяет его положение и обороты. По нему управляются зажигание и впрыск.",
+   "en": "Reads the teeth of the disc on the crankshaft, its position and speed. Ignition and injection follow it."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "90919-05035",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "none",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-sensing-blade",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 9,
+  "name": {
+   "ru": "Задающий диск датчика коленвала",
+   "en": "Crankshaft position sensor plate"
+  },
+  "purpose": {
+   "ru": "Зубчатый диск перед шестернёй коленвала, его зубья видит датчик.",
+   "en": "Toothed disc ahead of the crankshaft pulley; the sensor sees its teeth."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "19315-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-tensioner",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 10,
+  "name": {
+   "ru": "Гидронатяжитель ремня ГРМ",
+   "en": "Timing belt tensioner"
+  },
+  "purpose": {
+   "ru": "Штоком давит на кронштейн натяжного ролика и держит ремень натянутым.",
+   "en": "Its rod pushes the bracket of the idler and keeps the belt tight."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "13540-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "26",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-tensioner-boot",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 11,
+  "name": {
+   "ru": "Пыльник гидронатяжителя",
+   "en": "Tensioner dust boot"
+  },
+  "purpose": {
+   "ru": "Защищает шток натяжителя от грязи.",
+   "en": "Keeps dirt off the rod of the tensioner."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "13553-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-belt",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 12,
+  "name": {
+   "ru": "Ремень ГРМ",
+   "en": "Timing belt"
+  },
+  "purpose": {
+   "ru": "Крутит от коленвала оба впускных распредвала и водяной насос. Если он порвётся, поршни могут ударить по клапанам.",
+   "en": "Drives both intake camshafts and the water pump from the crankshaft. If it breaks, the pistons can hit the valves."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13568-59095",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sensor",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 13,
+  "name": {
+   "ru": "Датчик положения распредвала",
+   "en": "Camshaft position sensor"
+  },
+  "purpose": {
+   "ru": "По левому шкиву распредвала определяет, на каком такте находится первый цилиндр.",
+   "en": "Reads the left camshaft pulley and so knows on which stroke the first cylinder is."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "19300-50010",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05..2006-10"
+   },
+   {
+    "value": "19300-50011",
+    "source": "toyota-parts",
+    "status": "related",
+    "listed": true,
+    "dates": "2005-05.."
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sprocket-bolt",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 14,
+  "name": {
+   "ru": "Болт шкива распредвала",
+   "en": "Camshaft timing pulley bolt"
+  },
+  "purpose": {
+   "ru": "Крепят шкив к фазовращателю, по четыре на шкив.",
+   "en": "Fix the pulley to the VVT-i controller, four to a pulley."
+  },
+  "qty": 8,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90110-06009",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "8,1",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sprocket",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 15,
+  "name": {
+   "ru": "Шкив распредвала",
+   "en": "Camshaft timing pulley"
+  },
+  "purpose": {
+   "ru": "Зубчатый шкив, через который ремень крутит фазовращатель и впускной распредвал. Левый и правый разные.",
+   "en": "Toothed pulley through which the belt turns the VVT-i controller and the intake camshaft. The left and the right one differ."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13523-50060",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right",
+    "listed": true
+   },
+   {
+    "value": "13056-50050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-rear-inner-l",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 16,
+  "name": {
+   "ru": "Задняя крышка ремня ГРМ, левая малая",
+   "en": "No. 2 rear timing belt plate, left"
+  },
+  "purpose": {
+   "ru": "Узкая дуга за левым шкивом, дополняет заднюю крышку.",
+   "en": "Narrow arc behind the left pulley that completes the rear plate."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11344-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-rear-l",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 17,
+  "name": {
+   "ru": "Задняя крышка ремня ГРМ, левая",
+   "en": "Rear timing belt plate, left"
+  },
+  "purpose": {
+   "ru": "Закрывает ремень сзади у левой головки. На ней метка, по которой ставят шкив.",
+   "en": "Covers the belt from behind at the left head. It bears the mark by which the pulley is set."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11342-50021",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-rear-inner-r",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 18,
+  "name": {
+   "ru": "Задняя крышка ремня ГРМ, правая малая",
+   "en": "No. 2 rear timing belt plate, right"
+  },
+  "purpose": {
+   "ru": "Узкая дуга за правым шкивом, дополняет заднюю крышку.",
+   "en": "Narrow arc behind the right pulley that completes the rear plate."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11343-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-cover-rear-r",
+  "layer": "timing",
+  "unit": "covers",
+  "step": 19,
+  "name": {
+   "ru": "Задняя крышка ремня ГРМ, правая",
+   "en": "Rear timing belt plate, right"
+  },
+  "purpose": {
+   "ru": "Закрывает ремень сзади у правой головки. На ней метка, по которой ставят шкив.",
+   "en": "Covers the belt from behind at the right head. It bears the mark by which the pulley is set."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "11341-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт и шпилька",
+     "en": "Bolt and stud"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "tensioner-pulley",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 20,
+  "name": {
+   "ru": "Натяжной ролик ремня ГРМ",
+   "en": "No. 1 timing belt idler"
+  },
+  "purpose": {
+   "ru": "Прижимается к ремню на качающемся кронштейне, который толкает гидронатяжитель. Ось-болт с шестигранником на 10 мм внутри.",
+   "en": "Presses on the belt from a swinging bracket that the tensioner pushes. Its pivot bolt has a 10 mm internal hexagon."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13505-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "34,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Ось-болт",
+     "en": "Pivot bolt"
+    },
+    "note": {
+     "ru": "Резьбу смазать фиксатором",
+     "en": "Thread locker on the thread"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "timing-idler",
+  "layer": "timing",
+  "unit": "belt",
+  "step": 21,
+  "name": {
+   "ru": "Обводной ролик ремня ГРМ",
+   "en": "No. 2 timing belt idler"
+  },
+  "purpose": {
+   "ru": "Направляет ремень от коленвала к левому шкиву.",
+   "en": "Guides the belt from the crankshaft to the left pulley."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13503-50011",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "34,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-sprocket",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 22,
+  "name": {
+   "ru": "Шестерня ремня ГРМ на коленвале",
+   "en": "Crankshaft timing pulley"
+  },
+  "purpose": {
+   "ru": "Передаёт вращение коленвала на ремень ГРМ.",
+   "en": "Passes the rotation of the crankshaft to the timing belt."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13521-50022",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-key",
+  "layer": "timing",
+  "unit": "sprockets",
+  "step": 23,
+  "name": {
+   "ru": "Шпонка коленвала",
+   "en": "Crankshaft pulley set key"
+  },
+  "purpose": {
+   "ru": "Не даёт шестерне и шкиву провернуться на валу.",
+   "en": "Keeps the timing pulley and the damper from turning on the shaft."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "90280-05005",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-pump",
+  "layer": "timing",
+  "unit": "water-pump",
+  "step": 24,
+  "name": {
+   "ru": "Водяной насос",
+   "en": "Water pump"
+  },
+  "purpose": {
+   "ru": "Гонит охлаждающую жидкость через блок и головки. Его крутит ремень ГРМ, поэтому насос обычно меняют вместе с ремнём.",
+   "en": "Drives the coolant through the block and the heads. The timing belt turns it, so the pump is usually changed together with the belt."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16100-59275",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "16100-59276",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "21",
+    "unit": "N·m",
+    "source": "lc100-2007-co",
+    "status": "confirmed",
+    "for": "Болт"
+   },
+   {
+    "value": "18",
+    "unit": "N·m",
+    "source": "lc100-2007-co",
+    "status": "confirmed",
+    "for": {
+     "ru": "Шпильки и гайка",
+     "en": "Studs and nut"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-co",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-pump-gasket",
+  "layer": "timing",
+  "unit": "water-pump",
+  "step": 25,
+  "name": {
+   "ru": "Прокладка водяного насоса",
+   "en": "Water pump gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык насоса с блоком.",
+   "en": "Seals the joint of the pump and the block."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "16271-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-co",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filler-cap",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 1,
+  "name": {
+   "ru": "Крышка маслозаливной горловины",
+   "en": "Oil filler cap"
+  },
+  "purpose": {
+   "ru": "Закрывает горловину, через которую заливают масло.",
+   "en": "Closes the opening where the engine oil is poured in."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "12180-50031",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filler-housing",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 2,
+  "name": {
+   "ru": "Маслозаливная горловина",
+   "en": "Oil filler cap housing"
+  },
+  "purpose": {
+   "ru": "Высокая горловина на левой клапанной крышке: через неё заливают масло. Стоит на двух шпильках.",
+   "en": "Tall neck on the left cylinder head cover through which the oil is poured in. It stands on two studs."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "12185-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filler-housing-gasket",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 3,
+  "name": {
+   "ru": "Прокладка маслозаливной горловины",
+   "en": "Oil filler housing gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык горловины и клапанной крышки.",
+   "en": "Seals the joint of the filler neck and the cylinder head cover."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "12196-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pcv-valve-cover",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 4,
+  "name": {
+   "ru": "Колпачок клапана вентиляции картера",
+   "en": "Ventilation valve cover"
+  },
+  "purpose": {
+   "ru": "Надет сверху на клапан вентиляции и прикрывает его.",
+   "en": "Sits on top of the ventilation valve and shields it."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "12236-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pcv-valve",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 5,
+  "name": {
+   "ru": "Клапан вентиляции картера",
+   "en": "Ventilation valve"
+  },
+  "purpose": {
+   "ru": "Дозирует, сколько картерных газов уходит во впуск. Ввёрнут в левую головку спереди, рядом с маслозаливной горловиной.",
+   "en": "Meters how much crankcase gas goes into the intake. Screwed into the left head at the front, next to the oil filler neck."
+  },
+  "qty": 1,
+  "direction": "up",
+  "partNumber": [
+   {
+    "value": "12204-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "27",
+    "unit": "N·m",
+    "source": "lc100-2007-ec",
+    "status": "confirmed",
+    "for": "Клапан",
+    "note": {
+     "ru": "Резьбу смазать фиксатором",
+     "en": "Thread locker on the thread"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ec",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-cover-l",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 6,
+  "name": {
+   "ru": "Клапанная крышка, левая",
+   "en": "Cylinder head cover, left"
+  },
+  "purpose": {
+   "ru": "Закрывает распредвалы левой головки и не выпускает масло наружу. Держится на девяти болтах, под каждым уплотнительная шайба.",
+   "en": "Covers the camshafts of the left head and keeps the oil in. Held by nine bolts, each with a seal washer."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11202-50051",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "11202-50080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "6,0",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-cover-r",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 7,
+  "name": {
+   "ru": "Клапанная крышка, правая",
+   "en": "Cylinder head cover, right"
+  },
+  "purpose": {
+   "ru": "Закрывает распредвалы правой головки и не выпускает масло наружу. Держится на девяти болтах, под каждым уплотнительная шайба.",
+   "en": "Covers the camshafts of the right head and keeps the oil in. Held by nine bolts, each with a seal washer."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11201-50041",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "6,0",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rocker-cover-gasket",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 8,
+  "name": {
+   "ru": "Прокладки клапанных крышек",
+   "en": "Cylinder head cover gaskets"
+  },
+  "purpose": {
+   "ru": "Уплотняют стыки крышек и головок, по одной на крышку.",
+   "en": "Seal the joints of the covers and the heads, one to a cover."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11213-50031",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right",
+    "listed": true
+   },
+   {
+    "value": "11214-50011",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "plug-well-seal",
+  "layer": "rocker-covers",
+  "unit": "rocker-covers",
+  "step": 9,
+  "name": {
+   "ru": "Уплотнения свечных колодцев",
+   "en": "Spark plug tube gaskets"
+  },
+  "purpose": {
+   "ru": "Кольца в клапанных крышках вокруг свечных труб: не пускают масло к свечам и катушкам.",
+   "en": "Rings in the cylinder head covers round the spark plug tubes: they keep oil away from the plugs and coils."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11193-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vvt-valve",
+  "layer": "valvetrain",
+  "unit": "vvt",
+  "step": 1,
+  "name": {
+   "ru": "Клапан управления VVT-i",
+   "en": "Camshaft timing oil control valve"
+  },
+  "purpose": {
+   "ru": "По команде блока управления подаёт масло в фазовращатель с одной или с другой стороны. Так впускной распредвал поворачивается раньше или позже. По одному на головку.",
+   "en": "Sends oil to one or the other side of the VVT-i controller when the control unit says so, and so turns the intake camshaft earlier or later. One to a head."
+  },
+  "qty": 2,
+  "direction": "in",
+  "partNumber": [
+   {
+    "value": "15330-50011",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right",
+    "listed": true
+   },
+   {
+    "value": "15340-50011",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vvt-valve-o-ring",
+  "layer": "valvetrain",
+  "unit": "vvt",
+  "step": 2,
+  "name": {
+   "ru": "Уплотнительное кольцо клапана VVT-i",
+   "en": "Oil control valve O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет клапан VVT-i в головке.",
+   "en": "Seals the oil control valve in the head."
+  },
+  "qty": 2,
+  "direction": "out",
+  "partNumber": [
+   {
+    "value": "90099-14137",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vvt-sensor",
+  "layer": "valvetrain",
+  "unit": "vvt",
+  "step": 3,
+  "name": {
+   "ru": "Датчик VVT-i",
+   "en": "VVT sensor"
+  },
+  "purpose": {
+   "ru": "Следит, как повёрнут впускной распредвал, и сообщает блоку управления. По одному на головку, со стороны развала.",
+   "en": "Watches how far the intake camshaft is turned and tells the control unit. One to a head, on the side of the valley."
+  },
+  "qty": 2,
+  "direction": "in",
+  "partNumber": [
+   {
+    "value": "90919-05036",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-ig",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-ig",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "camshaft-cap-front",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 4,
+  "name": {
+   "ru": "Передняя крышка подшипников распредвалов",
+   "en": "Front bearing cap"
+  },
+  "purpose": {
+   "ru": "Одна большая крышка на головку: держит передние концы обоих распредвалов и не даёт им сдвигаться вдоль. Ставится на герметик.",
+   "en": "One large cap to a head: it holds the front ends of both camshafts and keeps them from moving along. It goes on with sealant."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11101-59195",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the head",
+    "listed": true
+   },
+   {
+    "value": "11102-59055",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the head",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Четыре длинных болта",
+     "en": "Four long bolts"
+    },
+    "note": {
+     "ru": "Под болтами новые уплотнительные шайбы, под головку масло не наносить",
+     "en": "New seal washers under the bolts, no oil under the heads"
+    }
+   },
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Два коротких болта",
+     "en": "Two short bolts"
+    },
+    "note": {
+     "ru": "Резьбу и посадочную поверхность чуть смазать маслом",
+     "en": "A light coat of oil on the thread and the seat"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-oil-feed-pipe",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 5,
+  "name": {
+   "ru": "Маслопровод распредвалов",
+   "en": "Camshaft oil feed pipe"
+  },
+  "purpose": {
+   "ru": "Трубка над крышками подшипников: разводит масло между распредвалами. По одной на головку, держится болтами тех же крышек.",
+   "en": "Pipe above the bearing caps that passes oil between the camshafts. One to a head, held by the bolts of the same caps."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "15044-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт",
+    "note": {
+     "ru": "Резьбу и посадочную поверхность чуть смазать маслом",
+     "en": "A light coat of oil on the thread and the seat"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "camshaft-cap",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 6,
+  "name": {
+   "ru": "Крышки подшипников распредвалов",
+   "en": "Camshaft bearing caps"
+  },
+  "purpose": {
+   "ru": "Верхние половины подшипников, по четыре на распредвал. Ставят по меткам, стрелкой вперёд.",
+   "en": "Upper halves of the bearings, four to a camshaft. They go in by their marks, with the arrow to the front."
+  },
+  "qty": 16,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11101-59195",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the head",
+    "listed": true
+   },
+   {
+    "value": "11102-59055",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the head",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "16",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт",
+    "note": {
+     "ru": "Резьбу и посадочную поверхность чуть смазать маслом",
+     "en": "A light coat of oil on the thread and the seat"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-housing-plug",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 7,
+  "name": {
+   "ru": "Передняя заглушка головки",
+   "en": "Camshaft housing plug"
+  },
+  "purpose": {
+   "ru": "Закрывает отверстие в передней стенке головки перед выпускным распредвалом. Ставится на герметик.",
+   "en": "Closes the opening in the front wall of the head ahead of the exhaust camshaft. It goes in with sealant."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11188-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vvt-filter",
+  "layer": "valvetrain",
+  "unit": "vvt",
+  "step": 8,
+  "name": {
+   "ru": "Фильтр клапана VVT-i",
+   "en": "Oil control valve filter"
+  },
+  "purpose": {
+   "ru": "Сетка, которая не пускает частицы из масла в клапан VVT-i. Вставлена в головку под передней крышкой подшипников.",
+   "en": "Mesh that keeps particles in the oil out of the VVT-i valve. It sits in the head under the front bearing cap."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "15678-46020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "semicircular-plug",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 9,
+  "name": {
+   "ru": "Полукруглые заглушки головок",
+   "en": "Semicircular plugs"
+  },
+  "purpose": {
+   "ru": "Закрывают вырезы в задней стенке головки за распредвалами, по две на головку.",
+   "en": "Close the cut-outs in the rear wall of the head behind the camshafts, two to a head."
+  },
+  "qty": 4,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11183-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vvt-plug",
+  "layer": "valvetrain",
+  "unit": "vvt",
+  "step": 11,
+  "name": {
+   "ru": "Пробка фазовращателя",
+   "en": "Screw plug of the timing tube"
+  },
+  "purpose": {
+   "ru": "Закрывает спереди болт фазовращателя, чтобы наружу не шло масло.",
+   "en": "Covers the bolt of the VVT-i controller at the front, so that no oil gets out."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90341-27008",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "15",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Пробка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vvt-plug-washer",
+  "layer": "valvetrain",
+  "unit": "vvt",
+  "step": 12,
+  "name": {
+   "ru": "Уплотнительная шайба пробки фазовращателя",
+   "en": "Seal washer of the screw plug"
+  },
+  "purpose": {
+   "ru": "Уплотняет пробку фазовращателя.",
+   "en": "Seals the screw plug of the VVT-i controller."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90210-25002",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vvt-bolt",
+  "layer": "valvetrain",
+  "unit": "vvt",
+  "step": 13,
+  "name": {
+   "ru": "Болт фазовращателя",
+   "en": "Camshaft timing tube bolt"
+  },
+  "purpose": {
+   "ru": "Крепит фазовращатель к носку впускного распредвала. Внутри шестигранник на 10 мм.",
+   "en": "Fixes the VVT-i controller to the nose of the intake camshaft. It has a 10 mm internal hexagon."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90110-12010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "78",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "vvt-controller",
+  "layer": "valvetrain",
+  "unit": "vvt",
+  "step": 14,
+  "name": {
+   "ru": "Фазовращатель VVT-i",
+   "en": "Camshaft timing tube (VVT-i controller)"
+  },
+  "purpose": {
+   "ru": "Поворачивает впускной распредвал относительно ремня ГРМ давлением масла. Спереди к нему привёрнут шкив ремня, сзади шестерня выпускного распредвала. Четыре болта на корпусе отворачивать нельзя.",
+   "en": "Turns the intake camshaft against the timing belt by oil pressure. The belt pulley is bolted to its front, the gear of the exhaust camshaft to its rear. The four bolts of its body must not be undone."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13050-50021",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-oil-seal",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 15,
+  "name": {
+   "ru": "Сальник распредвала",
+   "en": "Camshaft setting oil seal"
+  },
+  "purpose": {
+   "ru": "Не выпускает масло там, где фазовращатель выходит к ремню ГРМ. По одному на головку.",
+   "en": "Keeps the oil in where the VVT-i controller comes out to the timing belt. One to a head."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90311-71002",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-drive-gear",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 16,
+  "name": {
+   "ru": "Ведущая шестерня распредвалов",
+   "en": "Camshaft drive gear"
+  },
+  "purpose": {
+   "ru": "Косозубая шестерня на фазовращателе: крутит выпускной распредвал от впускного. Цепи здесь нет.",
+   "en": "Helical gear on the VVT-i controller that turns the exhaust camshaft from the intake one. There is no chain here."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13528-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "camshaft-intake-l",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 10,
+  "name": {
+   "ru": "Распредвал впускной, левый",
+   "en": "Camshaft No. 3 (left, intake)"
+  },
+  "purpose": {
+   "ru": "Открывает восемь впускных клапанов цилиндров 1, 3, 5 и 7. Его вращает ремень ГРМ через фазовращатель.",
+   "en": "Opens the eight intake valves of cylinders 1, 3, 5 and 7. The timing belt turns it through the VVT-i controller."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13053-50060",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "camshaft-exhaust-l",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 10,
+  "name": {
+   "ru": "Распредвал выпускной, левый",
+   "en": "Camshaft No. 4 (left, exhaust)"
+  },
+  "purpose": {
+   "ru": "Открывает восемь выпускных клапанов цилиндров 1, 3, 5 и 7. Его шестерня сделана вместе с валом.",
+   "en": "Opens the eight exhaust valves of cylinders 1, 3, 5 and 7. Its gear is one piece with the shaft."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13054-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "camshaft-intake-r",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 10,
+  "name": {
+   "ru": "Распредвал впускной, правый",
+   "en": "Camshaft No. 1 (right, intake)"
+  },
+  "purpose": {
+   "ru": "Открывает восемь впускных клапанов цилиндров 2, 4, 6 и 8. Его вращает ремень ГРМ через фазовращатель.",
+   "en": "Opens the eight intake valves of cylinders 2, 4, 6 and 8. The timing belt turns it through the VVT-i controller."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13501-50060",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "camshaft-exhaust-r",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 10,
+  "name": {
+   "ru": "Распредвал выпускной, правый",
+   "en": "Camshaft No. 2 (right, exhaust)"
+  },
+  "purpose": {
+   "ru": "Открывает восемь выпускных клапанов цилиндров 2, 4, 6 и 8. Его шестерня сделана вместе с валом.",
+   "en": "Opens the eight exhaust valves of cylinders 2, 4, 6 and 8. Its gear is one piece with the shaft."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13502-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-sub-gear",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 13,
+  "name": {
+   "ru": "Подпружиненная шестерня выпускного распредвала",
+   "en": "Camshaft sub-gear"
+  },
+  "purpose": {
+   "ru": "Стоит вплотную к шестерне выпускного распредвала и чуть повёрнута пружиной. Так между зубьями нет зазора и шестерни не стучат.",
+   "en": "Lies against the gear of the exhaust camshaft, turned a little by a spring. It takes up the play between the teeth, so the gears do not rattle."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13529-50900",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-gear-spring",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 14,
+  "name": {
+   "ru": "Пружина шестерни распредвала",
+   "en": "Camshaft gear spring"
+  },
+  "purpose": {
+   "ru": "Разрезное кольцо между двумя шестернями: поворачивает подпружиненную шестерню.",
+   "en": "Split ring between the two gears that turns the sub-gear."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "13579-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-wave-washer",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 12,
+  "name": {
+   "ru": "Волнистая шайба шестерни распредвала",
+   "en": "Wave washer of the sub-gear"
+  },
+  "purpose": {
+   "ru": "Прижимает подпружиненную шестерню к основной.",
+   "en": "Presses the sub-gear against the main gear."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90206-42001",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cam-snap-ring",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 11,
+  "name": {
+   "ru": "Стопорное кольцо шестерни распредвала",
+   "en": "Snap ring of the sub-gear"
+  },
+  "purpose": {
+   "ru": "Держит подпружиненную шестерню и шайбу на распредвале.",
+   "en": "Holds the sub-gear and the washer on the camshaft."
+  },
+  "qty": 2,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90520-41004",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-lifter",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 17,
+  "name": {
+   "ru": "Толкатель клапана",
+   "en": "Valve lifter"
+  },
+  "purpose": {
+   "ru": "Стакан между кулачком и клапаном. Под ним лежит шайба, которой настраивают зазор.",
+   "en": "Cup between the cam and the valve. The shim that sets the clearance lies under it."
+  },
+  "qty": 32,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "13751-50031",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-shim",
+  "layer": "valvetrain",
+  "unit": "camshafts",
+  "step": 18,
+  "name": {
+   "ru": "Регулировочная шайба клапана",
+   "en": "Valve adjusting shim"
+  },
+  "purpose": {
+   "ru": "Задаёт зазор клапана своей толщиной: есть 41 размер, от 2,00 до 2,80 мм. Чтобы её сменить, снимают распредвалы.",
+   "en": "Sets the valve clearance by its thickness: there are 41 sizes from 2.00 to 2.80 mm. The camshafts have to come off to change it."
+  },
+  "qty": 32,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "13753-22020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.000 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.020 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.040 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.060 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22060",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.080 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22070",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.100 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.120 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22090",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.140 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22100",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.160 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22110",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.180 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22120",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.200 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22130",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.220 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22140",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.240 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22150",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.260 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.280 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22170",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.300 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22180",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.320 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22190",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.340 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22200",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.360 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22210",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.380 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22220",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.400 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22230",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.420 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22240",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.440 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22250",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.460 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22260",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.480 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22270",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.500 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22280",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.520 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22290",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.540 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22300",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.560 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22310",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.580 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22320",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.600 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22330",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.620 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22340",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.640 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22350",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.660 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22360",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.680 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22370",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.700 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22380",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.720 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22390",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.740 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22400",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.760 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22410",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.780 mm",
+    "listed": true
+   },
+   {
+    "value": "13753-22420",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "2.800 mm",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "head-bolt",
+  "layer": "heads",
+  "unit": "head",
+  "step": 1,
+  "name": {
+   "ru": "Болт головки блока с шайбой",
+   "en": "Cylinder head bolt and plate washer"
+  },
+  "purpose": {
+   "ru": "Стягивают головку, прокладку и блок, по десять на головку. Сначала затягивают моментом, потом дважды доворачивают на 90°.",
+   "en": "Clamp the head, the gasket and the block together, ten to a head. Tightened to the torque first, then turned twice by 90°."
+  },
+  "qty": 20,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "90910-02132",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "bolt",
+    "listed": true
+   },
+   {
+    "value": "90910-02178",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "bolt",
+    "listed": true
+   },
+   {
+    "value": "90201-10133",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "washer",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "40 → +90° → +90°",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт",
+    "note": {
+     "ru": "Резьбу и посадочную поверхность чуть смазать маслом",
+     "en": "A light coat of oil on the thread and the seat"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "head-l",
+  "layer": "heads",
+  "unit": "head",
+  "step": 2,
+  "name": {
+   "ru": "Головка блока, левая",
+   "en": "Cylinder head, left"
+  },
+  "purpose": {
+   "ru": "Закрывает сверху цилиндры 1, 3, 5 и 7. В ней камеры сгорания, впускные и выпускные каналы, клапаны и два распредвала.",
+   "en": "Closes cylinders 1, 3, 5 and 7 from above. It holds the combustion chambers, the ports, the valves and two camshafts."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11102-59055",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "9,0",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Шпильки впускного коллектора и водяных патрубков",
+     "en": "Studs of the intake manifold and of the water joints"
+    }
+   },
+   {
+    "value": "15",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Шпильки выпускного коллектора",
+     "en": "Studs of the exhaust manifold"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "head-r",
+  "layer": "heads",
+  "unit": "head",
+  "step": 3,
+  "name": {
+   "ru": "Головка блока, правая",
+   "en": "Cylinder head, right"
+  },
+  "purpose": {
+   "ru": "Закрывает сверху цилиндры 2, 4, 6 и 8. В ней камеры сгорания, впускные и выпускные каналы, клапаны и два распредвала.",
+   "en": "Closes cylinders 2, 4, 6 and 8 from above. It holds the combustion chambers, the ports, the valves and two camshafts."
+  },
+  "qty": 1,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11101-59195",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "9,0",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Шпильки впускного коллектора и водяных патрубков",
+     "en": "Studs of the intake manifold and of the water joints"
+    }
+   },
+   {
+    "value": "15",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Шпильки выпускного коллектора",
+     "en": "Studs of the exhaust manifold"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "head-gasket",
+  "layer": "heads",
+  "unit": "head",
+  "step": 4,
+  "name": {
+   "ru": "Прокладка головки блока",
+   "en": "Cylinder head gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык головки и блока: держит газы в цилиндрах и не смешивает масло с охлаждающей жидкостью. Левая помечена буквой L, правая буквой R.",
+   "en": "Seals the joint between the head and the block: holds the gas in the cylinders and keeps oil and coolant apart. The left one is marked L, the right one R."
+  },
+  "qty": 2,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11115-50080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right",
+    "listed": true
+   },
+   {
+    "value": "11116-50070",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "retainer-lock",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 5,
+  "name": {
+   "ru": "Сухари клапана",
+   "en": "Valve keepers"
+  },
+  "purpose": {
+   "ru": "Две половинки входят в канавку стержня и держат тарелку пружины на клапане.",
+   "en": "Two halves fit the groove of the stem and hold the spring retainer on the valve."
+  },
+  "qty": 64,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "90913-03028",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-retainer",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 6,
+  "name": {
+   "ru": "Тарелка клапанной пружины",
+   "en": "Valve spring retainer"
+  },
+  "purpose": {
+   "ru": "Через неё пружина тянет клапан в закрытое положение.",
+   "en": "Through it the spring pulls the valve shut."
+  },
+  "qty": 32,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "13741-50030",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-spring-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 7,
+  "name": {
+   "ru": "Пружина впускного клапана",
+   "en": "Valve spring, intake"
+  },
+  "purpose": {
+   "ru": "Закрывает впускной клапан и прижимает толкатель к кулачку. Одинакова с выпускной.",
+   "en": "Closes the intake valve and keeps the lifter on the cam. The same as the exhaust one."
+  },
+  "qty": 16,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "90501-29059",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-spring-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 8,
+  "name": {
+   "ru": "Пружина выпускного клапана",
+   "en": "Valve spring, exhaust"
+  },
+  "purpose": {
+   "ru": "Закрывает выпускной клапан и прижимает толкатель к кулачку. Одинакова с впускной.",
+   "en": "Closes the exhaust valve and keeps the lifter on the cam. The same as the intake one."
+  },
+  "qty": 16,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "90501-29059",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 9,
+  "name": {
+   "ru": "Впускной клапан",
+   "en": "Intake valve"
+  },
+  "purpose": {
+   "ru": "Впускает в цилиндр топливовоздушную смесь. На цилиндр их два.",
+   "en": "Lets the mixture into the cylinder. Two to a cylinder."
+  },
+  "qty": 16,
+  "direction": "valve-down",
+  "partNumber": [
+   {
+    "value": "13711-50060",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 10,
+  "name": {
+   "ru": "Выпускной клапан",
+   "en": "Exhaust valve"
+  },
+  "purpose": {
+   "ru": "Выпускает из цилиндра отработавшие газы. На цилиндр их два.",
+   "en": "Lets the burnt gases out of the cylinder. Two to a cylinder."
+  },
+  "qty": 16,
+  "direction": "valve-down",
+  "partNumber": [
+   {
+    "value": "13715-50070",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "spring-seat",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 11,
+  "name": {
+   "ru": "Опорная шайба пружины",
+   "en": "Valve spring seat"
+  },
+  "purpose": {
+   "ru": "Шайба под пружиной: защищает головку от износа.",
+   "en": "Washer under the spring: protects the head from wear."
+  },
+  "qty": 32,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "13734-62020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "stem-seal-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 12,
+  "name": {
+   "ru": "Маслосъёмный колпачок, впуск",
+   "en": "Valve stem seal, intake"
+  },
+  "purpose": {
+   "ru": "Не пускает масло по стержню впускного клапана в цилиндр. Серо-коричневый, с выпускным путать нельзя.",
+   "en": "Keeps oil from running down the intake valve stem into the cylinder. Grey-brown, not to be mixed up with the exhaust one."
+  },
+  "qty": 16,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "90913-02113",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "stem-seal-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 13,
+  "name": {
+   "ru": "Маслосъёмный колпачок, выпуск",
+   "en": "Valve stem seal, exhaust"
+  },
+  "purpose": {
+   "ru": "Не пускает масло по стержню выпускного клапана в канал. Чёрно-серый, с впускным путать нельзя.",
+   "en": "Keeps oil from running down the exhaust valve stem into the port. Black-grey, not to be mixed up with the intake one."
+  },
+  "qty": 16,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "90913-02112",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "90913-02111",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-guide-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 14,
+  "name": {
+   "ru": "Направляющая впускного клапана",
+   "en": "Intake valve guide bush"
+  },
+  "purpose": {
+   "ru": "Направляет стержень впускного клапана. Длина 34,5 мм, выступает над головкой на 9,2–9,8 мм.",
+   "en": "Guides the stem of the intake valve. 34.5 mm long, stands 9.2-9.8 mm above the head."
+  },
+  "qty": 16,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "11123-20020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "O/SIZE 0.05",
+    "listed": true
+   },
+   {
+    "value": "11122-20020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "STD",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-guide-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 15,
+  "name": {
+   "ru": "Направляющая выпускного клапана",
+   "en": "Exhaust valve guide bush"
+  },
+  "purpose": {
+   "ru": "Направляет стержень выпускного клапана и отводит от него тепло. Длина 40,5 мм, выступает над головкой на 8,2–8,8 мм.",
+   "en": "Guides the stem of the exhaust valve and takes heat from it. 40.5 mm long, stands 8.2-8.8 mm above the head."
+  },
+  "qty": 16,
+  "direction": "valve",
+  "partNumber": [
+   {
+    "value": "11126-20020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "STD",
+    "listed": true
+   },
+   {
+    "value": "11127-20020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "O/SIZE 0.05",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-seat-intake",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 16,
+  "name": {
+   "ru": "Седло впускного клапана",
+   "en": "Intake valve seat"
+  },
+  "purpose": {
+   "ru": "Твёрдое кольцо, к которому прижимается закрытый впускной клапан. Ширина контакта 1,0–1,4 мм.",
+   "en": "Hard ring that the closed intake valve rests on. Contact width 1.0-1.4 mm."
+  },
+  "qty": 16,
+  "direction": "valve-down",
+  "partNumber": [
+   {
+    "value": "11131-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "STD",
+    "listed": true
+   },
+   {
+    "value": "11132-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "O/SIZE 0.03",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "valve-seat-exhaust",
+  "layer": "heads",
+  "unit": "valves",
+  "step": 17,
+  "name": {
+   "ru": "Седло выпускного клапана",
+   "en": "Exhaust valve seat"
+  },
+  "purpose": {
+   "ru": "Твёрдое кольцо, к которому прижимается закрытый выпускной клапан; через него клапан отдаёт тепло. Ширина контакта 1,0–1,4 мм.",
+   "en": "Hard ring that the closed exhaust valve rests on; the valve gives its heat away through it. Contact width 1.0-1.4 mm."
+  },
+  "qty": 16,
+  "direction": "valve-down",
+  "partNumber": [
+   {
+    "value": "11135-50050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "STD",
+    "listed": true
+   },
+   {
+    "value": "11136-50050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "O/SIZE 0.03",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "plug-tube",
+  "layer": "heads",
+  "unit": "head",
+  "step": 18,
+  "name": {
+   "ru": "Свечная труба",
+   "en": "Spark plug tube"
+  },
+  "purpose": {
+   "ru": "Тонкая труба вокруг свечи и катушки: отделяет их от масла под клапанной крышкой. Запрессована в головку на клею.",
+   "en": "Thin tube round the spark plug and the coil that keeps them apart from the oil under the head cover. Pressed into the head with adhesive."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "11101-59195",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the head",
+    "listed": true
+   },
+   {
+    "value": "11102-59055",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the head",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filter",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 1,
+  "name": {
+   "ru": "Масляный фильтр",
+   "en": "Oil filter"
+  },
+  "purpose": {
+   "ru": "Задерживает грязь и металлическую пыль из масла. Стоит спереди внизу слева, меняют его снизу.",
+   "en": "Catches dirt and metal dust in the oil. It stands low at the front on the left and is changed from below."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "90915-20004",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "17,2",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": "Фильтр: 3/4 оборота после касания кольца"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-cooler-bolt",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 2,
+  "name": {
+   "ru": "Штуцер масляного радиатора",
+   "en": "Union bolt of the oil cooler"
+  },
+  "purpose": {
+   "ru": "Полый болт: держит масляный радиатор, на его конец навёрнут фильтр. Под ним шайба.",
+   "en": "Hollow bolt that holds the oil cooler; the filter is screwed onto its end. There is a washer under it."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": null,
+  "torque": [
+   {
+    "value": "68,6",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Штуцер",
+     "en": "Union"
+    },
+    "note": {
+     "ru": "Резьбу и посадочную поверхность чуть смазать маслом",
+     "en": "A light coat of oil on the thread and the seat"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-cooler",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 3,
+  "name": {
+   "ru": "Масляный радиатор",
+   "en": "Oil cooler"
+  },
+  "purpose": {
+   "ru": "Охлаждает масло жидкостью из системы охлаждения. Стоит между фильтром и его кронштейном.",
+   "en": "Cools the oil with the coolant of the engine. It stands between the filter and its bracket."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "15710-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-cooler-o-rings",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 4,
+  "name": {
+   "ru": "Уплотнительное кольцо масляного радиатора",
+   "en": "Oil cooler O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет радиатор на кронштейне фильтра.",
+   "en": "Seals the cooler on the filter bracket."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "90301-67004",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pressure-switch",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 5,
+  "name": {
+   "ru": "Датчик давления масла",
+   "en": "Engine oil pressure switch"
+  },
+  "purpose": {
+   "ru": "Сообщает приборам давление масла.",
+   "en": "Tells the instruments the oil pressure."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "83520-60050",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "83520-60051",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "15",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Датчик",
+     "en": "Sensor"
+    },
+    "note": {
+     "ru": "Резьбу смазать фиксатором",
+     "en": "Thread locker on the thread"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filter-bracket",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 6,
+  "name": {
+   "ru": "Кронштейн масляного фильтра",
+   "en": "Oil filter bracket"
+  },
+  "purpose": {
+   "ru": "Держит фильтр и масляный радиатор и соединяет их с масляным насосом.",
+   "en": "Holds the filter and the oil cooler and joins them to the oil pump."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "15609-50100",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "18",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайка",
+     "en": "Bolts and nut"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-filter-bracket-gasket",
+  "layer": "lubrication",
+  "unit": "filter",
+  "step": 7,
+  "name": {
+   "ru": "Прокладка кронштейна фильтра",
+   "en": "Oil filter bracket gasket"
+  },
+  "purpose": {
+   "ru": "Уплотняет стык кронштейна фильтра с масляным насосом.",
+   "en": "Seals the joint of the filter bracket and the oil pump."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "15692-50020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "drain-plug",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 8,
+  "name": {
+   "ru": "Сливная пробка с прокладкой",
+   "en": "Drain plug and gasket"
+  },
+  "purpose": {
+   "ru": "Через неё сливают масло. Прокладка не даёт ей подтекать.",
+   "en": "The oil is drained through it. The gasket keeps it from leaking."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "90341-12023",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "plug",
+    "listed": true
+   },
+   {
+    "value": "90430-12031",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "gasket",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "39",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": "Пробка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pan-lower",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 9,
+  "name": {
+   "ru": "Нижняя часть масляного поддона",
+   "en": "Oil pan No. 2"
+  },
+  "purpose": {
+   "ru": "Съёмная ванна внизу поддона, в ней сливная пробка. Ставится на герметик.",
+   "en": "Removable sump at the bottom of the oil pan with the drain plug in it. Goes on with sealant."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "12102-50090",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайки",
+     "en": "Bolts and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "pan-baffle",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 10,
+  "name": {
+   "ru": "Успокоитель масла в поддоне",
+   "en": "Oil pan baffle plate"
+  },
+  "purpose": {
+   "ru": "Не даёт маслу плескаться в поддоне и отходить от маслоприёмника.",
+   "en": "Keeps the oil in the pan from splashing about and away from the oil strainer."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "12121-50100",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайки",
+     "en": "Bolts and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pan",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 11,
+  "name": {
+   "ru": "Масляный поддон, верхняя часть",
+   "en": "Oil pan No. 1"
+  },
+  "purpose": {
+   "ru": "Большая часть поддона под блоком, сзади к ней крепится коробка передач. Болты четырёх видов, ставится на герметик.",
+   "en": "Large part of the pan under the block; the gearbox is bolted to its rear. Four kinds of bolts, goes on with sealant."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "12111-50092",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт с головкой 10 мм",
+     "en": "Bolt with a 10 mm head"
+    }
+   },
+   {
+    "value": "28",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт с головкой 12 мм и гайки",
+     "en": "Bolt with a 12 mm head and nuts"
+    }
+   },
+   {
+    "value": "3,5",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Шпильки нижней части поддона",
+     "en": "Studs of oil pan No. 2"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-strainer",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 12,
+  "name": {
+   "ru": "Маслоприёмник",
+   "en": "Oil strainer"
+  },
+  "purpose": {
+   "ru": "Забирает масло со дна поддона и задерживает крупный мусор.",
+   "en": "Takes the oil from the bottom of the pan and stops coarse dirt."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "15104-50160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "7,5",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болты и гайки",
+     "en": "Bolts and nuts"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-strainer-gasket",
+  "layer": "lubrication",
+  "unit": "pan",
+  "step": 13,
+  "name": {
+   "ru": "Прокладка маслоприёмника",
+   "en": "Oil strainer gasket"
+  },
+  "purpose": {
+   "ru": "Не даёт насосу подсасывать воздух у маслоприёмника.",
+   "en": "Keeps the pump from drawing in air at the oil strainer."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "15147-50011",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "relief-valve",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 14,
+  "name": {
+   "ru": "Редукционный клапан: пробка, пружина, плунжер",
+   "en": "Relief valve: plug, spring and valve"
+  },
+  "purpose": {
+   "ru": "Сбрасывает лишнее давление масла, когда насос даёт больше, чем нужно.",
+   "en": "Lets off the excess oil pressure when the pump gives more than is needed."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "15133-17010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "plug",
+    "listed": true
+   },
+   {
+    "value": "15132-46020",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "spring",
+    "listed": true
+   },
+   {
+    "value": "15131-46040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "plunger",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "49",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": "Пробка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-seal-front",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 15,
+  "name": {
+   "ru": "Передний сальник коленвала",
+   "en": "Oil pump seal"
+  },
+  "purpose": {
+   "ru": "Не выпускает масло там, где коленвал выходит к ремню ГРМ.",
+   "en": "Keeps the oil in where the crankshaft comes out to the timing belt."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "90311-43006",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-case",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 16,
+  "name": {
+   "ru": "Корпус масляного насоса",
+   "en": "Oil pump body"
+  },
+  "purpose": {
+   "ru": "Держит роторы насоса и закрывает блок спереди. Насос стоит прямо на коленвале. Ставится на герметик, болтов восемь.",
+   "en": "Holds the rotors of the pump and closes the block at the front. The pump sits right on the crankshaft. It goes on with sealant and eight bolts."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "15100-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "15,5",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт с головкой 12 мм и болт-шпилька",
+     "en": "Bolt with a 12 mm head and stud bolt"
+    }
+   },
+   {
+    "value": "30,5",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт с головкой 14 мм",
+     "en": "Bolt with a 14 mm head"
+    }
+   },
+   {
+    "value": "15,5",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "conflict",
+    "for": {
+     "ru": "Болт с внутренним шестигранником 6 мм",
+     "en": "Bolt with a 6 mm internal hexagon"
+    },
+    "note": {
+     "ru": "В тексте руководства",
+     "en": "In the text of the manual"
+    }
+   },
+   {
+    "value": "32",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "conflict",
+    "for": {
+     "ru": "Болт с внутренним шестигранником 6 мм",
+     "en": "Bolt with a 6 mm internal hexagon"
+    },
+    "note": {
+     "ru": "На чертеже руководства",
+     "en": "On the drawing of the manual"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-o-rings",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 17,
+  "name": {
+   "ru": "Уплотнительное кольцо масляного насоса",
+   "en": "Oil pump O-ring"
+  },
+  "purpose": {
+   "ru": "Уплотняет масляный канал между насосом и блоком.",
+   "en": "Seals the oil passage between the pump and the block."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "96721-24025",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-cover",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 18,
+  "name": {
+   "ru": "Крышка масляного насоса",
+   "en": "Oil pump cover"
+  },
+  "purpose": {
+   "ru": "Закрывает роторы насоса сзади. Привёрнута к корпусу десятью винтами.",
+   "en": "Closes the rotors of the pump at the rear. Fixed to the body with ten screws."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "15100-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "10",
+    "unit": "N·m",
+    "source": "lc100-2007-lu",
+    "status": "confirmed",
+    "for": {
+     "ru": "Винт",
+     "en": "Screw"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-rotor-outer",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 19,
+  "name": {
+   "ru": "Наружный ротор масляного насоса",
+   "en": "Oil pump driven rotor"
+  },
+  "purpose": {
+   "ru": "Крутится вместе с внутренним ротором. Масло сжимается в зазорах между ними.",
+   "en": "Turns with the inner rotor. The oil is squeezed in the gaps between them."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "15100-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-pump-rotor-inner",
+  "layer": "lubrication",
+  "unit": "pump",
+  "step": 20,
+  "name": {
+   "ru": "Внутренний ротор масляного насоса",
+   "en": "Oil pump drive rotor"
+  },
+  "purpose": {
+   "ru": "Надет на шлицы коленвала и вращается вместе с ним. Вместе с наружным ротором качает масло.",
+   "en": "Sits on the splines of the crankshaft and turns with it. With the outer rotor it pumps the oil."
+  },
+  "qty": 1,
+  "direction": "front",
+  "partNumber": [
+   {
+    "value": "15100-50040",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "whole assembly",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-lu",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod-bolt",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 1,
+  "name": {
+   "ru": "Болт шатуна",
+   "en": "Connecting rod bolt"
+  },
+  "purpose": {
+   "ru": "Стягивает крышку с шатуном. Сначала затягивают моментом, потом доворачивают на 90°.",
+   "en": "Holds the cap to the rod. Tightened to the torque first, then turned by 90°."
+  },
+  "qty": 16,
+  "direction": "bank-down",
+  "partNumber": [
+   {
+    "value": "13265-28010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "24,5 → +90°",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт",
+    "note": {
+     "ru": "Резьбу и посадочную поверхность чуть смазать маслом",
+     "en": "A light coat of oil on the thread and the seat"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod-cap",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 2,
+  "name": {
+   "ru": "Крышка шатуна",
+   "en": "Connecting rod cap"
+  },
+  "purpose": {
+   "ru": "Нижняя половина большой головки шатуна. Вместе с шатуном охватывает шейку коленвала.",
+   "en": "Lower half of the big end. Together with the rod it goes round the crank pin."
+  },
+  "qty": 8,
+  "direction": "bank-down",
+  "partNumber": [
+   {
+    "value": "13201-50032",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "with the rod",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod-bearing",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 3,
+  "name": {
+   "ru": "Вкладыш шатунный (половины)",
+   "en": "Connecting rod bearing halves"
+  },
+  "purpose": {
+   "ru": "Скользящая опора шатуна на шейке коленвала, работает на масляной плёнке.",
+   "en": "Plain bearing of the rod on the crank pin, it runs on a film of oil."
+  },
+  "qty": 16,
+  "direction": "bank-down",
+  "partNumber": [
+   {
+    "value": "13041-50031-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13041-50031-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13041-50031-04",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "MARK 4",
+    "listed": true
+   },
+   {
+    "value": "13041-50031-05",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "MARK 5",
+    "listed": true
+   },
+   {
+    "value": "13041-50031-06",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "MARK 6",
+    "listed": true
+   },
+   {
+    "value": "13041-50031-07",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "MARK 7",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston-ring-1",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 4,
+  "name": {
+   "ru": "Верхнее компрессионное кольцо",
+   "en": "Compression ring No. 1"
+  },
+  "purpose": {
+   "ru": "Верхнее кольцо, держит газы в цилиндре.",
+   "en": "Top ring, keeps the gas in the cylinder."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13011-50160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; STD",
+    "listed": true
+   },
+   {
+    "value": "13011-50161",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; STD",
+    "listed": true
+   },
+   {
+    "value": "13013-50160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13013-50161",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; O/SIZE 0.50",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston-ring-2",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 5,
+  "name": {
+   "ru": "Второе компрессионное кольцо",
+   "en": "Compression ring No. 2"
+  },
+  "purpose": {
+   "ru": "Помогает держать газы и снимает лишнее масло со стенки. Ставят меткой 2R вверх.",
+   "en": "Helps to hold the gas and scrapes oil off the wall. The mark 2R faces up."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13011-50160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; STD",
+    "listed": true
+   },
+   {
+    "value": "13011-50161",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; STD",
+    "listed": true
+   },
+   {
+    "value": "13013-50160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13013-50161",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; O/SIZE 0.50",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "oil-ring",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 6,
+  "name": {
+   "ru": "Маслосъёмное кольцо",
+   "en": "Oil ring"
+  },
+  "purpose": {
+   "ru": "Снимает масло со стенки цилиндра и отводит его обратно в картер. Состоит из расширителя и двух тонких колец.",
+   "en": "Scrapes oil off the cylinder wall and sends it back to the crankcase. Made of an expander and two thin rails."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13011-50160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; STD",
+    "listed": true
+   },
+   {
+    "value": "13011-50161",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; STD",
+    "listed": true
+   },
+   {
+    "value": "13013-50160",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13013-50161",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; O/SIZE 0.50",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "snap-ring",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 7,
+  "name": {
+   "ru": "Стопорное кольцо пальца",
+   "en": "Piston pin snap ring"
+  },
+  "purpose": {
+   "ru": "Не даёт поршневому пальцу выйти и задеть стенку цилиндра.",
+   "en": "Keeps the piston pin from coming out and touching the cylinder wall."
+  },
+  "qty": 16,
+  "direction": "pin",
+  "partNumber": [
+   {
+    "value": "90521-25004",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "90520-22025",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston-pin",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 8,
+  "name": {
+   "ru": "Поршневой палец",
+   "en": "Piston pin"
+  },
+  "purpose": {
+   "ru": "Ось, на которой качается шатун в поршне.",
+   "en": "The axis on which the rod swings in the piston."
+  },
+  "qty": 8,
+  "direction": "pin",
+  "partNumber": [
+   {
+    "value": "13101-50080-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the piston; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "13101-50081-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the piston; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "13101-50080-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the piston; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13101-50081-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the piston; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13101-50080-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the piston; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13101-50081-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the piston; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13103-50080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the piston; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13103-50081",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; with the piston; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13301-50070-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the piston; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "13301-50071-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the piston; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "13301-50070-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the piston; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13301-50071-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the piston; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13301-50070-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the piston; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13301-50071-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the piston; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13303-50070",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the piston; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13303-50071",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; with the piston; O/SIZE 0.50",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "piston",
+  "layer": "pistons",
+  "unit": "pistons",
+  "step": 9,
+  "name": {
+   "ru": "Поршень",
+   "en": "Piston"
+  },
+  "purpose": {
+   "ru": "Принимает давление горящей смеси и толкает шатун. Поршни рядов разные: на левых спереди одна метка-углубление, на правых две.",
+   "en": "Takes the pressure of the burning mixture and pushes the rod. The pistons of the two banks differ: the left ones have one dimple as a front mark, the right ones two."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13101-50080-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "13101-50081-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "13101-50080-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13101-50081-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13101-50080-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13101-50081-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13103-50080",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13103-50081",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "right; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13301-50070-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "13301-50071-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "13301-50070-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13301-50071-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "13301-50070-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13301-50071-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "13303-50070",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; O/SIZE 0.50",
+    "listed": true
+   },
+   {
+    "value": "13303-50071",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "left; O/SIZE 0.50",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod-bushing",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 10,
+  "name": {
+   "ru": "Втулка верхней головки шатуна",
+   "en": "Connecting rod small end bush"
+  },
+  "purpose": {
+   "ru": "Скользящая опора поршневого пальца, запрессована в верхнюю головку шатуна.",
+   "en": "Plain bearing of the piston pin, pressed into the small end of the rod."
+  },
+  "qty": 8,
+  "direction": "pin",
+  "partNumber": [
+   {
+    "value": "90999-73144",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "rod",
+  "layer": "pistons",
+  "unit": "rods",
+  "step": 11,
+  "name": {
+   "ru": "Шатун",
+   "en": "Connecting rod"
+  },
+  "purpose": {
+   "ru": "Передаёт силу от поршня на коленвал.",
+   "en": "Carries the force of the piston to the crankshaft."
+  },
+  "qty": 8,
+  "direction": "bank",
+  "partNumber": [
+   {
+    "value": "13201-50032",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "drive-plate-bolt",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 1,
+  "name": {
+   "ru": "Болты ведущего диска",
+   "en": "Drive plate bolts"
+  },
+  "purpose": {
+   "ru": "Крепят ведущий диск к коленвалу. Сначала затягивают моментом, потом доворачивают на 90°.",
+   "en": "Fix the drive plate to the crankshaft. Tightened to the torque first, then turned by 90°."
+  },
+  "qty": 8,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "90910-02129",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "49 → +90°",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт",
+    "note": {
+     "ru": "Резьбу смазать фиксатором",
+     "en": "Thread locker on the thread"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "adapter-plate",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 2,
+  "name": {
+   "ru": "Задняя шайба ведущего диска",
+   "en": "Drive plate spacer, rear"
+  },
+  "purpose": {
+   "ru": "Шайба под болты, распределяет их усилие по диску.",
+   "en": "Washer under the bolts, spreads their force over the plate."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "32117-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "drive-plate",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 3,
+  "name": {
+   "ru": "Ведущий диск АКПП",
+   "en": "Drive plate and ring gear"
+  },
+  "purpose": {
+   "ru": "Передаёт вращение гидротрансформатору коробки. За зубчатый венец двигатель крутит стартер.",
+   "en": "Turns the torque converter of the gearbox. The starter turns the engine by its ring gear."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "32101-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-adaptor",
+  "layer": "crankshaft",
+  "unit": "drive-plate",
+  "step": 4,
+  "name": {
+   "ru": "Передняя шайба ведущего диска",
+   "en": "Drive plate spacer, front"
+  },
+  "purpose": {
+   "ru": "Проставка между коленвалом и ведущим диском.",
+   "en": "Spacer between the crankshaft and the drive plate."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "32116-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-seal-case",
+  "layer": "crankshaft",
+  "unit": "rear-seal",
+  "step": 5,
+  "name": {
+   "ru": "Корпус заднего сальника коленвала",
+   "en": "Rear oil seal retainer"
+  },
+  "purpose": {
+   "ru": "Держит задний сальник коленвала и закрывает блок сзади. Ставится на герметик, держится на семи болтах.",
+   "en": "Holds the rear oil seal of the crankshaft and closes the block at the rear. It goes on with sealant and seven bolts."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "11381-50021",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "8,0",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-seal-rear",
+  "layer": "crankshaft",
+  "unit": "rear-seal",
+  "step": 6,
+  "name": {
+   "ru": "Задний сальник коленвала",
+   "en": "Rear oil seal"
+  },
+  "purpose": {
+   "ru": "Не выпускает масло там, где коленвал выходит к коробке.",
+   "en": "Keeps the oil in where the crankshaft leaves towards the gearbox."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "90311-95012",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crank-seal-case-o-ring",
+  "layer": "crankshaft",
+  "unit": "rear-seal",
+  "step": 7,
+  "name": {
+   "ru": "Уплотнительное кольцо корпуса заднего сальника",
+   "en": "Rear oil seal retainer O-ring"
+  },
+  "purpose": {
+   "ru": "Стоит между блоком и корпусом сальника и не пропускает масло через их стык.",
+   "en": "Sits between the block and the seal retainer and keeps oil from leaking at their joint."
+  },
+  "qty": 1,
+  "direction": "rear",
+  "partNumber": [
+   {
+    "value": "96721-24025",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-cap-bolt",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 8,
+  "name": {
+   "ru": "Болт крышек коренных подшипников",
+   "en": "Main bearing cap bolt"
+  },
+  "purpose": {
+   "ru": "Притягивает крышки подшипников коленвала к блоку, по два на крышку. Сначала затягивают моментом, потом доворачивают на 90°.",
+   "en": "Pulls the bearing caps of the crankshaft to the block, two to a cap. Tightened to the torque first, then turned by 90°."
+  },
+  "qty": 10,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "90910-02072",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "27 → +90°",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Болт",
+    "note": {
+     "ru": "Резьбу и посадочную поверхность чуть смазать маслом",
+     "en": "A light coat of oil on the thread and the seat"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-cap",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 9,
+  "name": {
+   "ru": "Крышки коренных подшипников",
+   "en": "Main bearing caps"
+  },
+  "purpose": {
+   "ru": "Держат коленвал снизу. Ставят по номерам.",
+   "en": "Hold the crankshaft from below. They go in by their numbers."
+  },
+  "qty": 5,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "11401-59777",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "with the block",
+    "listed": true
+   },
+   {
+    "value": "11401-59778",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "with the block",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-bearing-lower",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 10,
+  "name": {
+   "ru": "Коренной вкладыш, нижний",
+   "en": "Crankshaft bearing, lower"
+  },
+  "purpose": {
+   "ru": "Нижняя половина подшипника коленвала, принимает основную нагрузку. Канавки в ней нет.",
+   "en": "Lower half of a crankshaft bearing, takes most of the load. It has no groove."
+  },
+  "qty": 5,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "11701-50032-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "11701-50032-04",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 4",
+    "listed": true
+   },
+   {
+    "value": "11701-50032-05",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 5",
+    "listed": true
+   },
+   {
+    "value": "11701-50032-06",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 6",
+    "listed": true
+   },
+   {
+    "value": "11701-50032-07",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 7",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-04",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 4",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-05",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 5",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "crankshaft",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 11,
+  "name": {
+   "ru": "Коленчатый вал",
+   "en": "Crankshaft"
+  },
+  "purpose": {
+   "ru": "Превращает ход поршней во вращение. Лежит на пяти коренных шейках.",
+   "en": "Turns the travel of the pistons into rotation. It runs in five main bearings."
+  },
+  "qty": 1,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "13411-50070",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "thrust-bearing",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 12,
+  "name": {
+   "ru": "Упорные полукольца",
+   "en": "Crankshaft thrust washers"
+  },
+  "purpose": {
+   "ru": "Держат коленвал от сдвига вперёд и назад. Стоят у третьей коренной шейки, два сверху и два снизу.",
+   "en": "Keep the crankshaft from moving forward and back. They stand at the third main journal, two above and two below."
+  },
+  "qty": 4,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "11011-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; STD",
+    "listed": true
+   },
+   {
+    "value": "11012-50010",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "set; O/SIZE 0.125",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "main-bearing-upper",
+  "layer": "crankshaft",
+  "unit": "crank",
+  "step": 13,
+  "name": {
+   "ru": "Коренной вкладыш, верхний",
+   "en": "Crankshaft bearing, upper"
+  },
+  "purpose": {
+   "ru": "Верхняя половина подшипника коленвала. Через канавку и отверстия масло идёт в вал.",
+   "en": "Upper half of a crankshaft bearing. Oil gets into the shaft through its groove and holes."
+  },
+  "qty": 5,
+  "direction": "down",
+  "partNumber": [
+   {
+    "value": "11701-50032-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "11701-50032-04",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 4",
+    "listed": true
+   },
+   {
+    "value": "11701-50032-05",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 5",
+    "listed": true
+   },
+   {
+    "value": "11701-50032-06",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 6",
+    "listed": true
+   },
+   {
+    "value": "11701-50032-07",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "outer journals; MARK 7",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-01",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 1",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-02",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 2",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-03",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 3",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-04",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 4",
+    "listed": true
+   },
+   {
+    "value": "11071-50021-05",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "for": "middle journals; MARK 5",
+    "listed": true
+   }
+  ],
+  "torque": [],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-bracket-r",
+  "layer": "block",
+  "unit": "block",
+  "step": 1,
+  "name": {
+   "ru": "Кронштейн опоры двигателя, правый",
+   "en": "Engine mounting bracket, right"
+  },
+  "purpose": {
+   "ru": "Правая точка, через которую двигатель стоит на подушке рамы.",
+   "en": "The right point by which the engine stands on its mount."
+  },
+  "qty": 1,
+  "direction": "right",
+  "partNumber": [
+   {
+    "value": "12311-50090",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "36",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к блоку",
+     "en": "Bolt to the block"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "engine-bracket-l",
+  "layer": "block",
+  "unit": "block",
+  "step": 2,
+  "name": {
+   "ru": "Кронштейн опоры двигателя, левый",
+   "en": "Engine mounting bracket, left"
+  },
+  "purpose": {
+   "ru": "Левая точка, через которую двигатель стоит на подушке рамы.",
+   "en": "The left point by which the engine stands on its mount."
+  },
+  "qty": 1,
+  "direction": "left",
+  "partNumber": [
+   {
+    "value": "12311-50090",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "36",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Болт к блоку",
+     "en": "Bolt to the block"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "knock-sensor",
+  "layer": "block",
+  "unit": "block",
+  "step": 3,
+  "name": {
+   "ru": "Датчик детонации",
+   "en": "Knock sensor"
+  },
+  "purpose": {
+   "ru": "Слышит детонацию. По его сигналу блок управления меняет момент зажигания. Стоят в развале блока, по одному на ряд.",
+   "en": "Hears knocking. By its signal the control unit changes the ignition timing. They stand in the valley of the block, one to a bank."
+  },
+  "qty": 2,
+  "direction": "in",
+  "partNumber": [
+   {
+    "value": "89615-20090",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "20",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": "Гайка"
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "water-drain-cock",
+  "layer": "block",
+  "unit": "block",
+  "step": 4,
+  "name": {
+   "ru": "Сливной кран охлаждающей жидкости",
+   "en": "Water drain cock"
+  },
+  "purpose": {
+   "ru": "Через него сливают охлаждающую жидкость из блока, по одному с каждой стороны. После затяжки кран доворачивают, пока слив не посмотрит вперёд.",
+   "en": "The coolant is drained from the block through it, one on each side. After tightening it is turned on until its port points to the front."
+  },
+  "qty": 2,
+  "direction": "side",
+  "partNumber": [
+   {
+    "value": "90910-09095",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "49",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Кран",
+     "en": "Cock"
+    },
+    "note": {
+     "ru": "Резьбу смазать герметиком",
+     "en": "Sealant on the thread"
+    }
+   },
+   {
+    "value": "12,7",
+    "unit": "N·m",
+    "source": "lc100-2007-co",
+    "status": "confirmed",
+    "for": {
+     "ru": "Пробка крана",
+     "en": "Plug of the cock"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ },
+ {
+  "kind": "cylinder-block",
+  "layer": "block",
+  "unit": "block",
+  "step": 5,
+  "name": {
+   "ru": "Блок цилиндров",
+   "en": "Cylinder block"
+  },
+  "purpose": {
+   "ru": "Основа двигателя: в нём восемь цилиндров в два ряда, коленвал и каналы для масла и охлаждающей жидкости.",
+   "en": "The base of the engine: it holds eight cylinders in two banks, the crankshaft and the passages for oil and coolant."
+  },
+  "qty": 1,
+  "direction": "none",
+  "partNumber": [
+   {
+    "value": "11401-59777",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   },
+   {
+    "value": "11401-59778",
+    "source": "toyota-parts",
+    "status": "confirmed",
+    "listed": true
+   }
+  ],
+  "torque": [
+   {
+    "value": "8,0",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Верхняя шпилька спереди, длина 120 мм",
+     "en": "Upper stud at the front, 120 mm long"
+    }
+   },
+   {
+    "value": "20",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "conflict",
+    "for": {
+     "ru": "Боковые шпильки спереди, длина 116 мм",
+     "en": "Side studs at the front, 116 mm long"
+    },
+    "note": {
+     "ru": "На чертеже шпилек",
+     "en": "On the drawing of the studs"
+    }
+   },
+   {
+    "value": "8,0",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "conflict",
+    "for": {
+     "ru": "Боковые шпильки спереди, длина 116 мм",
+     "en": "Side studs at the front, 116 mm long"
+    },
+    "note": {
+     "ru": "На общем чертеже блока",
+     "en": "On the exploded drawing of the block"
+    }
+   },
+   {
+    "value": "12",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Короткая шпилька спереди, длина 37 мм",
+     "en": "Short stud at the front, 37 mm long"
+    }
+   },
+   {
+    "value": "14",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Шпильки снизу блока, длина 32 мм",
+     "en": "Studs under the block, 32 mm long"
+    }
+   },
+   {
+    "value": "8,0",
+    "unit": "N·m",
+    "source": "lc100-2007-em",
+    "status": "confirmed",
+    "for": {
+     "ru": "Шпильки в развале блока, длина 24 мм",
+     "en": "Studs in the valley of the block, 24 mm long"
+    }
+   }
+  ],
+  "shape": {
+   "basis": "drawing+sizes",
+   "source": "lc100-2007-em",
+   "status": "confirmed"
+  }
+ }
+]

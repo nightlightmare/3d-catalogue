@@ -1,0 +1,163 @@
+{
+ "id": "toyota-1gr-fe-prado120",
+ "status": "accepted",
+ "make": "Toyota",
+ "code": "1GR-FE",
+ "family": "GR",
+ "version": {
+  "ru": "Prado 120, 2003–2009",
+  "en": "Prado 120, 2003–2009",
+  "bodyCode": "GRJ120",
+  "year": 2003
+ },
+ "name": {
+  "ru": "1GR-FE 4.0 V6 VVT-i",
+  "en": "1GR-FE 4.0 V6 VVT-i"
+ },
+ "specs": {
+  "layout": "V6, 60°, DOHC, 24 valves, chain drive, VVT-i on the intake camshafts",
+  "displacementCc": 3956,
+  "boreMm": 94.0,
+  "strokeMm": 95.0,
+  "compression": 10.0,
+  "firingOrder": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "mainJournalMm": [
+   71.988,
+   72.0
+  ],
+  "crankPinMm": [
+   55.992,
+   56.0
+  ],
+  "pistonPinMm": [
+   21.997,
+   22.006
+  ],
+  "camJournalMm": {
+   "front": [
+    35.971,
+    35.985
+   ],
+   "others": [
+    22.959,
+    22.975
+   ]
+  },
+  "camHeightMm": {
+   "intake": [
+    44.168,
+    44.268
+   ],
+   "exhaust": [
+    44.58,
+    44.68
+   ]
+  },
+  "valveStemMm": {
+   "intake": [
+    5.47,
+    5.485
+   ],
+   "exhaust": [
+    5.465,
+    5.48
+   ]
+  },
+  "valveLengthMm": {
+   "intake": 106.95,
+   "exhaust": 105.8
+  },
+  "valveSpringFreeMm": {
+   "intake": 47.8,
+   "exhaust": 47.8
+  },
+  "bankOffsetMm": 36.6,
+  "borePitchMm": 105.5,
+  "banks": {
+   "right": [
+    1,
+    3,
+    5
+   ],
+   "left": [
+    2,
+    4,
+    6
+   ]
+  },
+  "source": "1gr-14"
+ },
+ "sources": {
+  "1gr-14": {
+   "ru": "Руководство по двигателю 1GR-FE для Prado 120, гл. 14",
+   "en": "1GR-FE engine manual for the Prado 120, ch. 14"
+  },
+  "1gr-17": {
+   "ru": "Руководство по двигателю 1GR-FE для Prado 120, гл. 17",
+   "en": "1GR-FE engine manual for the Prado 120, ch. 17"
+  },
+  "1gr-19": {
+   "ru": "Руководство по двигателю 1GR-FE для Prado 120, гл. 19",
+   "en": "1GR-FE engine manual for the Prado 120, ch. 19"
+  },
+  "prado-120-em": {
+   "ru": "Руководство Prado 120, моменты затяжки двигателя",
+   "en": "Prado 120 workshop manual, engine torques"
+  },
+  "prado-120-ncf": {
+   "ru": "Описание новой модели Prado 120, 2003",
+   "en": "Prado 120 new car features, 2003"
+  },
+  "fj-2007-em": {
+   "ru": "Руководство FJ Cruiser 2007, механика двигателя",
+   "en": "FJ Cruiser 2007 workshop manual, engine mechanical"
+  },
+  "fj-2007-es": {
+   "ru": "Руководство FJ Cruiser 2007, управление двигателем",
+   "en": "FJ Cruiser 2007 workshop manual, engine control"
+  },
+  "fj-2007-fu": {
+   "ru": "Руководство FJ Cruiser 2007, топливо",
+   "en": "FJ Cruiser 2007 workshop manual, fuel"
+  },
+  "fj-2007-co": {
+   "ru": "Руководство FJ Cruiser 2007, охлаждение",
+   "en": "FJ Cruiser 2007 workshop manual, cooling"
+  },
+  "fj-2007-st": {
+   "ru": "Руководство FJ Cruiser 2007, пуск",
+   "en": "FJ Cruiser 2007 workshop manual, starting"
+  },
+  "fj-2007-ch": {
+   "ru": "Руководство FJ Cruiser 2007, зарядка",
+   "en": "FJ Cruiser 2007 workshop manual, charging"
+  },
+  "fj-2007-ps": {
+   "ru": "Руководство FJ Cruiser 2007, гидроусилитель",
+   "en": "FJ Cruiser 2007 workshop manual, power steering"
+  },
+  "fj-2007-ac": {
+   "ru": "Руководство FJ Cruiser 2007, кондиционер",
+   "en": "FJ Cruiser 2007 workshop manual, air conditioning"
+  },
+  "fj-2007-it": {
+   "ru": "Руководство FJ Cruiser 2007, впуск",
+   "en": "FJ Cruiser 2007 workshop manual, intake"
+  },
+  "fj-2007-ec": {
+   "ru": "Руководство FJ Cruiser 2007, токсичность",
+   "en": "FJ Cruiser 2007 workshop manual, emission control"
+  },
+  "toyota-parts": {
+   "ru": "Каталог запчастей Toyota, GRJ120",
+   "en": "Toyota parts catalogue, GRJ120"
+  }
+ }
+}
